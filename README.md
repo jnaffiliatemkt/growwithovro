@@ -1,0 +1,33 @@
+# Grow with Ovro Website
+বাংলা ব্লগ — ফ্রিতে অনলাইনে ইনকাম টিপস, প্রবলেম সলিউশন, টেক টিপস। Astro static, Vercel deploy.
+
+## নতুন ভিডিও থেকে অটো ব্লগ
+1. `src/pages/blog/<keyword-slug>.astro` ফাইল বানাও (আগের আর্টিকেল কপি করে টাইটেল/ডেসক্রিপশন/বডি/YouTube লিংক বদলাও, schema date আপডেট)।
+2. `src/pages/index.astro`-তে নতুন কার্ড যোগ করো, internal link দাও।
+3. GitHub-এ push করলেই Vercel অটো ডিপ্লয় করবে। Sitemap অটো তৈরি হয়।
+
+## আর্টিকেলে YouTube ভিডিও embed
+প্রতিটা ব্লগ আর্টিকেলে ভিডিও embed বাধ্যতামূলক:
+1. `import YouTubeEmbed from '../../components/YouTubeEmbed.astro';`
+2. ইন্ট্রোর পরে বসাও: `<YouTubeEmbed videoId="<YouTube video ID>" title="<ভিডিওর টাইটেল>" />`
+3. Responsive 9:16, lazy load, youtube-nocookie — কম্পোনেন্টেই সেট করা।
+4. ভিডিও আপলোডের আগে আর্টিকেল বানালে `const youtubeVideoId = '';` রেখে placeholder দেখাও, আপলোড হলে ID বসিয়ে redeploy করো।
+
+## আর্টিকেল দৈর্ঘ্যের নিয়ম (Ovro, 2026-12-16)
+প্রতিটা ব্লগ আর্টিকেল কমপক্ষে ২৫০০ শব্দের পূর্ণ গাইড হবে — ছোট আর্টিকেল চলবে না।
+বাধ্যতামূলক সেকশন: হুক ভূমিকা, কেন/প্রেক্ষাপট, ধাপে ধাপে বিস্তারিত (সাব-হেডিংসহ), উদাহরণ, সাধারণ ভুল, কৌশল, ৩০ দিনের কর্মপরিকল্পনা, FAQ (দৃশ্যমান + FAQPage schema), উপসংহার CTA, internal linking, YouTube embed।
+কিওয়ার্ড স্বাভাবিকভাবে, বাংলা বানান যাচাই, মিথ্যা আয়ের গ্যারান্টি নয়।
+
+## কিওয়ার্ড রিসার্চ নিয়ম (Ovro, 2026-12-16)
+প্রতিটা ব্লগের আগে কিওয়ার্ড রিসার্চ বাধ্যতামূলক: primary, secondary, long-tail, question/FAQ কিওয়ার্ড, Bangla + English/Roman Bangla mix (YouTube/Google autocomplete + ~/workspace/goals/grow-with-ovro-tech-community/files/youtube-keyword-research.md)।
+কিওয়ার্ড স্বাভাবিকভাবে বসবে: টাইটেল, মেটা ডেসক্রিপশন, URL slug, H2/H3, ভূমিকা, FAQ (দৃশ্যমান + FAQPage schema)। Keyword stuffing নয়।
+
+## সুপার SEO চেকলিস্ট (Ovro, 2026-12-16)
+প্রতিটা আর্টিকেল লাইভের আগে যাচাই: keyword title, meta description, OG (title/description/type/url/image/site_name/locale bn_BD), Twitter card, canonical, robots index,follow, schema Article + FAQPage, sitemap.xml, robots.txt (Sitemap লাইনসহ), internal linking (অন্য আর্টিকেল + হোম), image alt / embed title, heading structure (একটাই H1, H2 সেকশন, H3 সাব), keyword density স্বাভাবিক (stuffing নয়), URL slug কিওয়ার্ড-ভিত্তিক।
+Deploy নোট: dist ফাইল create_deployment-এ utf-8 inline, projectSettings framework null, buildCommand/installCommand খালি, outputDirectory "." — নাহলে astro build error হয়।
+
+## Cross-links (2026-12-16)
+- Facebook: https://www.facebook.com/1513433458517008
+- YouTube: https://youtube.com/@GrowwithOvro
+- Website: https://grow-with-ovro.vercel.app
+Every article ends with Facebook + YouTube links; every YouTube description includes website + Facebook; every Facebook caption/details comment includes website blog + YouTube links.

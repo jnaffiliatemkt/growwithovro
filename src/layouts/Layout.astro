@@ -1,0 +1,33 @@
+---
+const {title,description,slug,ogImage}=Astro.props;
+const url=`https://grow-with-ovro.vercel.app${slug||'/'}`;
+---
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title><meta name="description" content={description}>
+<meta property="og:title" content={title}><meta property="og:description" content={description}><meta property="og:type" content="article"><meta property="og:url" content={url}>
+<link rel="canonical" href={url}><meta name="robots" content="index,follow"><meta property="og:site_name" content="Grow with Ovro"><meta property="og:locale" content="bn_BD">{ogImage && <meta property="og:image" content={ogImage}>}<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content={title}><meta name="twitter:description" content={description}>{ogImage && <meta name="twitter:image" content={ogImage}>}
+<link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style is:global>
+*{box-sizing:border-box}body{margin:0;font-family:'Anek Bangla',sans-serif;background:#0f0e2e;color:#fff;line-height:1.7}
+header{background:linear-gradient(135deg,#312E81,#4338CA);padding:18px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:9}
+.logo{font-weight:800;font-size:22px;color:#fff;text-decoration:none}.logo span{color:#A5B4FC}
+nav a{color:#fff;text-decoration:none;margin-left:16px;font-weight:600}
+.hero{background:linear-gradient(135deg,#312E81,#4338CA);padding:56px 20px;text-align:center}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.25;margin:0 0 14px}.hero p{color:#c7d2fe;max-width:640px;margin:auto;font-size:18px}
+.btn{display:inline-block;background:#facc15;color:#1e1b4b;font-weight:800;padding:12px 26px;border-radius:99px;text-decoration:none;margin:18px 6px 0}
+.btn.alt{background:transparent;color:#fff;border:2px solid #A5B4FC}
+main{max-width:980px;margin:auto;padding:36px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:#1b1950;border:1px solid #3730a3;border-radius:18px;padding:24px;text-decoration:none;color:#fff;display:block}
+.card:hover{border-color:#A5B4FC}.tag{color:#facc15;font-weight:700;font-size:14px}
+.card h2{margin:8px 0;font-size:23px;line-height:1.4}.card p{color:#c7d2fe}
+article{max-width:760px;margin:auto}article h1{font-size:clamp(28px,5vw,42px);line-height:1.35}
+article h2{color:#A5B4FC;margin-top:34px}.meta{color:#a5b4fc}
+.callout{background:#1b1950;border-left:5px solid #facc15;padding:16px 20px;border-radius:12px}
+footer{text-align:center;padding:34px 20px;color:#a5b4fc;border-top:1px solid #312E81}
+footer a{color:#fff;margin:0 10px}
+</style></head><body>
+<header><a class="logo" href="/">Grow with <span>Ovro</span></a><nav><a href="/">হোম</a><a href="/about/">আমাদের সম্পর্কে</a><a href="https://www.youtube.com/@GrowwithOvro">YouTube</a><a href="https://www.facebook.com/1513433458517008">Facebook</a></nav></header>
+<slot/>
+<footer>© ২০২৬ Grow with Ovro — ফ্রিতে অনলাইনে ইনকাম ও টেক টিপস<br><a href="https://www.youtube.com/@GrowwithOvro">YouTube</a><a href="https://www.facebook.com/1513433458517008">Facebook</a></footer>
+</body></html>

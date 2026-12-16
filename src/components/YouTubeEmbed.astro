@@ -1,0 +1,42 @@
+---
+// Responsive 9:16 YouTube Shorts embed, lazy-loaded.
+// Usage: <YouTubeEmbed videoId="CYWrXR0tRE8" title="..." />
+// videoId খালি থাকলে placeholder দেখাবে (আপলোডের পর ID বসালেই embed চালু হবে)।
+const { videoId = '', title = 'Grow with Ovro YouTube ভিডিও' } = Astro.props;
+---
+<div class="yt-embed">
+  {videoId ? (
+    <iframe
+      src={`https://www.youtube-nocookie.com/embed/${videoId}`}
+      title={title}
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen
+      referrerpolicy="strict-origin-when-cross-origin"
+    ></iframe>
+  ) : (
+    <div class="yt-placeholder">
+      <p>🎬 ভিডিও শীঘ্রই আসছে</p>
+      <a href="https://www.youtube.com/@GrowwithOvro" target="_blank" rel="noopener">YouTube চ্যানেলে দেখুন →</a>
+    </div>
+  )}
+</div>
+<style>
+  .yt-embed {
+    width: min(400px, 100%);
+    aspect-ratio: 9 / 16;
+    margin: 1.5rem auto;
+    border-radius: 16px;
+    overflow: hidden;
+    background: linear-gradient(160deg, #312E81, #4338CA);
+    box-shadow: 0 12px 32px rgba(0,0,0,.35);
+  }
+  .yt-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .yt-placeholder {
+    height: 100%; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: .75rem;
+    color: #fff; text-align: center; padding: 1rem;
+  }
+  .yt-placeholder p { font-size: 1.25rem; font-weight: 700; margin: 0; }
+  .yt-placeholder a { color: #facc15; font-weight: 600; }
+</style>
