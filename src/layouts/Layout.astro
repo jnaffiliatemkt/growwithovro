@@ -1,5 +1,5 @@
 ---
-const {title,description,slug,ogImage}=Astro.props;
+const {title,description,slug,ogImage,type='website',datePublished}=Astro.props;
 const url=`https://growwithovro.vercel.app${slug||'/'}`;
 ---
 <!doctype html><html lang="bn"><head>
@@ -12,8 +12,15 @@ const url=`https://growwithovro.vercel.app${slug||'/'}`;
 </script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content={description}>
-<meta property="og:title" content={title}><meta property="og:description" content={description}><meta property="og:type" content="article"><meta property="og:url" content={url}>
+<meta property="og:title" content={title}><meta property="og:description" content={description}><meta property="og:type" content={type}><meta property="og:url" content={url}>
 <link rel="canonical" href={url}><meta name="robots" content="index,follow"><meta property="og:site_name" content="Grow with Ovro"><meta property="og:locale" content="bn_BD">{ogImage && <meta property="og:image" content={ogImage}>}<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content={title}><meta name="twitter:description" content={description}>{ogImage && <meta name="twitter:image" content={ogImage}>}
+<meta name="theme-color" content="#312E81"><meta name="author" content="Ovro">
+<link rel="alternate" hreflang="bn" href={url}><link rel="alternate" hreflang="x-default" href={url}>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Grow with Ovro RSS" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://grow-with-ovro.vercel.app">
+<script type="application/ld+json" set:html={JSON.stringify([{"@context":"https://schema.org","@type":"WebSite","name":"Grow with Ovro","url":"https://growwithovro.vercel.app/","inLanguage":"bn","publisher":{"@id":"https://growwithovro.vercel.app/#org"}},{"@context":"https://schema.org","@type":"Organization","@id":"https://growwithovro.vercel.app/#org","name":"Grow with Ovro","url":"https://growwithovro.vercel.app/","logo":"https://growwithovro.vercel.app/favicon.svg","founder":{"@type":"Person","name":"Ovro"},"sameAs":["https://www.youtube.com/@GrowwithOvro","https://www.facebook.com/1513433458517008"]}])}></script>
+{type==='article' && datePublished && <meta property="article:published_time" content={datePublished}>}
 <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style is:global>
 *{box-sizing:border-box}body{margin:0;font-family:'Anek Bangla',sans-serif;background:#0f0e2e;color:#fff;line-height:1.7}
@@ -40,6 +47,7 @@ main{max-width:1100px;margin:auto;padding:32px 20px}
 article{max-width:760px;margin:auto}article h1{font-size:clamp(28px,5vw,42px);line-height:1.35}
 article h2{color:#A5B4FC;margin-top:34px}.meta{color:#a5b4fc}
 .callout{background:#1b1950;border-left:5px solid #facc15;padding:16px 20px;border-radius:12px}
+.crumb{color:#a5b4fc;font-size:14px;margin-bottom:14px}.crumb a{color:#A5B4FC;text-decoration:none}.related{margin-top:40px}.related .grid{margin-top:16px}
 footer{text-align:center;padding:34px 20px;color:#a5b4fc;border-top:1px solid #312E81}
 footer a{color:#fff;margin:0 10px}
 </style></head><body>
