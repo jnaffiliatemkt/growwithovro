@@ -1,4 +1,13 @@
-const items=[
-{title:"কম্পিউটার ছাড়াই ফ্রিল্যান্সিং?! মোবাইলে CapCut শিখে ফ্রিতে ইনকাম",link:"https://growwithovro.vercel.app/blog/mobile-capcut-video-editing-freelancing-income/",desc:"মোবাইল দিয়ে CapCut ভিডিও এডিটিং শিখে ফ্রিল্যান্সিং ইনকামের পূর্ণ গাইড।",date:"Wed, 16 Dec 2026 00:00:00 +0600"},
-{title:"ডিজাইন শিখতে কম্পিউটার লাগবে না! মোবাইলে Canva শিখে ফ্রিতে ইনকাম",link:"https://growwithovro.vercel.app/blog/mobile-canva-design-sell-income/",desc:"মোবাইলে Canva ডিজাইন শিখে বিক্রি করে ফ্রিতে ইনকামের পূর্ণ গাইড।",date:"Wed, 16 Dec 2026 00:00:00 +0600"}];
-export function GET(){const body=`<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Grow with Ovro</title><link>https://growwithovro.vercel.app/</link><description>ফ্রিতে অনলাইনে ইনকাম টিপস ও টেক ট্রিকস</description><language>bn</language>${items.map(i=>`<item><title><![CDATA[${i.title}]]></title><link>${i.link}</link><guid>${i.link}</guid><description><![CDATA[${i.desc}]]></description><pubDate>${i.date}</pubDate></item>`).join("")}</channel></rss>`;return new Response(body,{headers:{"Content-Type":"application/rss+xml; charset=utf-8"}});}
+import { articles } from '../data/articles';
+
+export function GET() {
+  const items = articles.map((a) => {
+    const link = `https://growwithovro.vercel.app/blog/${a.slug}/`;
+    const date = new Date(`${a.dateISO}T00:00:00+06:00`).toUTCString();
+    return `<item><title><![CDATA[${a.title}]]></title><link>${link}</link><guid>${link}</guid><description><![CDATA[${a.description}]]></description><category><![CDATA[${a.category}]]></category><pubDate>${date}</pubDate></item>`;
+  });
+  const body = `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Grow with Ovro</title><link>https://growwithovro.vercel.app/</link><description>ফ্রিতে অনলাইনে ইনকাম টিপস ও টেক ট্রিকস</description><language>bn</language>${items.join('')}</channel></rss>`;
+  return new Response(body, {
+    headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' },
+  });
+}

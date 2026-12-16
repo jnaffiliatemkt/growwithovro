@@ -1,0 +1,48 @@
+---
+// প্রতিটা ব্লগ আর্টিকেলের শেষে রিলেভেন্ট সাজেশন + সব ব্লগের ব্যাকলিংক।
+// ব্যবহার: <RelatedArticles currentSlug="<এই আর্টিকেলের slug>" />
+// - সম্পর্কিত আর্টিকেল: src/data/articles.ts-এর ক্যাটাগরি/ট্যাগ/কিওয়ার্ড
+//   মিলিয়ে সবচেয়ে প্রাসঙ্গিক সর্বোচ্চ ৩টা আগে।
+// - সব আর্টিকেল তালিকা: বাকি সব আর্টিকেলের লিংক, যাতে প্রতিটা
+//   আর্টিকেল থেকে বাকি সব আর্টিকেলে internal link থাকে। নতুন ব্লগ
+//   ডেটা ফাইলে যোগ হলেই পুরনো সব আর্টিকেলে তার লিংক অটো আসবে।
+import { articles, getRelatedArticles } from '../data/articles';
+import ArticleCard from './ArticleCard.astro';
+
+const { currentSlug, limit = 3 } = Astro.props;
+const related = getRelatedArticles(currentSlug, limit);
+const relatedSlugs = new Set(related.map((a) => a.slug));
+const rest = articles.filter(
+  (a) => a.slug !== currentSlug && !relatedSlugs.has(a.slug),
+);
+---
+{related.length > 0 && (
+  <section class="related">
+    <h2>সম্পর্কিত আর্টিকেল</h2>
+    <div class="grid">
+      {related.map((article) => <ArticleCard article={article} />)}
+    </div>
+    {rest.length > 0 && (
+      <nav class="all-articles" aria-label="সব আর্টিকেল">
+        <h2>সব আর্টিকেল</h2>
+        <ul>
+          {rest.map((article) => (
+            <li>
+              <a href={`/blog/${article.slug}/`}>{article.title}</a>
+              <span class="all-meta"> — {article.category} • {article.dateBn}</span>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
+    <p><a style="color:#A5B4FC" href="/">সব আর্টিকেল দেখুন →</a></p>
+  </section>
+)}
+<style>
+  .all-articles{margin-top:28px}
+  .all-articles ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+  .all-articles li{background:#1b1950;border:1px solid #3730a3;border-radius:10px;padding:10px 14px}
+  .all-articles a{color:#fff;text-decoration:none;font-weight:600}
+  .all-articles a:hover{color:#A5B4FC}
+  .all-meta{color:#a5b4fc;font-size:13.5px}
+</style>

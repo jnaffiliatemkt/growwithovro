@@ -1,0 +1,170 @@
+// সব ব্লগ আর্টিকেলের কেন্দ্রীয় মেটাডেটা।
+// নতুন ব্লগ প্রকাশের সময় এখানে একটা এন্ট্রি যোগ করা বাধ্যতামূলক:
+// slug, title, description, category, date, image, tags, keywords।
+// হোমপেজ কার্ড, RSS আর প্রতিটা আর্টিকেলের নিচের "সম্পর্কিত আর্টিকেল"
+// সাজেশন এই ডেটা থেকেই তৈরি হয় — সাজেশন রিলেভ্যান্স অনুযায়ী সাজানো:
+// একই ক্যাটাগরি > মিলে যাওয়া ট্যাগ > মিলে যাওয়া কিওয়ার্ড > টাইটেল/ডেসক্রিপশনের শব্দ মিল।
+export interface Article {
+  slug: string;
+  title: string;
+  description: string;
+  category: string;
+  dateISO: string;
+  dateBn: string;
+  image: string;
+  alt: string;
+  tags: string[];
+  keywords: string[];
+}
+
+// নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
+export const articles: Article[] = [
+  {
+    slug: 'windows-update-bipod-naki-nirapod-bangla-guide',
+    title: 'Windows আপডেট দিলেই বিপদ? আগে এটা জানুন!',
+    description:
+      'Windows update Bangla guide — আপডেটের আগে ব্যাকআপ ও প্রস্তুতি, PC slow হলে সমাধান, Pause ও Uninstall করার নিয়মসহ নিরাপদে আপডেট দেওয়ার পূর্ণ গাইড।',
+    category: 'টেক টিপস',
+    dateISO: '2026-12-16',
+    dateBn: '১৬ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/windows-update-card.jpg',
+    alt: 'Windows আপডেট দিলেই বিপদ — নিরাপদে আপডেট দেওয়ার বাংলা গাইড',
+    tags: ['windows', 'pc', 'computer', 'problem solution', 'tech tips'],
+    keywords: [
+      'windows update bangla',
+      'windows update problem',
+      'pc slow solution',
+      'windows update pause',
+      'windows update uninstall',
+      'computer tips bangla',
+    ],
+  },
+  {
+    slug: 'mobile-capcut-video-editing-freelancing-income',
+    title: 'কম্পিউটার ছাড়াই ফ্রিল্যান্সিং?! মোবাইলে CapCut শিখে ফ্রিতে ইনকাম',
+    description:
+      'মোবাইল দিয়ে CapCut ভিডিও এডিটিং শিখে ফ্রিল্যান্সিং ইনকামের পূর্ণ গাইড — শেখার রুটিন, পোর্টফোলিও, ক্লায়েন্ট পাওয়ার কৌশল আর রেটসহ ধাপে ধাপে বিস্তারিত, এক টাকাও ইনভেস্ট ছাড়া।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-16',
+    dateBn: '১৬ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/capcut-card.jpg',
+    alt: 'কম্পিউটার ছাড়াই ফ্রিল্যান্সিং — মোবাইলে CapCut শিখে ফ্রিতে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'video editing',
+      'capcut',
+      'client',
+      'portfolio',
+    ],
+    keywords: [
+      'capcut editing bangla tutorial',
+      'mobile diye income',
+      'mobile diye freelancing',
+      'student online income bangladesh',
+      'freelancing bangla',
+      'ghore bose income',
+      'video editing income',
+    ],
+  },
+  {
+    slug: 'mobile-canva-design-sell-income',
+    title: 'ডিজাইন শিখতে কম্পিউটার লাগবে না! মোবাইলে Canva শিখে ইনকাম',
+    description:
+      'মোবাইলে Canva দিয়ে পোস্টার ও থাম্বনেইল ডিজাইন বিক্রি করে ইনকামের পূর্ণ গাইড — শেখার রুটিন, পোর্টফোলিও, ক্লায়েন্ট আর রেটসহ ৫ ধাপে বিস্তারিত।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-16',
+    dateBn: '১৬ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/canva-card.jpg',
+    alt: 'ডিজাইন শিখতে কম্পিউটার লাগবে না — মোবাইলে Canva শিখে ফ্রিতে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'graphic design',
+      'canva',
+      'client',
+      'portfolio',
+      'thumbnail design',
+      'poster design',
+    ],
+    keywords: [
+      'canva bangla tutorial mobile',
+      'mobile diye income',
+      'canva design sell',
+      'student online income bangladesh',
+      'freelancing bangla',
+      'ghore bose income',
+      'thumbnail design bangla',
+      'poster design bangla',
+    ],
+  },
+];
+
+const norm = (s: string) => s.trim().toLowerCase();
+const normSet = (list: string[]) => new Set(list.map(norm));
+
+const STOPWORDS = new Set([
+  'the', 'and', 'for', 'with', 'bangla', 'guide', 'tutorial',
+  'কীভাবে', 'করে', 'দিয়ে', 'শিখে', 'পূর্ণ', 'গাইড', 'আর', 'ও',
+]);
+
+function tokens(article: Article): Set<string> {
+  const text = `${article.title} ${article.description} ${article.keywords.join(' ')}`
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s-]/gu, ' ');
+  return new Set(
+    text.split(/\s+/).filter((w) => w.length > 2 && !STOPWORDS.has(w)),
+  );
+}
+
+// রিলেভ্যান্স স্কোর: একই ক্যাটাগরি সবচেয়ে বেশি, তারপর ট্যাগ, কিওয়ার্ড, শব্দ মিল।
+export function relevanceScore(current: Article, candidate: Article): number {
+  let score = 0;
+  if (norm(current.category) === norm(candidate.category)) score += 10;
+
+  const currentTags = normSet(current.tags);
+  for (const tag of candidate.tags) if (currentTags.has(norm(tag))) score += 4;
+
+  const currentKeywords = normSet(current.keywords);
+  for (const keyword of candidate.keywords) {
+    if (currentKeywords.has(norm(keyword))) score += 3;
+  }
+
+  const currentTokens = tokens(current);
+  let tokenMatches = 0;
+  for (const token of tokens(candidate)) {
+    if (currentTokens.has(token)) tokenMatches += 1;
+  }
+  score += Math.min(tokenMatches, 10) * 0.5;
+
+  return score;
+}
+
+// বর্তমান আর্টিকেল বাদে সবচেয়ে রিলেভেন্ট আর্টিকেলগুলো আগে;
+// স্কোর সমান হলে নতুন আর্টিকেল আগে। রিলেভেন্ট কম থাকলে
+// বাকি জায়গা সর্বশেষ আর্টিকেল দিয়ে পূরণ হয় (সাজেশন খালি থাকে না)।
+export function getRelatedArticles(currentSlug: string, limit = 3): Article[] {
+  const current = articles.find((a) => a.slug === currentSlug);
+  if (!current) return articles.slice(0, limit);
+  return articles
+    .filter((a) => a.slug !== currentSlug)
+    .map((article, index) => ({
+      article,
+      index,
+      score: relevanceScore(current, article),
+    }))
+    .sort(
+      (a, b) =>
+        b.score - a.score ||
+        b.article.dateISO.localeCompare(a.article.dateISO) ||
+        a.index - b.index,
+    )
+    .slice(0, limit)
+    .map((entry) => entry.article);
+}

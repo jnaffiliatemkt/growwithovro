@@ -1,0 +1,10 @@
+---
+import type { Article } from '../data/articles';
+const { article } = Astro.props as { article: Article };
+---
+<a class="card" href={`/blog/${article.slug}/`}>
+  <img src={article.image} alt={article.alt} loading="lazy" decoding="async" width="1200" height="630">
+  <div class="meta"><span class="tag">{article.category}</span><span>•</span><time datetime={article.dateISO}>{article.dateBn}</time></div>
+  <h2>{article.title}</h2>
+  <p>{article.description}</p>
+</a>
