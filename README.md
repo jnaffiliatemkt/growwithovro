@@ -34,3 +34,6 @@ Every article ends with Facebook + YouTube links; every YouTube description incl
 
 ## থাম্বনেইল নিয়ম (Ovro, 2026-12-16)
 প্রতিটা ভিডিও/ব্লগ/পোস্টে থাম্বনেইল বাধ্যতামূলক সব প্ল্যাটফর্মে: Facebook Reels কভার (Graph API POST /{video-id}/thumbnails, is_preferred=true), YouTube কাস্টম থাম্বনেইল, ব্লগ হোমপেজ কার্ড ছবি + আর্টিকেল hero + og:image (1200x630)। A স্টাইল: plain Indigo Clean gradient, বিশাল bold hook, হলুদ highlight, পরিষ্কার phone mockup। ছবি public/images/-এ রাখো (GitHub snapshot binary push হয় না, Vercel inline deploy-তে base64/upload_file দিয়ে যাবে)।
+
+## ব্লগ কার্ড ছবির আকার (Ovro, 2026-12-16)
+ব্লগ কার্ড/hero/og:image ছবি wide ছোট কার্ড আকারের হবে (1200x630), লম্বা (9:16) ভিডিও থাম্বনেইল নয় — লম্বা ছবি কার্ডে বেশি বড় দেখায়। A স্টাইল: plain Indigo Clean gradient, বড় hook, হলুদ highlight, Anek Bangla, ছোট phone mockup। ছবি public/images/*-card.jpg; GitHub snapshot binary push হয় না বলে কোডে absolute URL (grow-with-ovro.vercel.app/images/...) ব্যবহার হয়, ছবি inline Vercel deploy-তে ওই প্রজেক্টে যায়।
