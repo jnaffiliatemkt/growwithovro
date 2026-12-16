@@ -29,7 +29,7 @@ Deploy নোট: dist ফাইল create_deployment-এ utf-8 inline, projectS
 ## Cross-links (2026-12-16)
 - Facebook: https://www.facebook.com/1513433458517008
 - YouTube: https://youtube.com/@GrowwithOvro
-- Website: https://grow-with-ovro.vercel.app
+- Website: https://growwithovro.vercel.app
 Every article ends with Facebook + YouTube links; every YouTube description includes website + Facebook; every Facebook caption/details comment includes website blog + YouTube links.
 
 ## থাম্বনেইল নিয়ম (Ovro, 2026-12-16)
