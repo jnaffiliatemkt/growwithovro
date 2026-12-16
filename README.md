@@ -37,3 +37,6 @@ Every article ends with Facebook + YouTube links; every YouTube description incl
 
 ## ব্লগ কার্ড ছবির আকার (Ovro, 2026-12-16)
 ব্লগ কার্ড/hero/og:image ছবি wide ছোট কার্ড আকারের হবে (1200x630), লম্বা (9:16) ভিডিও থাম্বনেইল নয় — লম্বা ছবি কার্ডে বেশি বড় দেখায়। A স্টাইল: plain Indigo Clean gradient, বড় hook, হলুদ highlight, Anek Bangla, ছোট phone mockup। ছবি public/images/*-card.jpg; GitHub snapshot binary push হয় না বলে কোডে absolute URL (grow-with-ovro.vercel.app/images/...) ব্যবহার হয়, ছবি inline Vercel deploy-তে ওই প্রজেক্টে যায়।
+
+## ব্লগ হোমপেজ কার্ড স্টাইল (Ovro, 2026-12-16)
+অন্যান্য ব্লগের মতো কমপ্যাক্ট কার্ড গ্রিড: মোবাইলে ১ কলাম, ট্যাবলেটে ২, ডেস্কটপে ৩ কলাম। কার্ডে উপরে ছোট আয়ত ছবি (নির্দিষ্ট ছোট উচ্চতা 160px, object-fit:cover — লম্বা/বড় ছবি নয়), তার নিচে ছোট করে ক্যাটাগরি + তারিখ, তারপর টাইটেল (সর্বোচ্চ ২ লাইন), তার নিচে মেটা ডেসক্রিপশন/ছোট সারাংশ (সর্বোচ্চ ৩ লাইন)। নতুন আর্টিকেলের কার্ড এই একই ফরম্যাটে যোগ হবে।
