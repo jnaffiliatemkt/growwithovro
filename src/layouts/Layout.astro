@@ -36,18 +36,18 @@ main{max-width:1100px;margin:auto;padding:32px 20px}
 @media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}}
 .card{background:#1b1950;border:1px solid #3730a3;border-radius:14px;padding:0 0 16px;text-decoration:none;color:#fff;display:block;overflow:hidden;transition:border-color .2s,transform .2s}
-.card img{width:100%;height:160px;object-fit:cover;display:block}
+.card img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;display:block}
 .card .tag,.card h2,.card p,.card .meta{margin-left:16px;margin-right:16px}
 .card .meta{margin-top:12px;font-size:12.5px;color:#a5b4fc;display:flex;gap:8px;align-items:center}
 .card .tag{color:#facc15;font-weight:700}
-.hero-img{width:100%;max-width:760px;aspect-ratio:1200/630;object-fit:cover;border-radius:18px;border:1px solid #3730a3;display:block;margin:22px auto}
+.hero-img{width:100%;height:auto;max-width:760px;aspect-ratio:1200/630;object-fit:cover;border-radius:18px;border:1px solid #3730a3;display:block;margin:22px auto}
 .card:hover{border-color:#A5B4FC;transform:translateY(-3px)}
 .card h2{margin-top:6px;margin-bottom:6px;font-size:18px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .card p{color:#c7d2fe;font-size:14.5px;line-height:1.6;margin-top:0;margin-bottom:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 article{max-width:760px;margin:auto}article h1{font-size:clamp(28px,5vw,42px);line-height:1.35}
 article h2{color:#A5B4FC;margin-top:34px}.meta{color:#a5b4fc}
 .callout{background:#1b1950;border-left:5px solid #facc15;padding:16px 20px;border-radius:12px}
-.crumb{color:#a5b4fc;font-size:14px;margin-bottom:14px}.crumb a{color:#A5B4FC;text-decoration:none}.related{margin-top:40px}.related .grid{margin-top:16px}
+.crumb{color:#a5b4fc;font-size:14px;margin-bottom:14px}.crumb a{color:#A5B4FC;text-decoration:none}.related{margin-top:40px;width:min(1060px,calc(100vw - 40px));position:relative;left:50%;transform:translateX(-50%)}.related .grid{margin-top:16px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),340px))}
 footer{text-align:center;padding:34px 20px;color:#a5b4fc;border-top:1px solid #312E81}
 footer a{color:#fff;margin:0 10px}
 </style></head><body>
