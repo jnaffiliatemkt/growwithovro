@@ -45,3 +45,5 @@ Every article ends with Facebook + YouTube links; every YouTube description incl
 প্রতিদিন যতটা পোস্ট প্রকাশ হবে — ইমেজ পোস্ট হোক বা ভিডিও — ততটা ব্লগ আর্টিকেল এই সাইটে প্রকাশ হবে। প্রতিটা আর্টিকেল সংশ্লিষ্ট পোস্ট/ভিডিওর একই টপিকে: সব রকম কিওয়ার্ড রিসার্চ, কমপক্ষে ২৫০০ শব্দ, সুপার SEO চেকলিস্ট, ছোট wide কার্ড ছবি (1200x630), কমপ্যাক্ট কার্ড ফরম্যাট, internal linking। ভিডিও আর্টিকেলে ইন্ট্রোর পরে YouTubeEmbed। কোড GitHub repo jnaffiliatemkt/growwithovro-তে push করলেই Vercel অটো deploy হয়; প্রকাশের পর লাইভ যাচাই বাধ্যতামূলক।
 
 নোট (2026-12-16): Ovro অফলাইন থাকলেও অটো পোস্ট/ভিডিও/ব্লগ প্রকাশ চলতে থাকবে — GitHub push ও Vercel deploy-এর পারমিশন দেওয়া আছে।
+
+- 2026-12-16: GitHub push permission (Allow always) requested by Ovro for offline automation.
