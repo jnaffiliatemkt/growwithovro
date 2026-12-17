@@ -20,6 +20,46 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'qr-code-menu-restaurant-income-bangla',
+    title:
+      'মেনু কার্ডের জন্য অপেক্ষা? মোবাইলে ফ্রিতে QR কোড মেনু বানিয়ে রেস্টুরেন্ট থেকে ইনকাম',
+    description:
+      'QR code menu Bangla গাইড — digital menu Bangla ও restaurant marketing Bangla শিখে মোবাইলে ফ্রিতে QR মেনু সেটআপ সার্ভিস দিয়ে mobile diye income করার পূর্ণ পথ। ক্লায়েন্ট, রেট, সাধারণ ভুল, ৩০ দিনের পরিকল্পনা ও FAQসহ বিস্তারিত।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-17',
+    dateBn: '১৭ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/qr-code-menu-card.jpg',
+    alt: 'মেনু কার্ডের জন্য অপেক্ষা — মোবাইলে ফ্রিতে QR কোড মেনু বানিয়ে রেস্টুরেন্ট থেকে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'qr menu',
+      'digital menu',
+      'restaurant marketing',
+      'local business marketing',
+      'client',
+    ],
+    keywords: [
+      'qr code menu bangla',
+      'qr menu restaurant bangladesh',
+      'digital menu bangla',
+      'restaurant marketing bangla',
+      'local business marketing bangla',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'কিউআর কোড মেনু',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'google-business-profile-dokan-map-setup-income-bangla',
     title:
       'দোকান Google-এ নেই? মোবাইলে ফ্রিতে Google Business Profile সেটআপ সার্ভিস দিয়ে ইনকাম',
