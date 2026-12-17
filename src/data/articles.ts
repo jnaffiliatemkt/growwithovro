@@ -20,6 +20,46 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'google-business-profile-dokan-map-setup-income-bangla',
+    title:
+      'দোকান Google-এ নেই? মোবাইলে ফ্রিতে Google Business Profile সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Google Business Profile Bangla গাইড — google map e dokan add, local SEO Bangla ও local business marketing Bangla শিখে মোবাইলে ফ্রিতে দোকানের Map সেটআপ সার্ভিস দিয়ে mobile diye income করার পূর্ণ পথ, ক্লায়েন্ট, রেট, সাধারণ ভুল ও FAQসহ বিস্তারিত।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-17',
+    dateBn: '১৭ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/google-business-profile-card.jpg',
+    alt: 'দোকান Google-এ নেই — মোবাইলে ফ্রিতে Google Business Profile সেটআপ করে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'local seo',
+      'google business profile',
+      'google map',
+      'local business marketing',
+      'client',
+    ],
+    keywords: [
+      'google business profile bangla',
+      'google map e dokan add',
+      'local seo bangla',
+      'local business marketing bangla',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'গুগল ম্যাপে দোকান',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'facebook-reels-income-bangla-monetization-guide',
     title:
       'Facebook Reels-এ ভিউ আছে, টাকা নেই? মনিটাইজেশনের আসল শর্ত ও ইনভাইট পাওয়ার বাস্তব পথ',
