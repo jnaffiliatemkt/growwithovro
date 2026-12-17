@@ -20,6 +20,41 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'facebook-reels-income-bangla-monetization-guide',
+    title:
+      'Facebook Reels-এ ভিউ আছে, টাকা নেই? মনিটাইজেশনের আসল শর্ত ও ইনভাইট পাওয়ার বাস্তব পথ',
+    description:
+      'Facebook Reels income Bangla — facebook monetization Bangladesh ও facebook page income Bangla-র পূর্ণ গাইড। Content Monetization এখন ইনভাইট-অনলি, বাংলাদেশ ও বাংলা যোগ্য তালিকায়, Reels থেকে ইনকামের আসল শর্ত, সাধারণ ভুল, ৩০ দিনের পরিকল্পনা ও FAQসহ বিস্তারিত।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-17',
+    dateBn: '১৭ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/facebook-reels-income-card.jpg',
+    alt: 'Facebook Reels-এ ভিউ আছে টাকা নেই — মনিটাইজেশনের আসল শর্ত ও ইনভাইট পাওয়ার বাস্তব পথ',
+    tags: [
+      'facebook reels',
+      'facebook monetization',
+      'online income',
+      'free income',
+      'mobile income',
+      'content monetization',
+      'facebook page',
+      'video editing',
+      'capcut',
+    ],
+    keywords: [
+      'facebook reels income bangla',
+      'facebook monetization bangladesh',
+      'facebook page income bangla',
+      'reels theke income',
+      'ফেসবুক রিলস থেকে ইনকাম',
+      'ফেসবুক মনিটাইজেশন',
+      'content monetization invite',
+      'mobile diye income',
+      'online income bangla',
+    ],
+  },
+  {
     slug: 'student-mobile-free-online-income-bangladesh',
     title: 'ছাত্র হয়েও মোবাইলে ইনকাম! পড়াশোনার পাশাপাশি ফ্রিতে শুরু করার ৫টা বাস্তব পথ',
     description:
