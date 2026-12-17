@@ -20,6 +20,37 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'student-mobile-free-online-income-bangladesh',
+    title: 'ছাত্র হয়েও মোবাইলে ইনকাম! পড়াশোনার পাশাপাশি ফ্রিতে শুরু করার ৫টা বাস্তব পথ',
+    description:
+      'Student online income Bangladesh — mobile diye income ও ghore bose income-এর পূর্ণ গাইড। পড়াশোনার পাশাপাশি মোবাইলে ফ্রিতে শুরু করার ৫টা বাস্তব পথ, ৩০ দিনের পরিকল্পনা ও ক্লায়েন্ট পাওয়ার কৌশলসহ বিস্তারিত।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-17',
+    dateBn: '১৭ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/student-income-card.jpg',
+    alt: 'ছাত্র হয়েও মোবাইলে ইনকাম — পড়াশোনার পাশাপাশি ফ্রিতে শুরু করার ৫টা বাস্তব পথ',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'client',
+      'portfolio',
+      'capcut',
+      'canva',
+    ],
+    keywords: [
+      'student online income bangladesh',
+      'mobile diye income',
+      'ghore bose income',
+      'freelancing bangla',
+      'ছাত্রদের অনলাইন ইনকাম',
+      'মোবাইল দিয়ে ইনকাম',
+      'online income bangla',
+    ],
+  },
+  {
     slug: 'windows-update-bipod-naki-nirapod-bangla-guide',
     title: 'Windows আপডেট দিলেই বিপদ? আগে এটা জানুন!',
     description:

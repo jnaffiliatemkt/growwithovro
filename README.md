@@ -2,9 +2,9 @@
 বাংলা ব্লগ — ফ্রিতে অনলাইনে ইনকাম টিপস, প্রবলেম সলিউশন, টেক টিপস। Astro static, Vercel deploy.
 
 ## নতুন ভিডিও থেকে অটো ব্লগ
-1. `src/pages/blog/<keyword-slug>.astro` ফাইল বানাও (আগের আর্টিকেল কপি করে টাইটেল/ডেসক্রিপশন/বডি/YouTube লিংক বদলাও, schema date আপডেট)।
-2. `src/pages/index.astro`-তে নতুন কার্ড যোগ করো, internal link দাও।
-3. GitHub-এ push করলেই Vercel অটো ডিপ্লয় করবে। Sitemap অটো তৈরি হয়।
+1. `src/pages/blog/<keyword-slug>.astro` ফাইল বানাও (আগের আর্টিকেল কপি করে টাইটেল/ডেসক্রিপশন/বডি/YouTube লিংক বদলাও, schema date আপডেট), শেষে `<RelatedArticles currentSlug="<slug>" />` বসাও।
+2. `src/data/articles.ts`-এর তালিকার উপরে নতুন এন্ট্রি যোগ করো (সঠিক ক্যাটাগরি/ট্যাগ/কিওয়ার্ডসহ) — হোমপেজ কার্ড, RSS, রিলেভেন্ট সাজেশন আর সব ব্লগের ব্যাকলিংক অটো আসবে, হাতে কার্ড যোগ নয়।
+3. সরাসরি Vercel deploy: `python3 ~/workspace/custom-connectors/custom.vercel/bin/deploy.py --build`, তারপর GitHub push: `python3 ~/workspace/custom-connectors/custom.github/bin/push.py --message "<ব্লগ টাইটেল>"`। Sitemap অটো তৈরি হয়। লাইভ যাচাই বাধ্যতামূলক।
 
 ## আর্টিকেলে YouTube ভিডিও embed
 প্রতিটা ব্লগ আর্টিকেলে ভিডিও embed বাধ্যতামূলক:
@@ -39,7 +39,7 @@ Every article ends with Facebook + YouTube links; every YouTube description incl
 ব্লগ কার্ড/hero/og:image ছবি wide ছোট কার্ড আকারের হবে (1200x630), লম্বা (9:16) ভিডিও থাম্বনেইল নয় — লম্বা ছবি কার্ডে বেশি বড় দেখায়। A স্টাইল: plain Indigo Clean gradient, বড় hook, হলুদ highlight, Anek Bangla, ছোট phone mockup। ছবি public/images/*-card.jpg; GitHub snapshot binary push হয় না বলে কোডে absolute URL (grow-with-ovro.vercel.app/images/...) ব্যবহার হয়, ছবি inline Vercel deploy-তে ওই প্রজেক্টে যায়।
 
 ## ব্লগ হোমপেজ কার্ড স্টাইল (Ovro, 2026-12-16)
-অন্যান্য ব্লগের মতো কমপ্যাক্ট কার্ড গ্রিড: মোবাইলে ১ কলাম, ট্যাবলেটে ২, ডেস্কটপে ৩ কলাম। কার্ডে উপরে ছোট আয়ত ছবি (নির্দিষ্ট ছোট উচ্চতা 160px, object-fit:cover — লম্বা/বড় ছবি নয়), তার নিচে ছোট করে ক্যাটাগরি + তারিখ, তারপর টাইটেল (সর্বোচ্চ ২ লাইন), তার নিচে মেটা ডেসক্রিপশন/ছোট সারাংশ (সর্বোচ্চ ৩ লাইন)। নতুন আর্টিকেলের কার্ড এই একই ফরম্যাটে যোগ হবে।
+অন্যান্য ব্লগের মতো কমপ্যাক্ট কার্ড গ্রিড: মোবাইলে ১ কলাম, ট্যাবলেটে ২, ডেস্কটপে ৩ কলাম। ওয়েবসাইটে লম্বা/বড় ছবি নয় (Ovro, 2026-12-17: "এখন থেকে এটা মাথায় রাখবি"): কার্ড ছবি ছোট wide, aspect-ratio 1200/630, পুরা ছবি কাটা ছাড়া দেখা যাবে (fixed-height/object-fit:cover দিয়ে স্কয়ারে কাটা নয়); আর্টিকেল hero ছবিও ছোট wide (max-width 610px, max-height 320px, aspect-ratio 1200/630)। কার্ডে ছবির নিচে ছোট করে ক্যাটাগরি + তারিখ, তারপর টাইটেল (সর্বোচ্চ ২ লাইন), তার নিচে মেটা ডেসক্রিপশন/ছোট সারাংশ (সর্বোচ্চ ৩ লাইন)। নতুন আর্টিকেলের কার্ড ডেটা ফাইল থেকে এই একই ফরম্যাটে অটো আসবে।
 
 ## প্রতিদিন পোস্ট = ব্লগ (Ovro, 2026-12-16)
 প্রতিদিন যতটা পোস্ট প্রকাশ হবে — ইমেজ পোস্ট হোক বা ভিডিও — ততটা ব্লগ আর্টিকেল এই সাইটে প্রকাশ হবে। প্রতিটা আর্টিকেল সংশ্লিষ্ট পোস্ট/ভিডিওর একই টপিকে: সব রকম কিওয়ার্ড রিসার্চ, কমপক্ষে ২৫০০ শব্দ, সুপার SEO চেকলিস্ট, ছোট wide কার্ড ছবি (1200x630), কমপ্যাক্ট কার্ড ফরম্যাট, internal linking। ভিডিও আর্টিকেলে ইন্ট্রোর পরে YouTubeEmbed। কোড GitHub repo jnaffiliatemkt/growwithovro-তে push করলেই Vercel অটো deploy হয়; প্রকাশের পর লাইভ যাচাই বাধ্যতামূলক।
