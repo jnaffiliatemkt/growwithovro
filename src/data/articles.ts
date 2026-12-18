@@ -20,6 +20,53 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'facebook-content-calendar-caption-service-income-bangla',
+    title:
+      'পেজ আছে, পোস্ট নেই? মোবাইলে ফ্রিতে ৩০ দিনের কনটেন্ট ক্যালেন্ডার ও ক্যাপশন প্যাকেজ সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Content calendar Bangla গাইড — facebook page caption Bangla, caption writing Bangla ও facebook page management Bangla শিখে মোবাইলে ফ্রিতে ছোট ব্যবসার ৩০ দিনের কনটেন্ট ক্যালেন্ডার ও ক্যাপশন প্যাকেজ সার্ভিস দিয়ে mobile diye income করার পূর্ণ পথ। ক্লায়েন্ট, রেট, সাধারণ ভুল, ৩০ দিনের পরিকল্পনা ও FAQসহ বিস্তারিত।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-18',
+    dateBn: '১৮ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/content-calendar-service-card.jpg',
+    alt: 'পেজ আছে পোস্ট নেই — মোবাইলে ফ্রিতে ৩০ দিনের কনটেন্ট ক্যালেন্ডার ও ক্যাপশন প্যাকেজ সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'content calendar',
+      'caption writing',
+      'facebook page',
+      'social media marketing',
+      'local business marketing',
+      'small business',
+      'client',
+    ],
+    keywords: [
+      'content calendar bangla',
+      'facebook page caption bangla',
+      'caption writing bangla',
+      'facebook page management bangla',
+      'social media marketing bangla',
+      'ai diye income',
+      'local business marketing bangla',
+      'small business bangla',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'কনটেন্ট ক্যালেন্ডার',
+      'ফেসবুক পেজ ক্যাপশন',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'mobile-cv-making-service-income-bangla',
     title:
       'CV দেখেই বাদ? মোবাইলে ফ্রিতে CV বানানোর সার্ভিস দিয়ে ইনকাম',
