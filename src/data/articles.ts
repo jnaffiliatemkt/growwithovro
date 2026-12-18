@@ -20,6 +20,51 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'google-form-order-form-sheet-service-income-bangla',
+    title:
+      'ইনবক্সে অর্ডার, ঠিকানা কোথায়? মোবাইলে ফ্রিতে Google Form অর্ডার ফর্ম ও Sheet সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Google Form Bangla গাইড — order form Bangla, google sheets Bangla, facebook page order Bangla ও online seller Bangladesh শিখে মোবাইলে ফ্রিতে অনলাইন সেলারদের অর্ডার ফর্ম ও Sheet সেটআপ সার্ভিস দিয়ে mobile diye income করার পূর্ণ পথ। ক্লায়েন্ট, রেট, ভুল, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-18',
+    dateBn: '১৮ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/google-form-order-service-card.jpg',
+    alt: 'ইনবক্সে অর্ডার ঠিকানা কোথায় — মোবাইলে ফ্রিতে Google Form অর্ডার ফর্ম ও Sheet সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'google forms',
+      'google sheets',
+      'order form',
+      'online seller',
+      'facebook page',
+      'small business',
+      'client',
+    ],
+    keywords: [
+      'google form bangla',
+      'order form bangla',
+      'google sheets bangla',
+      'facebook page order bangla',
+      'online seller bangladesh',
+      'google form order bangla',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'গুগল ফর্ম',
+      'অর্ডার ফর্ম',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'facebook-content-calendar-caption-service-income-bangla',
     title:
       'পেজ আছে, পোস্ট নেই? মোবাইলে ফ্রিতে ৩০ দিনের কনটেন্ট ক্যালেন্ডার ও ক্যাপশন প্যাকেজ সার্ভিস দিয়ে ইনকাম',
