@@ -20,6 +20,52 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'mobile-presentation-slide-making-service-income-bangla',
+    title:
+      'স্লাইড দেখে সবাই ঘুমায়? মোবাইলে ফ্রিতে প্রেজেন্টেশন স্লাইড বানানোর সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Presentation banano Bangla গাইড — slide banano mobile, powerpoint Bangla, presentation design Bangla ও google slides Bangla শিখে মোবাইলে ফ্রিতে ছাত্র, শিক্ষক ও ছোট ব্যবসার প্রেজেন্টেশন স্লাইড সাজানোর সার্ভিস দিয়ে mobile diye income করার পূর্ণ পথ। ক্লায়েন্ট, রেট, সাধারণ ভুল, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-18',
+    dateBn: '১৮ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/presentation-slide-service-card.jpg',
+    alt: 'স্লাইড দেখে সবাই ঘুমায় — মোবাইলে ফ্রিতে প্রেজেন্টেশন স্লাইড বানানোর সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'presentation design',
+      'slide design',
+      'canva',
+      'google slides',
+      'graphic design',
+      'client',
+      'portfolio',
+    ],
+    keywords: [
+      'presentation banano bangla',
+      'slide banano mobile',
+      'powerpoint bangla',
+      'presentation design bangla',
+      'google slides bangla',
+      'canva presentation bangla',
+      'presentation slide banano',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'প্রেজেন্টেশন বানানো',
+      'স্লাইড বানানো',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'google-form-order-form-sheet-service-income-bangla',
     title:
       'ইনবক্সে অর্ডার, ঠিকানা কোথায়? মোবাইলে ফ্রিতে Google Form অর্ডার ফর্ম ও Sheet সেটআপ সার্ভিস দিয়ে ইনকাম',
