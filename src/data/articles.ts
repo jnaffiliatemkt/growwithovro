@@ -20,6 +20,49 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'mobile-product-photo-editing-service-income-bangla',
+    title:
+      'পণ্যের ছবি দেখে ক্রেতা পালায়? মোবাইলে ফ্রিতে প্রোডাক্ট ছবি এডিট সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Product photo editing Bangla গাইড — background remove bangla, online shop photo editing ও mobile diye income শিখে মোবাইলে ফ্রিতে অনলাইন বিক্রেতাদের ছবি সাজানোর সার্ভিস দিয়ে ইনকাম করার পূর্ণ পথ। ক্লায়েন্ট, রেট, সাধারণ ভুল, ৩০ দিনের পরিকল্পনা ও FAQসহ বিস্তারিত।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-18',
+    dateBn: '১৮ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/product-photo-editing-card.jpg',
+    alt: 'পণ্যের ছবি দেখে ক্রেতা পালায় — মোবাইলে ফ্রিতে প্রোডাক্ট ছবি এডিট সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'product photo editing',
+      'background remove',
+      'online shop',
+      'local business marketing',
+      'client',
+    ],
+    keywords: [
+      'product photo editing bangla',
+      'background remove bangla',
+      'online shop photo editing',
+      'photo editing diye income',
+      'mobile photo editing bangla',
+      'online shop bangla',
+      'local business marketing bangla',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'প্রোডাক্ট ছবি এডিট',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'whatsapp-business-catalog-setup-income-bangla',
     title:
       'দোকান আছে, WhatsApp-এ পণ্য নেই? মোবাইলে ফ্রিতে WhatsApp Business ক্যাটালগ সেটআপ সার্ভিস দিয়ে ইনকাম',
