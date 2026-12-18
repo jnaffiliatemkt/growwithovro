@@ -20,6 +20,49 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'mobile-cv-making-service-income-bangla',
+    title:
+      'CV দেখেই বাদ? মোবাইলে ফ্রিতে CV বানানোর সার্ভিস দিয়ে ইনকাম',
+    description:
+      'CV banano Bangla গাইড — mobile diye CV banano, CV format Bangladesh ও resume banano mobile শিখে মোবাইলে ফ্রিতে চাকরিপ্রার্থীদের CV বানানোর সার্ভিস দিয়ে mobile diye income করার পূর্ণ পথ। ক্লায়েন্ট, রেট, সাধারণ ভুল, ৩০ দিনের পরিকল্পনা ও FAQসহ বিস্তারিত।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-18',
+    dateBn: '১৮ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/cv-making-service-card.jpg',
+    alt: 'CV দেখেই বাদ — মোবাইলে ফ্রিতে CV বানানোর সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'cv making',
+      'resume writing',
+      'job seekers',
+      'client',
+      'portfolio',
+    ],
+    keywords: [
+      'cv banano bangla',
+      'mobile diye cv banano',
+      'cv format bangladesh',
+      'resume banano mobile',
+      'cv baniye income',
+      'chakrir cv bangla',
+      'cv maker bangla',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'সিভি বানানো',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'mobile-product-photo-editing-service-income-bangla',
     title:
       'পণ্যের ছবি দেখে ক্রেতা পালায়? মোবাইলে ফ্রিতে প্রোডাক্ট ছবি এডিট সার্ভিস দিয়ে ইনকাম',
