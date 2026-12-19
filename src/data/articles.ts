@@ -20,6 +20,51 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'muse-video-2-ai-video-bangla-guide',
+    title:
+      'ক্যামেরা ছাড়াই সিনেমা?! এক প্রম্পটে সাউন্ডসহ AI ভিডিও — Muse Video 2 বাংলা গাইড',
+    description:
+      'AI video Bangla গাইড — Muse Video 2, ai diye video banano, text to video ai Bangla ও ai diye income শিখুন। এক প্রম্পটে সাউন্ডসহ ৩০ সেকেন্ডের AI ভিডিও, প্রম্পট গঠন, সিন ভাগ, কথায় এডিট ও এক্সটেন্ড, Reels-এ ব্যবহার, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ পূর্ণ গাইড।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-19',
+    dateBn: '১৯ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/muse-video-2-card.jpg',
+    alt: 'ক্যামেরা ছাড়াই সিনেমা — এক প্রম্পটে সাউন্ডসহ AI ভিডিও Muse Video 2 বাংলা গাইড',
+    tags: [
+      'ai video',
+      'muse ai',
+      'text to video',
+      'ai tools',
+      'mobile income',
+      'online income',
+      'content creation',
+      'facebook reels',
+      'youtube shorts',
+      'video editing',
+      'free income',
+      'student income',
+    ],
+    keywords: [
+      'ai video bangla',
+      'muse video 2',
+      'ai diye video banano',
+      'text to video ai bangla',
+      'ai video maker bangla',
+      'prompt diye video banano',
+      'ai diye income',
+      'mobile diye income',
+      'online income bangla',
+      'facebook reels ai video',
+      'youtube shorts ai video',
+      'ghore bose income',
+      'এআই ভিডিও বানানো',
+      'প্রম্পট দিয়ে ভিডিও',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+    ],
+  },
+  {
     slug: 'digital-invitation-card-making-service-income-bangla',
     title:
       'কার্ড ছাপাতে হাজার টাকা? মোবাইলে ফ্রিতে ডিজিটাল দাওয়াত কার্ড বানানোর সার্ভিস দিয়ে ইনকাম',
