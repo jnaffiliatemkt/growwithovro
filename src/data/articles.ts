@@ -20,6 +20,54 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'youtube-thumbnail-making-service-income-bangla',
+    title:
+      'ভিডিও ভালো, ক্লিক নেই? মোবাইলে ফ্রিতে YouTube থাম্বনেইল বানানোর সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Thumbnail banano Bangla গাইড — youtube thumbnail Bangla, mobile diye thumbnail banano, thumbnail maker Bangla ও canva thumbnail Bangla শিখে মোবাইলে ফ্রিতে ছোট ইউটিউবার ও ক্রিয়েটরদের থাম্বনেইল বানানোর সার্ভিস দিয়ে mobile diye income করার পূর্ণ পথ। ক্লায়েন্ট, রেট, সাধারণ ভুল, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-19',
+    dateBn: '১৯ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/youtube-thumbnail-service-card.jpg',
+    alt: 'ভিডিও ভালো ক্লিক নেই — মোবাইলে ফ্রিতে YouTube থাম্বনেইল বানানোর সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'youtube thumbnail',
+      'thumbnail design',
+      'canva',
+      'pixellab',
+      'graphic design',
+      'content creator',
+      'client',
+      'portfolio',
+    ],
+    keywords: [
+      'thumbnail banano bangla',
+      'youtube thumbnail bangla',
+      'mobile diye thumbnail banano',
+      'thumbnail maker bangla',
+      'canva thumbnail bangla',
+      'pixellab thumbnail bangla',
+      'youtube thumbnail size',
+      'thumbnail design bangla',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'থাম্বনেইল বানানো',
+      'ইউটিউব থাম্বনেইল',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'mobile-presentation-slide-making-service-income-bangla',
     title:
       'স্লাইড দেখে সবাই ঘুমায়? মোবাইলে ফ্রিতে প্রেজেন্টেশন স্লাইড বানানোর সার্ভিস দিয়ে ইনকাম',
