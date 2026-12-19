@@ -20,6 +20,51 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'dokan-hisab-google-sheet-service-income-bangla',
+    title:
+      'খাতায় হিসাব হারায়? মোবাইলে ফ্রিতে দোকানের Google Sheet হিসাব সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Google Sheet Bangla গাইড — dokan hisab, google sheets bangla, hisab rakhar app ও mobile diye income শিখে মোবাইলে ফ্রিতে দোকানের বিক্রি, খরচ, বাকি ও স্টকের হিসাবের শিট সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। ক্লায়েন্ট, প্যাকেজ, রেট, সাধারণ ভুল, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-19',
+    dateBn: '১৯ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/dokan-hisab-google-sheet-service-card.jpg',
+    alt: 'খাতায় হিসাব হারায় — মোবাইলে ফ্রিতে দোকানের Google Sheet হিসাব সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'google sheets',
+      'dokan hisab',
+      'small business',
+      'online seller',
+      'client',
+      'portfolio',
+    ],
+    keywords: [
+      'google sheet bangla',
+      'dokan hisab',
+      'google sheets bangla',
+      'hisab rakhar app',
+      'dokaner hisab',
+      'google sheets bangla tutorial',
+      'mobile diye income',
+      'online income bangla',
+      'online income bangladesh',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'দোকানের হিসাব',
+      'বাকির খাতা',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'whatsapp-business-auto-reply-setup-service-income-bangla',
     title:
       'রাতের মেসেজ মিস মানেই বিক্রি শেষ?! WhatsApp Business অটো রিপ্লাই সেটআপ সার্ভিসে ফ্রিতে ইনকাম',
