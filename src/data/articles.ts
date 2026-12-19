@@ -20,6 +20,53 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'whatsapp-business-auto-reply-setup-service-income-bangla',
+    title:
+      'রাতের মেসেজ মিস মানেই বিক্রি শেষ?! WhatsApp Business অটো রিপ্লাই সেটআপ সার্ভিসে ফ্রিতে ইনকাম',
+    description:
+      'WhatsApp business auto reply Bangla গাইড — whatsapp diye income, mobile diye income ও online income bangla শিখুন। Greeting, Away ও Quick Replies সেটআপ করে অনলাইন সেলারদের সার্ভিস দিয়ে ফ্রিতে ইনকামের পূর্ণ পথ: ক্লায়েন্ট, প্যাকেজ, রেট, সাধারণ ভুল, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-19',
+    dateBn: '১৯ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/whatsapp-auto-reply-service-card.jpg',
+    alt: 'রাতের মেসেজ মিস মানেই বিক্রি শেষ — WhatsApp Business অটো রিপ্লাই সেটআপ সার্ভিসে ফ্রিতে ইনকাম',
+    tags: [
+      'whatsapp business',
+      'auto reply',
+      'mobile income',
+      'online income',
+      'free income',
+      'student income',
+      'freelancing',
+      'online seller',
+      'small business',
+      'client',
+      'quick reply',
+      'customer service',
+    ],
+    keywords: [
+      'whatsapp business auto reply bangla',
+      'whatsapp auto reply setup',
+      'whatsapp business bangla tutorial',
+      'whatsapp diye income',
+      'mobile diye income',
+      'online income bangla',
+      'online income bangladesh',
+      'freelancing bangla',
+      'ghore bose income',
+      'student online income bangladesh',
+      'whatsapp quick reply bangla',
+      'whatsapp greeting message',
+      'whatsapp away message',
+      'হোয়াটসঅ্যাপ অটো রিপ্লাই',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ঘরে বসে ইনকাম',
+      'ছাত্রদের ইনকাম',
+    ],
+  },
+  {
     slug: 'muse-video-2-ai-video-bangla-guide',
     title:
       'ক্যামেরা ছাড়াই সিনেমা?! এক প্রম্পটে সাউন্ডসহ AI ভিডিও — Muse Video 2 বাংলা গাইড',
