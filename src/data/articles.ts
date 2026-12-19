@@ -20,6 +20,53 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'digital-invitation-card-making-service-income-bangla',
+    title:
+      'কার্ড ছাপাতে হাজার টাকা? মোবাইলে ফ্রিতে ডিজিটাল দাওয়াত কার্ড বানানোর সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Invitation card Bangla গাইড — digital invitation card Bangla, biye card design, biyer card banano ও canva invitation card শিখে মোবাইলে ফ্রিতে বিয়ে, জন্মদিন ও আকিকার ডিজিটাল দাওয়াত কার্ড বানানোর সার্ভিস দিয়ে mobile diye income করার পূর্ণ পথ। ক্লায়েন্ট, রেট, সাধারণ ভুল, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-19',
+    dateBn: '১৯ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/digital-invitation-card-service-card.jpg',
+    alt: 'কার্ড ছাপাতে হাজার টাকা — মোবাইলে ফ্রিতে ডিজিটাল দাওয়াত কার্ড বানানোর সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'invitation card',
+      'wedding card',
+      'card design',
+      'canva',
+      'graphic design',
+      'client',
+      'portfolio',
+    ],
+    keywords: [
+      'invitation card bangla',
+      'digital invitation card bangla',
+      'biye card design',
+      'biyer card banano',
+      'wedding invitation card bangla',
+      'canva invitation card',
+      'jonmodin card banano',
+      'dawat card bangla',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'দাওয়াত কার্ড',
+      'বিয়ের কার্ড বানানো',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'youtube-thumbnail-making-service-income-bangla',
     title:
       'ভিডিও ভালো, ক্লিক নেই? মোবাইলে ফ্রিতে YouTube থাম্বনেইল বানানোর সার্ভিস দিয়ে ইনকাম',
