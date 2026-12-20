@@ -20,6 +20,50 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'google-vids-free-ai-video-bangla-guide',
+    title:
+      'Gmail অ্যাকাউন্টেই ২৫টা AI ভিডিও ফ্রি?! Google Vids বাংলা গাইড — ৩১ জানুয়ারি পর্যন্ত অফার',
+    description:
+      'Google Vids Bangla গাইড — free ai video bangla, google vids bangla tutorial, ai diye video banano ও text to video ai bangla শিখুন। Gmail অ্যাকাউন্টেই ৩১ জানুয়ারি ২০২৭ পর্যন্ত সর্বোচ্চ ২৫টা AI ভিডিও ফ্রি, প্রম্পট লেখা, Reels-এ ব্যবহার, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ পূর্ণ গাইড।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-20',
+    dateBn: '২০ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/google-vids-free-ai-video-card.jpg',
+    alt: 'Gmail অ্যাকাউন্টেই ২৫টা AI ভিডিও ফ্রি — Google Vids বাংলা গাইড',
+    tags: [
+      'ai video',
+      'google vids',
+      'ai tools',
+      'free ai video',
+      'text to video',
+      'online income',
+      'mobile income',
+      'ai income',
+      'reels',
+      'youtube shorts',
+    ],
+    keywords: [
+      'google vids bangla',
+      'google vids bangla tutorial',
+      'free ai video bangla',
+      'ai diye video banano',
+      'ai video bangla',
+      'text to video ai bangla',
+      'ai diye income',
+      'ai tools bangla',
+      'mobile diye income',
+      'online income bangla',
+      'এআই ভিডিও',
+      'এআই দিয়ে ভিডিও বানানো',
+      'ফ্রি এআই ভিডিও',
+      'এআই দিয়ে ইনকাম',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'প্রম্পট লেখার নিয়ম',
+    ],
+  },
+  {
     slug: 'digital-business-card-qr-service-income-bangla',
     title:
       'কার্ড হারালেই নম্বর শেষ? মোবাইলে ফ্রিতে QR ডিজিটাল বিজনেস কার্ড বানানোর সার্ভিস দিয়ে ইনকাম',
