@@ -20,6 +20,49 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'passport-size-photo-service-income-bangla',
+    title:
+      'স্টুডিওতে না গিয়েই পাসপোর্ট সাইজ ছবি? মোবাইলে ফ্রিতে বানানোর সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Passport size photo Bangla গাইড — passport size chobi banano, job application photo 300x300, photo background change bangla ও mobile diye income শিখে মোবাইলে ফ্রিতে পাসপোর্ট সাইজ ছবি বানানোর সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। মাপ, টুল, ক্লায়েন্ট, প্যাকেজ, প্রাইভেসি, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-20',
+    dateBn: '২০ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/passport-size-photo-service-card.jpg',
+    alt: 'স্টুডিও ছাড়াই পাসপোর্ট সাইজ ছবি — মোবাইলে ফ্রিতে বানানোর সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'passport size photo',
+      'photo editing',
+      'job application',
+      'client',
+    ],
+    keywords: [
+      'passport size photo bangla',
+      'passport size chobi banano',
+      'job application photo 300x300',
+      'photo background change bangla',
+      'passport photo maker free',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'পাসপোর্ট সাইজ ছবি',
+      'পাসপোর্ট সাইজ ছবি বানানো',
+      'চাকরির আবেদনের ছবি',
+      'ছবির ব্যাকগ্রাউন্ড সাদা করা',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'wedding-video-invitation-card-canva-income-bangla',
     title:
       'বিয়ের ভিডিও দাওয়াত কার্ড মোবাইলেই বানিয়ে আয়?! Canva ফ্রি টেমপ্লেটে WhatsApp ভিডিও কার্ড সার্ভিসের পূর্ণ গাইড',
