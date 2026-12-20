@@ -20,6 +20,51 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'wedding-video-invitation-card-canva-income-bangla',
+    title:
+      'বিয়ের ভিডিও দাওয়াত কার্ড মোবাইলেই বানিয়ে আয়?! Canva ফ্রি টেমপ্লেটে WhatsApp ভিডিও কার্ড সার্ভিসের পূর্ণ গাইড',
+    description:
+      'Wedding invitation video Bangla গাইড — digital invitation card bangla, biye r dawat card, canva bangla tutorial ও mobile diye income শিখে মোবাইলে ফ্রিতে বিয়ের ভিডিও দাওয়াত কার্ড বানানোর সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। স্যাম্পল, ক্লায়েন্ট, প্যাকেজ, রেট, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-20',
+    dateBn: '২০ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/wedding-video-invitation-card-service-card.jpg',
+    alt: 'বিয়ের ভিডিও দাওয়াত কার্ড মোবাইলেই বানিয়ে ইনকাম — Canva ফ্রি টেমপ্লেটে WhatsApp ভিডিও কার্ড',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'wedding invitation',
+      'video invitation card',
+      'digital invitation card',
+      'canva design',
+      'client',
+    ],
+    keywords: [
+      'wedding invitation video bangla',
+      'digital invitation card bangla',
+      'biye r dawat card',
+      'canva bangla tutorial',
+      'whatsapp invitation video',
+      'wedding card design bangla',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'বিয়ের ভিডিও দাওয়াত কার্ড',
+      'ডিজিটাল দাওয়াত কার্ড',
+      'বিয়ের কার্ড বানানো',
+      'ক্যানভা বাংলা',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'google-vids-free-ai-video-bangla-guide',
     title:
       'Gmail অ্যাকাউন্টেই ২৫টা AI ভিডিও ফ্রি?! Google Vids বাংলা গাইড — ৩১ জানুয়ারি পর্যন্ত অফার',
