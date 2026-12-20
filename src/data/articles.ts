@@ -20,6 +20,49 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'mobile-pdf-scan-document-service-income-bangla',
+    title:
+      'কাগজের ছবি ঝাপসা? মোবাইলে ফ্রিতে PDF স্ক্যান সার্ভিস দিয়ে ইনকাম',
+    description:
+      'PDF scan Bangla গাইড — mobile diye pdf banano, document scan bangla, pdf scan bangla ও mobile diye income শিখে মোবাইলে ফ্রিতে ছাত্র ও চাকরিপ্রার্থীদের ডকুমেন্ট স্ক্যান, মার্জ ও সাইজ কমানোর সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। ক্লায়েন্ট, প্যাকেজ, রেট, গোপনীয়তা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-20',
+    dateBn: '২০ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/mobile-pdf-scan-service-card.jpg',
+    alt: 'কাগজের ছবি ঝাপসা — মোবাইলে ফ্রিতে PDF স্ক্যান সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'pdf scan',
+      'document scan',
+      'client',
+      'portfolio',
+      'small business',
+    ],
+    keywords: [
+      'pdf scan bangla',
+      'mobile diye pdf banano',
+      'document scan bangla',
+      'mobile scanner bangla',
+      'pdf banano bangla',
+      'mobile diye income',
+      'online income bangla',
+      'online income bangladesh',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'পিডিএফ স্ক্যান',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+      'ঘরে বসে ইনকাম',
+    ],
+  },
+  {
     slug: 'dokan-hisab-google-sheet-service-income-bangla',
     title:
       'খাতায় হিসাব হারায়? মোবাইলে ফ্রিতে দোকানের Google Sheet হিসাব সেটআপ সার্ভিস দিয়ে ইনকাম',
