@@ -20,6 +20,50 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'digital-business-card-qr-service-income-bangla',
+    title:
+      'কার্ড হারালেই নম্বর শেষ? মোবাইলে ফ্রিতে QR ডিজিটাল বিজনেস কার্ড বানানোর সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Digital business card Bangla গাইড — qr code banano bangla, digital business card bangla, visiting card design bangla ও mobile diye income শিখে মোবাইলে ফ্রিতে দোকান ও সেলারদের জন্য QR ডিজিটাল বিজনেস কার্ড বানানোর সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। ক্লায়েন্ট, প্যাকেজ, রেট, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-20',
+    dateBn: '২০ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/digital-business-card-qr-service-card.jpg',
+    alt: 'কার্ড হারালেই নম্বর শেষ — মোবাইলে ফ্রিতে QR ডিজিটাল বিজনেস কার্ড বানানোর সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'digital business card',
+      'qr code',
+      'visiting card',
+      'small business',
+      'client',
+    ],
+    keywords: [
+      'digital business card bangla',
+      'qr code banano bangla',
+      'visiting card design bangla',
+      'business card banano bangla',
+      'qr code diye income',
+      'mobile diye income',
+      'online income bangla',
+      'online income bangladesh',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'ডিজিটাল বিজনেস কার্ড',
+      'কিউআর কোড বানানো',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+      'ঘরে বসে ইনকাম',
+    ],
+  },
+  {
     slug: 'mobile-pdf-scan-document-service-income-bangla',
     title:
       'কাগজের ছবি ঝাপসা? মোবাইলে ফ্রিতে PDF স্ক্যান সার্ভিস দিয়ে ইনকাম',
