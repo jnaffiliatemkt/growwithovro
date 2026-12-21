@@ -20,6 +20,52 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'mobile-calendar-design-service-income-bangla',
+    title:
+      'নতুন বছরে দোকানের ক্যালেন্ডার নেই? মোবাইলে ফ্রিতে ২০২৭ ক্যালেন্ডার ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Calendar design Bangla গাইড — 2027 calendar design, dokan calendar banano, canva calendar bangla, new year calendar design ও mobile diye income শিখে মোবাইলে ফ্রিতে দোকান, কোচিং ও প্রতিষ্ঠানের ক্যালেন্ডার ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। নমুনা, ক্লায়েন্ট, প্যাকেজ, প্রিন্ট ফাইল, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-21',
+    dateBn: '২১ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/calendar-design-service-card.jpg',
+    alt: 'নতুন বছরে দোকানের ক্যালেন্ডার মোবাইলেই ফ্রিতে — ২০২৭ ক্যালেন্ডার ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'canva design',
+      'calendar design',
+      'new year',
+      'small business',
+      'client',
+    ],
+    keywords: [
+      'calendar design bangla',
+      '2027 calendar design',
+      'dokan calendar banano',
+      'canva calendar bangla',
+      'new year calendar design',
+      'wall calendar design',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'ক্যালেন্ডার ডিজাইন',
+      '২০২৭ ক্যালেন্ডার',
+      'দোকানের ক্যালেন্ডার বানানো',
+      'নতুন বছরের ক্যালেন্ডার',
+      'ক্যানভা বাংলা',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'tuition-coaching-admission-poster-design-service-income-bangla',
     title:
       'ভর্তি মৌসুমে পোস্টার নেই মানেই ছাত্র কম? মোবাইলে ফ্রিতে টিউশন-কোচিং পোস্টার ডিজাইন সার্ভিস দিয়ে ইনকাম',
