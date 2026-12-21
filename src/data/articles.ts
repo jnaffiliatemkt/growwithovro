@@ -20,6 +20,54 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'mobile-logo-design-service-income-bangla',
+    title:
+      'দোকানের লোগো নেই মানেই ব্র্যান্ড দুর্বল? মোবাইলে ফ্রিতে লোগো ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Logo design Bangla গাইড — logo banano, canva logo design, dokaner logo banano, free logo maker bangla ও mobile diye income শিখে মোবাইলে ফ্রিতে ছোট ব্যবসা ও অনলাইন পেজের লোগো ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। নমুনা, ক্লায়েন্ট, প্যাকেজ, ফাইল ফরম্যাট, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-21',
+    dateBn: '২১ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/mobile-logo-design-service-card.jpg',
+    alt: 'দোকানের লোগো মোবাইলেই ফ্রিতে — লোগো ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'canva design',
+      'logo design',
+      'small business',
+      'branding',
+      'client',
+    ],
+    keywords: [
+      'logo design bangla',
+      'logo banano',
+      'canva logo design',
+      'mobile diye logo design',
+      'free logo maker bangla',
+      'dokaner logo banano',
+      'business logo design bangla',
+      'logo design service bangladesh',
+      'canva bangla tutorial',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'লোগো ডিজাইন',
+      'লোগো বানানো',
+      'দোকানের লোগো',
+      'ব্যবসার লোগো',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'canva-invoice-receipt-template-service-income-bangla',
     title:
       'হাতে লেখা রসিদের দিন শেষ?! মোবাইলে ফ্রিতে Canva ইনভয়েস বানিয়ে আয়ের পূর্ণ গাইড',
