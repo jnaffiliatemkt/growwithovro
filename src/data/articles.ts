@@ -20,6 +20,52 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'tuition-coaching-admission-poster-design-service-income-bangla',
+    title:
+      'ভর্তি মৌসুমে পোস্টার নেই মানেই ছাত্র কম? মোবাইলে ফ্রিতে টিউশন-কোচিং পোস্টার ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Tuition poster design Bangla গাইড — coaching admission poster, canva poster design bangla, vorti poster banano ও mobile diye income শিখে মোবাইলে ফ্রিতে টিউশন ও কোচিংয়ের ভর্তি পোস্টার ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। নমুনা, ক্লায়েন্ট, প্যাকেজ, রেট, বাংলা বানান যাচাই, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-21',
+    dateBn: '২১ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/tuition-coaching-admission-poster-service-card.jpg',
+    alt: 'ভর্তির পোস্টার মোবাইলেই ফ্রিতে — টিউশন ও কোচিং পোস্টার ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'canva design',
+      'poster design',
+      'tuition',
+      'coaching',
+      'client',
+    ],
+    keywords: [
+      'tuition poster design bangla',
+      'coaching admission poster',
+      'canva poster design bangla',
+      'vorti poster banano',
+      'poster design bangla',
+      'canva bangla tutorial',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'টিউশন পোস্টার ডিজাইন',
+      'ভর্তি পোস্টার বানানো',
+      'কোচিং ভর্তি বিজ্ঞাপন',
+      'পোস্টার ডিজাইন বাংলা',
+      'ক্যানভা বাংলা',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'passport-size-photo-service-income-bangla',
     title:
       'স্টুডিওতে না গিয়েই পাসপোর্ট সাইজ ছবি? মোবাইলে ফ্রিতে বানানোর সার্ভিস দিয়ে ইনকাম',
