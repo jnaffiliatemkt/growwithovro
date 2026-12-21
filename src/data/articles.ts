@@ -20,6 +20,52 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'claude-motion-graphics-video-bangla-guide',
+    title:
+      'কোডিং ছাড়াই Claude দিয়ে Motion Graphics ভিডিও ফ্রিতে?! বাংলা ভয়েসসহ পূর্ণ গাইড',
+    description:
+      'Claude AI Bangla গাইড — motion graphics bangla, ai motion graphics free, claude diye video banano, ai diye video baniye taka income ও free ai video bangla শিখে কোডিং ছাড়াই ফ্রি প্ল্যানে শুরু করে বাংলা ভয়েসসহ Reels বানানোর পূর্ণ পথ। স্ক্রিপ্ট, প্রম্পট, উদাহরণ, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-21',
+    dateBn: '২১ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/claude-motion-graphics-video-card.jpg',
+    alt: 'কোডিং ছাড়াই Motion Graphics — Claude AI দিয়ে ফ্রিতে বাংলা ভয়েসসহ Reels',
+    tags: [
+      'ai tools',
+      'ai video',
+      'claude ai',
+      'motion graphics',
+      'online income',
+      'free income',
+      'mobile income',
+      'student income',
+      'video editing',
+      'content creation',
+    ],
+    keywords: [
+      'claude ai bangla tutorial',
+      'motion graphics bangla',
+      'ai motion graphics free',
+      'claude diye video banano',
+      'ai diye video baniye taka income',
+      'free ai video bangla',
+      'ai video bangla tutorial',
+      'ai tools bangla',
+      'ai diye income',
+      'online income bangla',
+      'mobile diye income',
+      'student online income bangladesh',
+      'ghore bose income',
+      'এআই দিয়ে ভিডিও বানানো',
+      'মোশন গ্রাফিকস',
+      'ফ্রি এআই ভিডিও',
+      'এআই দিয়ে ইনকাম',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+    ],
+  },
+  {
     slug: 'mobile-calendar-design-service-income-bangla',
     title:
       'নতুন বছরে দোকানের ক্যালেন্ডার নেই? মোবাইলে ফ্রিতে ২০২৭ ক্যালেন্ডার ডিজাইন সার্ভিস দিয়ে ইনকাম',
