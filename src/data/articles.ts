@@ -20,6 +20,53 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'canva-invoice-receipt-template-service-income-bangla',
+    title:
+      'হাতে লেখা রসিদের দিন শেষ?! মোবাইলে ফ্রিতে Canva ইনভয়েস বানিয়ে আয়ের পূর্ণ গাইড',
+    description:
+      'Canva Bangla গাইড — invoice design bangla, invoice template canva, canva bangla tutorial, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে প্রফেশনাল ইনভয়েস/রসিদ বানিয়ে অনলাইন সেলার ও ছোট ব্যবসাকে সার্ভিস দেওয়ার পূর্ণ পথ। ৫ ধাপ, উদাহরণ, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-21',
+    dateBn: '২১ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/canva-invoice-receipt-service-card.jpg',
+    alt: 'হাতে লেখা রসিদের দিন শেষ — মোবাইলে ফ্রিতে Canva ইনভয়েস বানিয়ে সার্ভিস দিয়ে আয়',
+    tags: [
+      'online income',
+      'mobile income',
+      'canva',
+      'invoice design',
+      'freelancing',
+      'small business',
+      'student income',
+      'free income',
+      'design service',
+      'online seller',
+    ],
+    keywords: [
+      'invoice design bangla',
+      'invoice template canva',
+      'canva bangla tutorial',
+      'canva mobile tutorial',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'cash memo design',
+      'small business bangladesh',
+      'online seller bangladesh',
+      'ইনভয়েস বানানো',
+      'রসিদ বানানো',
+      'ক্যানভা বাংলা',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+      'ছাত্রদের ইনকাম',
+      'bangla tutorial',
+    ],
+  },
+  {
     slug: 'claude-motion-graphics-video-bangla-guide',
     title:
       'কোডিং ছাড়াই Claude দিয়ে Motion Graphics ভিডিও ফ্রিতে?! বাংলা ভয়েসসহ পূর্ণ গাইড',
