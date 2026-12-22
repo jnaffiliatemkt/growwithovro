@@ -20,6 +20,53 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'price-list-rate-chart-design-service-income-bangla',
+    title:
+      'প্রাইস লিস্ট দেখলেই ক্রেতা থামবে? মোবাইলে ফ্রিতে প্রাইস লিস্ট ও রেট চার্ট ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Price list design Bangla গাইড — price list banano, rate chart design, dokaner price list, salon price list, canva price list ও mobile diye income শিখে মোবাইলে ফ্রিতে দোকান, সেলুন, কোচিং ও সার্ভিস ব্যবসার প্রাইস লিস্ট ও রেট চার্ট ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সাইজ, ছাপা, নমুনা, ক্লায়েন্ট, প্যাকেজ, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-22',
+    dateBn: '২২ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/price-list-rate-chart-service-card.jpg',
+    alt: 'প্রাইস লিস্ট দেখলেই ক্রেতা থামবে — মোবাইলে ফ্রিতে প্রাইস লিস্ট ও রেট চার্ট ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'canva design',
+      'price list design',
+      'rate chart',
+      'small business',
+      'salon',
+    ],
+    keywords: [
+      'price list design bangla',
+      'price list banano',
+      'rate chart design',
+      'dokaner price list',
+      'salon price list design',
+      'canva price list',
+      'price list template bangla',
+      'service rate chart bangla',
+      'canva bangla tutorial',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'প্রাইস লিস্ট বানানো',
+      'রেট চার্ট ডিজাইন',
+      'দোকানের প্রাইস লিস্ট',
+      'সেলুন প্রাইস লিস্ট',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+    ],
+  },
+  {
     slug: 'digital-bakir-khata-google-sheets-service-income-bangla',
     title: 'বাকির খাতা হারালে সর্বনাশ?! মোবাইলে ফ্রিতে Google Sheets-এ ডিজিটাল বাকির খাতা বানিয়ে আয়',
     description: 'ডিজিটাল বাকির খাতা Bangla গাইড — bakir khata, dokan hisab bangla, google sheets bangla tutorial, customer ledger google sheets, sumif formula bangla ও mobile diye income শিখে মোবাইলে ফ্রিতে দোকানের বাকির খাতা Google Sheets-এ বানিয়ে সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। কলাম, সূত্র, নমুনা, ক্লায়েন্ট, প্যাকেজ, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
