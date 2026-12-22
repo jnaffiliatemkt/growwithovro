@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'canva-cora-ai-small-business-design-bangla-guide',
+    title: 'এক লাইনে পুরো দোকানের প্রচার?! Canva-র নতুন AI Cora ফ্রি প্ল্যানে পূর্ণ বাংলা গাইড',
+    description: 'Canva AI Cora Bangla গাইড — canva bangla tutorial mobile, ai diye income, ai tools bangla, dokaner poster banano, menu card design canva ও online income bangla শিখে এক লাইনের ব্রিফে দোকানের পোস্ট, মেনু, বিজনেস কার্ড ও ওয়েবসাইট বানানোর পূর্ণ পথ। ব্রিফ লেখা, বাংলা যাচাই, ফ্রি সীমা, সার্ভিস, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-22',
+    dateBn: '২২ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/canva-cora-ai-card.jpg',
+    alt: 'এক লাইনে পুরো দোকানের প্রচার — Canva AI Cora ফ্রি প্ল্যানে',
+    tags: ['ai tools','canva ai','canva design','small business','online income','free income','mobile income','ai design','facebook post design','menu design'],
+    keywords: ['canva ai cora','canva cora bangla','canva bangla tutorial mobile','ai diye income','ai tools bangla','dokaner poster banano','menu card design canva','business card design bangla','online income bangla','mobile diye income','canva bangla tutorial','ai design bangla','small business marketing bangla','free ai tools bangla','এআই দিয়ে ইনকাম','ক্যানভা বাংলা','দোকানের পোস্টার বানানো','মেনু কার্ড ডিজাইন','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম'],
+  },
+  {
     slug: 'packaging-sticker-thank-you-card-design-service-income-bangla',
     title:
       'প্যাকেট খুলেই ক্রেতা মুগ্ধ? মোবাইলে ফ্রিতে প্যাকেজিং স্টিকার ও থ্যাংক ইউ কার্ড ডিজাইন সার্ভিস দিয়ে ইনকাম',
