@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'digital-bakir-khata-google-sheets-service-income-bangla',
+    title: 'বাকির খাতা হারালে সর্বনাশ?! মোবাইলে ফ্রিতে Google Sheets-এ ডিজিটাল বাকির খাতা বানিয়ে আয়',
+    description: 'ডিজিটাল বাকির খাতা Bangla গাইড — bakir khata, dokan hisab bangla, google sheets bangla tutorial, customer ledger google sheets, sumif formula bangla ও mobile diye income শিখে মোবাইলে ফ্রিতে দোকানের বাকির খাতা Google Sheets-এ বানিয়ে সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। কলাম, সূত্র, নমুনা, ক্লায়েন্ট, প্যাকেজ, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-22',
+    dateBn: '২২ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/digital-bakir-khata-card.jpg',
+    alt: 'বাকির খাতা এবার মোবাইলে — ফ্রিতে Google Sheets-এ ডিজিটাল বাকির খাতা বানিয়ে আয়',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','small business','dokan hisab','customer ledger','bangla tutorial'],
+    keywords: ['bakir khata','digital bakir khata','dokan hisab bangla','google sheets bangla tutorial','google sheets mobile','customer ledger google sheets','sumif formula bangla','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','small business bangladesh','বাকির খাতা','দোকানের হিসাব','গুগল শিটস বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা','ছাত্রদের ইনকাম'],
+  },
+  {
     slug: 'canva-cora-ai-small-business-design-bangla-guide',
     title: 'এক লাইনে পুরো দোকানের প্রচার?! Canva-র নতুন AI Cora ফ্রি প্ল্যানে পূর্ণ বাংলা গাইড',
     description: 'Canva AI Cora Bangla গাইড — canva bangla tutorial mobile, ai diye income, ai tools bangla, dokaner poster banano, menu card design canva ও online income bangla শিখে এক লাইনের ব্রিফে দোকানের পোস্ট, মেনু, বিজনেস কার্ড ও ওয়েবসাইট বানানোর পূর্ণ পথ। ব্রিফ লেখা, বাংলা যাচাই, ফ্রি সীমা, সার্ভিস, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
