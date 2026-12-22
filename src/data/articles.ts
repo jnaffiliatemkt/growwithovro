@@ -20,6 +20,51 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'facebook-page-cover-photo-design-service-income-bangla',
+    title:
+      'পেজের কভার ফটো খারাপ মানেই ক্রেতা হারানো? মোবাইলে ফ্রিতে কভার ফটো ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Facebook cover photo design Bangla গাইড — facebook cover photo banano, canva facebook cover, page cover photo size, cover photo design service ও mobile diye income শিখে মোবাইলে ফ্রিতে অনলাইন পেজ ও ছোট ব্যবসার কভার ফটো ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সাইজ, নিরাপদ জায়গা, নমুনা, ক্লায়েন্ট, প্যাকেজ, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-22',
+    dateBn: '২২ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/facebook-page-cover-photo-service-card.jpg',
+    alt: 'পেজের কভার ফটো মোবাইলেই ফ্রিতে — কভার ফটো ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'canva design',
+      'facebook page',
+      'cover photo design',
+      'small business',
+      'client',
+    ],
+    keywords: [
+      'facebook cover photo design bangla',
+      'facebook cover photo banano',
+      'canva facebook cover',
+      'page cover photo size',
+      'facebook cover photo size bangla',
+      'cover photo design service',
+      'canva bangla tutorial',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'কভার ফটো ডিজাইন',
+      'ফেসবুক কভার ফটো বানানো',
+      'পেজের কভার ফটো',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'mobile-logo-design-service-income-bangla',
     title:
       'দোকানের লোগো নেই মানেই ব্র্যান্ড দুর্বল? মোবাইলে ফ্রিতে লোগো ডিজাইন সার্ভিস দিয়ে ইনকাম',
