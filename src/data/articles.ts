@@ -20,6 +20,53 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'packaging-sticker-thank-you-card-design-service-income-bangla',
+    title:
+      'প্যাকেট খুলেই ক্রেতা মুগ্ধ? মোবাইলে ফ্রিতে প্যাকেজিং স্টিকার ও থ্যাংক ইউ কার্ড ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Packaging sticker design Bangla গাইড — thank you card design, sticker design Canva, label design Bangla, packaging design service ও mobile diye income শিখে মোবাইলে ফ্রিতে অনলাইন সেলারদের প্যাকেজিং স্টিকার ও থ্যাংক ইউ কার্ড ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সাইজ, প্রিন্ট ফাইল, নমুনা, ক্লায়েন্ট, প্যাকেজ, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-22',
+    dateBn: '২২ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/packaging-sticker-thank-you-card-service-card.jpg',
+    alt: 'প্যাকেট খুলেই ক্রেতা মুগ্ধ — মোবাইলে ফ্রিতে প্যাকেজিং স্টিকার ও থ্যাংক ইউ কার্ড ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'canva design',
+      'packaging design',
+      'sticker design',
+      'small business',
+      'online seller',
+    ],
+    keywords: [
+      'packaging sticker design bangla',
+      'thank you card design',
+      'sticker design canva',
+      'label design bangla',
+      'packaging design service',
+      'thank you sticker design',
+      'product label design',
+      'canva sticker banano',
+      'canva bangla tutorial',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'প্যাকেজিং স্টিকার ডিজাইন',
+      'থ্যাংক ইউ কার্ড বানানো',
+      'স্টিকার ডিজাইন',
+      'লেবেল ডিজাইন',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+    ],
+  },
+  {
     slug: 'facebook-page-cover-photo-design-service-income-bangla',
     title:
       'পেজের কভার ফটো খারাপ মানেই ক্রেতা হারানো? মোবাইলে ফ্রিতে কভার ফটো ডিজাইন সার্ভিস দিয়ে ইনকাম',
