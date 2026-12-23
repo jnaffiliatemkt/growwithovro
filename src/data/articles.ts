@@ -20,6 +20,53 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'class-routine-design-service-income-bangla',
+    title:
+      'রুটিন দেখলেই ক্লাস গোছানো? মোবাইলে ফ্রিতে ক্লাস রুটিন ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Class routine design Bangla গাইড — class routine banano, school routine design, coaching class routine, routine template bangla, canva routine design ও mobile diye income শিখে মোবাইলে ফ্রিতে স্কুল, কোচিং ও মাদরাসার ক্লাস রুটিন ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সাইজ, ছাপা, নমুনা, ক্লায়েন্ট, প্যাকেজ, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-23',
+    dateBn: '২৩ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/class-routine-design-service-card.jpg',
+    alt: 'রুটিন দেখলেই ক্লাস গোছানো — মোবাইলে ফ্রিতে ক্লাস রুটিন ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'canva design',
+      'class routine design',
+      'school',
+      'coaching',
+      'small business',
+    ],
+    keywords: [
+      'class routine design bangla',
+      'class routine banano',
+      'school routine design',
+      'coaching class routine',
+      'routine template bangla',
+      'canva routine design',
+      'class schedule design',
+      'school class routine banano',
+      'canva bangla tutorial',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'ক্লাস রুটিন ডিজাইন',
+      'ক্লাস রুটিন বানানো',
+      'স্কুলের রুটিন বানানো',
+      'কোচিং ক্লাস রুটিন',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+    ],
+  },
+  {
     slug: 'school-coaching-id-card-design-service-income-bangla',
     title:
       'নতুন বছরে আইডি কার্ড ছাড়া স্কুল চলবে? মোবাইলে ফ্রিতে স্কুল-কোচিং আইডি কার্ড ডিজাইন সার্ভিস দিয়ে ইনকাম',
