@@ -20,6 +20,53 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'school-coaching-id-card-design-service-income-bangla',
+    title:
+      'নতুন বছরে আইডি কার্ড ছাড়া স্কুল চলবে? মোবাইলে ফ্রিতে স্কুল-কোচিং আইডি কার্ড ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    description:
+      'ID card design Bangla গাইড — school id card design, id card banano, student id card design, coaching id card, canva id card design ও mobile diye income শিখে মোবাইলে ফ্রিতে স্কুল, কোচিং ও মাদরাসার আইডি কার্ড ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সাইজ, ছবি, তথ্য, নমুনা, ক্লায়েন্ট, প্যাকেজ, গোপনীয়তা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-23',
+    dateBn: '২৩ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/school-coaching-id-card-service-card.jpg',
+    alt: 'নতুন বছরে আইডি কার্ড — মোবাইলে ফ্রিতে স্কুল-কোচিং আইডি কার্ড ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'canva design',
+      'id card design',
+      'school',
+      'coaching',
+      'small business',
+    ],
+    keywords: [
+      'id card design bangla',
+      'school id card design',
+      'id card banano',
+      'student id card design',
+      'coaching id card design',
+      'canva id card design',
+      'id card template bangla',
+      'school id card banano',
+      'canva bangla tutorial',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'আইডি কার্ড ডিজাইন',
+      'স্কুলের আইডি কার্ড বানানো',
+      'কোচিং আইডি কার্ড',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'price-list-rate-chart-design-service-income-bangla',
     title:
       'প্রাইস লিস্ট দেখলেই ক্রেতা থামবে? মোবাইলে ফ্রিতে প্রাইস লিস্ট ও রেট চার্ট ডিজাইন সার্ভিস দিয়ে ইনকাম',
