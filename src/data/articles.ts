@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'expiry-reminder-setup-service-income-bangla',
+    title: 'মেয়াদ শেষেই লোকসান?! মোবাইলে ফ্রিতে Google Sheets রিমাইন্ডার সেটআপ সার্ভিসে ইনকাম',
+    description: 'Expiry reminder setup Bangla গাইড — google sheets bangla tutorial, google calendar reminder bangla, dokan hisab bangla, pharmacy hisab, mobile diye income ও online income bangla শিখে ফার্মেসি ও মুদি দোকানের পণ্যের মেয়াদ শেষের রিমাইন্ডার সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। কলাম, সূত্র, অ্যালার্ট, স্যাম্পল, প্যাকেজ, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-23',
+    dateBn: '২৩ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/expiry-reminder-setup-service-card.jpg',
+    alt: 'মেয়াদ শেষেই লোকসান — মোবাইলে ফ্রিতে Google Sheets রিমাইন্ডার সেটআপ সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','small business','pharmacy','dokan hisab','reminder setup'],
+    keywords: ['expiry reminder google sheets','google sheets bangla tutorial','google calendar reminder bangla','dokan hisab bangla','pharmacy hisab','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','small business bangladesh','মেয়াদ শেষ','ফার্মেসি হিসাব','দোকানের হিসাব','গুগল শিটস বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা','ছাত্রদের ইনকাম','রিমাইন্ডার সেটআপ'],
+  },
+  {
     slug: 'claude-sonnet-5-6-free-bangla-guide',
     title: 'ফ্রি Claude-এই সবচেয়ে শক্তিশালী মডেল?! Sonnet 5.6 সবার জন্য চালু — পূর্ণ বাংলা গাইড',
     description: 'Claude Sonnet 5.6 Bangla গাইড — claude ai bangla, claude free bangla, ai tools bangla, ai diye income, dokaner hisab sheet ও online income bangla শিখে ফ্রি Claude-এর নতুন ডিফল্ট মডেল দিয়ে হিসাবের শিট, লম্বা বাংলা লেখা, নোট ও প্রপোজাল সাজানোর পূর্ণ পথ। মডেল যাচাই, ফ্রি সীমা, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
