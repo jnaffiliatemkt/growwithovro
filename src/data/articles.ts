@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'claude-sonnet-5-6-free-bangla-guide',
+    title: 'ফ্রি Claude-এই সবচেয়ে শক্তিশালী মডেল?! Sonnet 5.6 সবার জন্য চালু — পূর্ণ বাংলা গাইড',
+    description: 'Claude Sonnet 5.6 Bangla গাইড — claude ai bangla, claude free bangla, ai tools bangla, ai diye income, dokaner hisab sheet ও online income bangla শিখে ফ্রি Claude-এর নতুন ডিফল্ট মডেল দিয়ে হিসাবের শিট, লম্বা বাংলা লেখা, নোট ও প্রপোজাল সাজানোর পূর্ণ পথ। মডেল যাচাই, ফ্রি সীমা, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-23',
+    dateBn: '২৩ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/claude-sonnet-5-6-free-card.jpg',
+    alt: 'ফ্রি Claude-এই সবচেয়ে শক্তিশালী মডেল — Sonnet 5.6 সবার জন্য চালু',
+    tags: ['ai tools','claude ai','free ai tools','online income','free income','mobile income','student income','freelancing','small business','ai writing'],
+    keywords: ['claude sonnet 5.6','claude ai bangla','claude free bangla','ai tools bangla','ai diye income','ai diye lekha','dokaner hisab sheet','online income bangla','mobile diye income','free ai tools bangla','chatgpt vs claude bangla','student online income bangladesh','freelancing bangla','ghore bose income','এআই দিয়ে ইনকাম','ক্লড এআই বাংলা','ফ্রি এআই টুল','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','দোকানের হিসাব'],
+  },
+  {
     slug: 'class-routine-design-service-income-bangla',
     title:
       'রুটিন দেখলেই ক্লাস গোছানো? মোবাইলে ফ্রিতে ক্লাস রুটিন ডিজাইন সার্ভিস দিয়ে ইনকাম',
