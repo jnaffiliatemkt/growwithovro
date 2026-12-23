@@ -20,6 +20,53 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'result-sheet-google-sheets-setup-service-income-bangla',
+    title:
+      'রেজাল্ট বানাতেই রাত শেষ?! মোবাইলে ফ্রিতে Google Sheets অটো রেজাল্ট শিট সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description:
+      'Result sheet Bangla গাইড — result sheet banano, marksheet google sheets, google sheets bangla tutorial, school result sheet, coaching result, gpa calculation bangla ও mobile diye income শিখে মোবাইলে ফ্রিতে স্কুল, কোচিং ও মাদরাসার অটো রেজাল্ট শিট সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সূত্র, গ্রেড, মেধা তালিকা, নমুনা, প্যাকেজ, গোপনীয়তা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-23',
+    dateBn: '২৩ ডিসেম্বর ২০২৬',
+    image:
+      'https://growwithovro.vercel.app/images/result-sheet-google-sheets-service-card.jpg',
+    alt: 'রেজাল্ট বানাতেই রাত শেষ — মোবাইলে ফ্রিতে Google Sheets অটো রেজাল্ট শিট সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: [
+      'mobile income',
+      'freelancing',
+      'online income',
+      'free income',
+      'student income',
+      'google sheets',
+      'result sheet',
+      'school',
+      'coaching',
+      'small business',
+    ],
+    keywords: [
+      'result sheet bangla',
+      'result sheet banano',
+      'marksheet google sheets',
+      'google sheets bangla tutorial',
+      'school result sheet',
+      'coaching result sheet',
+      'gpa calculation bangla',
+      'merit list google sheets',
+      'result sheet template bangla',
+      'mobile diye income',
+      'online income bangla',
+      'freelancing bangla',
+      'student online income bangladesh',
+      'ghore bose income',
+      'রেজাল্ট শিট বানানো',
+      'মার্কশিট বানানো',
+      'গুগল শিটস বাংলা',
+      'মোবাইল দিয়ে ইনকাম',
+      'অনলাইনে ইনকাম',
+      'ফ্রিল্যান্সিং বাংলা',
+    ],
+  },
+  {
     slug: 'expiry-reminder-setup-service-income-bangla',
     title: 'মেয়াদ শেষেই লোকসান?! মোবাইলে ফ্রিতে Google Sheets রিমাইন্ডার সেটআপ সার্ভিসে ইনকাম',
     description: 'Expiry reminder setup Bangla গাইড — google sheets bangla tutorial, google calendar reminder bangla, dokan hisab bangla, pharmacy hisab, mobile diye income ও online income bangla শিখে ফার্মেসি ও মুদি দোকানের পণ্যের মেয়াদ শেষের রিমাইন্ডার সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। কলাম, সূত্র, অ্যালার্ট, স্যাম্পল, প্যাকেজ, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
