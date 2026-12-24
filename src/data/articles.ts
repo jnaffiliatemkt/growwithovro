@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'online-admission-form-google-forms-setup-service-income-bangla',
+    title: 'ভর্তির লাইনে খাতা খুঁজতেই হয়রান?! মোবাইলে ফ্রিতে Google Forms অনলাইন ভর্তি ফরম সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description: 'Online admission form Bangla গাইড — অনলাইন ভর্তি ফরম, google forms bangla tutorial, school admission form, coaching admission form, vorti form banano, google form banano bangla, mobile diye online vorti form banano ও mobile diye income শিখে মোবাইলে ফ্রিতে স্কুল, কোচিং, মাদরাসা ও টিউটরের Google Forms ভর্তি ফরম, Responses Sheet-এ অটো ছাত্র তালিকা আর WhatsApp টেমপ্লেট সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। তথ্যের গোপনীয়তা, পেমেন্ট সতর্কতা, নমুনা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-24',
+    dateBn: '২৪ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/online-admission-form-service-card.jpg',
+    alt: 'ভর্তির লাইনে খাতা খুঁজতেই হয়রান — মোবাইলে ফ্রিতে Google Forms অনলাইন ভর্তি ফরম সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google forms','online admission form','school','coaching','small business'],
+    keywords: ['online admission form bangla','অনলাইন ভর্তি ফরম','google forms bangla tutorial','school admission form','coaching admission form','vorti form banano','google form banano bangla','mobile diye online vorti form banano','coaching er jonno google form','google form diye vorti neya jay ki','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','ভর্তি ফরম বানানো','গুগল ফর্ম বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'appointment-booking-setup-service-income-bangla',
     title: 'একই সময়ে দুই কাস্টমার?! মোবাইলে ফ্রিতে সেলুন-পার্লার অ্যাপয়েন্টমেন্ট বুকিং সেটআপ সার্ভিসে ইনকাম',
     description: 'Appointment booking Bangla গাইড — appointment booking bangla, salon booking system bangla, google calendar bangla tutorial, whatsapp business bangla, mobile diye income, online income bangla ও freelancing bangla শিখে মোবাইলে ফ্রিতে Google Calendar আর WhatsApp Business টেমপ্লেটে সেলুন, পার্লার ও টেইলার্সের অ্যাপয়েন্টমেন্ট বুকিং সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। ৫ ধাপ, নমুনা, প্যাকেজ, গোপনীয়তা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
