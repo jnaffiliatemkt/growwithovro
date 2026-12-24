@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'canva-dream-lab-ai-models-bangla-guide',
+    title: 'এক Canva-তেই ১৫+ AI মডেল?! Dream Lab ফ্রি প্ল্যানেও — ছবি, ভিডিও, গান পূর্ণ বাংলা গাইড',
+    description: 'Canva Bangla tutorial ও Canva Dream Lab গাইড — canva ai bangla, ai tools bangla, ai diye video baniye taka income, free ai tools bangla, online income bangla ও mobile diye income শিখে ফ্রি প্ল্যানেই Kling, Seedance, MiniMax, ElevenLabs-সহ ১৫-র বেশি AI মডেলে ছবি, ভিডিও ও গান বানানোর পূর্ণ পথ। মডেল তুলনা, কোটা, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-24',
+    dateBn: '২৪ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/canva-dream-lab-ai-card.jpg',
+    alt: 'এক Canva-তেই ১৫+ AI মডেল — Dream Lab ফ্রি প্ল্যানেও ছবি, ভিডিও, গান',
+    tags: ['ai tools','canva','canva ai','free ai tools','ai video','online income','free income','mobile income','student income','freelancing'],
+    keywords: ['canva bangla tutorial','canva dream lab','canva ai bangla','canva bangla tutorial mobile','ai tools bangla','ai diye income','ai diye video baniye taka income','ai diye photo baniye income','free ai tools bangla','online income bangla','mobile diye income','kling ai bangla','elevenlabs bangla','student online income bangladesh','freelancing bangla','ghore bose income','ক্যানভা বাংলা','এআই দিয়ে ইনকাম','ফ্রি এআই টুল','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম'],
+  },
+  {
     slug: 'question-paper-typing-formatting-service-income-bangla',
     title: 'প্রশ্নপত্র টাইপেই রাত শেষ?! মোবাইলে ফ্রিতে Google Docs-এ প্রশ্নপত্র সাজানো সার্ভিস দিয়ে ইনকাম',
     description: 'Question paper Bangla গাইড — question paper banano, proshno potro typing, google docs bangla typing, school question paper, coaching exam question, mcq question format ও mobile diye income শিখে মোবাইলে ফ্রিতে স্কুল, কোচিং ও মাদরাসার প্রশ্নপত্র টাইপ ও সাজানো সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। নম্বর বণ্টন, গোপনীয়তা, নমুনা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
