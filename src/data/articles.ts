@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'appointment-booking-setup-service-income-bangla',
+    title: 'একই সময়ে দুই কাস্টমার?! মোবাইলে ফ্রিতে সেলুন-পার্লার অ্যাপয়েন্টমেন্ট বুকিং সেটআপ সার্ভিসে ইনকাম',
+    description: 'Appointment booking Bangla গাইড — appointment booking bangla, salon booking system bangla, google calendar bangla tutorial, whatsapp business bangla, mobile diye income, online income bangla ও freelancing bangla শিখে মোবাইলে ফ্রিতে Google Calendar আর WhatsApp Business টেমপ্লেটে সেলুন, পার্লার ও টেইলার্সের অ্যাপয়েন্টমেন্ট বুকিং সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। ৫ ধাপ, নমুনা, প্যাকেজ, গোপনীয়তা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-24',
+    dateBn: '২৪ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/appointment-booking-setup-service-card.jpg',
+    alt: 'একই সময়ে দুই কাস্টমার — মোবাইলে ফ্রিতে সেলুন-পার্লার অ্যাপয়েন্টমেন্ট বুকিং সেটআপ সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','small business','appointment booking','google calendar','whatsapp business','salon'],
+    keywords: ['appointment booking bangla','salon booking system bangla','google calendar bangla tutorial','whatsapp business bangla','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','small business bangladesh','parlour booking bangla','tailors booking bangla','অ্যাপয়েন্টমেন্ট বুকিং','সেলুন বুকিং','পার্লার বুকিং','গুগল ক্যালেন্ডার বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা','ছাত্রদের ইনকাম'],
+  },
+  {
     slug: 'canva-dream-lab-ai-models-bangla-guide',
     title: 'এক Canva-তেই ১৫+ AI মডেল?! Dream Lab ফ্রি প্ল্যানেও — ছবি, ভিডিও, গান পূর্ণ বাংলা গাইড',
     description: 'Canva Bangla tutorial ও Canva Dream Lab গাইড — canva ai bangla, ai tools bangla, ai diye video baniye taka income, free ai tools bangla, online income bangla ও mobile diye income শিখে ফ্রি প্ল্যানেই Kling, Seedance, MiniMax, ElevenLabs-সহ ১৫-র বেশি AI মডেলে ছবি, ভিডিও ও গান বানানোর পূর্ণ পথ। মডেল তুলনা, কোটা, সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
