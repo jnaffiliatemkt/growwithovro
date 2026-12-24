@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'question-paper-typing-formatting-service-income-bangla',
+    title: 'প্রশ্নপত্র টাইপেই রাত শেষ?! মোবাইলে ফ্রিতে Google Docs-এ প্রশ্নপত্র সাজানো সার্ভিস দিয়ে ইনকাম',
+    description: 'Question paper Bangla গাইড — question paper banano, proshno potro typing, google docs bangla typing, school question paper, coaching exam question, mcq question format ও mobile diye income শিখে মোবাইলে ফ্রিতে স্কুল, কোচিং ও মাদরাসার প্রশ্নপত্র টাইপ ও সাজানো সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। নম্বর বণ্টন, গোপনীয়তা, নমুনা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-24',
+    dateBn: '২৪ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/question-paper-typing-service-card.jpg',
+    alt: 'প্রশ্নপত্র টাইপেই রাত শেষ — মোবাইলে ফ্রিতে Google Docs-এ প্রশ্নপত্র সাজানো সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google docs','question paper','school','coaching','bangla typing'],
+    keywords: ['question paper bangla','question paper banano','proshno potro typing','google docs bangla typing','school question paper','coaching exam question','mcq question format bangla','bangla typing service','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','প্রশ্নপত্র বানানো','প্রশ্নপত্র টাইপ','বাংলা টাইপিং','গুগল ডকস বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'attendance-sheet-google-sheets-setup-service-income-bangla',
     title: 'হাজিরা খাতা হারালেই সর্বনাশ?! মোবাইলে ফ্রিতে Google Sheets অটো হাজিরা শিট সেটআপ সার্ভিস দিয়ে ইনকাম',
     description: 'Attendance sheet Bangla গাইড — attendance sheet banano, hajira khata, google sheets attendance, school attendance sheet, coaching hajira, employee attendance ও mobile diye income শিখে মোবাইলে ফ্রিতে স্কুল, কোচিং ও ছোট অফিসের অটো হাজিরা শিট সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সূত্র, উপস্থিতির হার, নমুনা, প্যাকেজ, গোপনীয়তা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
