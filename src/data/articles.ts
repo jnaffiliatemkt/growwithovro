@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'attendance-sheet-google-sheets-setup-service-income-bangla',
+    title: 'হাজিরা খাতা হারালেই সর্বনাশ?! মোবাইলে ফ্রিতে Google Sheets অটো হাজিরা শিট সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description: 'Attendance sheet Bangla গাইড — attendance sheet banano, hajira khata, google sheets attendance, school attendance sheet, coaching hajira, employee attendance ও mobile diye income শিখে মোবাইলে ফ্রিতে স্কুল, কোচিং ও ছোট অফিসের অটো হাজিরা শিট সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সূত্র, উপস্থিতির হার, নমুনা, প্যাকেজ, গোপনীয়তা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-24',
+    dateBn: '২৪ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/attendance-sheet-google-sheets-service-card.jpg',
+    alt: 'হাজিরা খাতা হারালেই সর্বনাশ — মোবাইলে ফ্রিতে Google Sheets অটো হাজিরা শিট সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','attendance sheet','school','coaching','small business'],
+    keywords: ['attendance sheet bangla','attendance sheet banano','hajira khata','google sheets attendance','school attendance sheet','coaching hajira sheet','employee attendance sheet','attendance percentage google sheets','google sheets bangla tutorial','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','হাজিরা শিট বানানো','হাজিরা খাতা','উপস্থিতির হার','গুগল শিটস বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম'],
+  },
+  {
     slug: 'result-sheet-google-sheets-setup-service-income-bangla',
     title:
       'রেজাল্ট বানাতেই রাত শেষ?! মোবাইলে ফ্রিতে Google Sheets অটো রেজাল্ট শিট সেটআপ সার্ভিস দিয়ে ইনকাম',
