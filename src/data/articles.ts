@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'dokan-stock-inventory-google-sheets-setup-service-income-bangla',
+    title: 'পণ্য শেষ, অথচ জানলেনই না?! মোবাইলে ফ্রিতে Google Sheets দোকানের স্টক হিসাব ও কম স্টক অ্যালার্ট সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description: 'Dokan stock hisab Bangla গাইড — dokan stock hisab, stock inventory bangla, google sheets bangla tutorial, dokaner stock hisab, inventory management bangladesh, low stock alert, mobile diye dokaner stock hisab rakha, google sheets diye inventory banano ও mobile diye income শিখে মোবাইলে ফ্রিতে দোকানের স্টক হিসাব শিট, কম স্টক সতর্কতা ও অর্ডারের তালিকা সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। কলাম, সূত্র, conditional formatting, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-25',
+    dateBn: '২৫ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/dokan-stock-inventory-service-card.jpg',
+    alt: 'পণ্য শেষ, অথচ জানলেনই না — মোবাইলে ফ্রিতে Google Sheets দোকানের স্টক হিসাব ও কম স্টক অ্যালার্ট সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','dokan stock hisab','inventory','low stock alert','small business'],
+    keywords: ['dokan stock hisab','stock inventory bangla','google sheets bangla tutorial','dokaner stock hisab','inventory management bangladesh','low stock alert','mobile diye dokaner stock hisab rakha','google sheets diye inventory banano','dokaner stock hisab kivabe rakhbo','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','দোকানের স্টক হিসাব','স্টক হিসাব শিট','গুগল শিটস বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'mess-meal-hisab-google-sheets-setup-service-income-bangla',
     title: 'মিল হিসাব নিয়ে মাস শেষে ঝগড়া?! মোবাইলে ফ্রিতে Google Sheets অটো মিল হিসাব সেটআপ সার্ভিস দিয়ে ইনকাম',
     description: 'Mess meal hisab Bangla গাইড — mess meal hisab, mil rate hisab, google sheets bangla tutorial, mess management bangladesh, bachelor mess hisab, hostel meal hisab, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে মেসের মিল চার্ট, মিল রেট, জমা আর বাকি/ফেরত অটো হিসাবের Google Sheets সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। ফর্মুলা, গেস্ট ও আধা মিলের নিয়ম, view-only লিংক, নমুনা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
