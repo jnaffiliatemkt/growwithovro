@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'certificate-design-service-income-bangla',
+    title: 'পুরস্কার বিতরণীতে সার্টিফিকেট নিয়ে টেনশন?! মোবাইলে ফ্রিতে Canva প্রশংসাপত্র ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    description: 'Certificate design Bangla গাইড — certificate design bangla, proshongsha potro design, canva certificate design, school certificate banano, coaching certificate, prize giving certificate ও mobile diye income শিখে মোবাইলে ফ্রিতে স্কুল, কোচিং, মাদরাসা ও ট্রেনিং সেন্টারের সার্টিফিকেট ও প্রশংসাপত্র ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সাইজ, ছাপা, নামের তালিকা, নমুনা, প্যাকেজ, জাল সনদ সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-25',
+    dateBn: '২৫ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/certificate-design-service-card.jpg',
+    alt: 'সার্টিফিকেট একদিনেই রেডি — মোবাইলে ফ্রিতে Canva প্রশংসাপত্র ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','canva design','certificate design','school','coaching','small business'],
+    keywords: ['certificate design bangla','proshongsha potro design','canva certificate design','school certificate banano','coaching certificate','prize giving certificate','certificate banano bangla','canva bangla tutorial','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','সার্টিফিকেট ডিজাইন','প্রশংসাপত্র বানানো','ক্যানভা বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা','ছাত্রদের ইনকাম'],
+  },
+  {
     slug: 'student-fee-collection-due-reminder-google-sheets-service-income-bangla',
     title: 'কে বেতন দিল, কে বাকি?! মোবাইলে ফ্রিতে Google Sheets ফি হিসাব ও বাকি রিমাইন্ডার সেটআপ সার্ভিস দিয়ে ইনকাম',
     description: 'Student fee collection Bangla গাইড — tuition fee hisab, coaching fee collection, beton baki list, fee due reminder, google sheets bangla tutorial, school fee sheet, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে স্কুল, কোচিং, মাদরাসা ও টিউটরের ফি হিসাব, বাকির তালিকা আর WhatsApp রিমাইন্ডার টেমপ্লেট সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সূত্র, গোপনীয়তা, পেমেন্ট সতর্কতা, নমুনা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
