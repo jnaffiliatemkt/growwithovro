@@ -1,9 +1,10 @@
 ---
 // Responsive 9:16 YouTube Shorts embed, lazy-loaded.
 // Usage: <YouTubeEmbed videoId="CYWrXR0tRE8" title="..." />
-// videoId খালি থাকলে placeholder দেখাবে (আপলোডের পর ID বসালেই embed চালু হবে)।
+// videoId খালি থাকলে কিছুই দেখাবে না (post blog-এ ফাঁকা বাক্স নয়)।
 const { videoId = '', title = 'Grow with Ovro YouTube ভিডিও' } = Astro.props;
 ---
+{videoId && (
 <div class="yt-embed">
   {videoId ? (
     <iframe
@@ -21,6 +22,7 @@ const { videoId = '', title = 'Grow with Ovro YouTube ভিডিও' } = Astro
     </div>
   )}
 </div>
+)}
 <style>
   .yt-embed {
     width: min(400px, 100%);
