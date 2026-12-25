@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'cliptalk-product-link-reels-ai-bangla-guide',
+    title: 'প্রোডাক্টের লিংক দিলেই পুরো Reels তৈরি?! ClipTalk AI দিয়ে স্ক্রিপ্ট, ভয়েস, ক্যাপশনসহ প্রোডাক্ট ভিডিও — পূর্ণ বাংলা গাইড',
+    description: 'ClipTalk AI বাংলা গাইড — cliptalk, cliptalk ai, ai diye video baniye taka income, ai tools bangla, product video ai, ai reels maker, free ai tools bangla, online income bangla ও mobile diye income শিখে প্রোডাক্টের লিংক বা বর্ণনা থেকে স্ক্রিপ্ট, ভয়েস, ক্যাপশন ও মিউজিকসহ Reels/Shorts বানানোর পূর্ণ পথ। ফ্রি ক্রেডিট, $39 প্ল্যান, ওয়াটারমার্ক যাচাই, সেলার সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-25',
+    dateBn: '২৫ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/cliptalk-product-reels-ai-card.jpg',
+    alt: 'প্রোডাক্টের লিংক দিলেই পুরো Reels তৈরি — ClipTalk AI দিয়ে স্ক্রিপ্ট, ভয়েস, ক্যাপশনসহ প্রোডাক্ট ভিডিও',
+    tags: ['ai tools','cliptalk','ai video','free ai tools','product video','online income','free income','mobile income','student income','freelancing'],
+    keywords: ['cliptalk','cliptalk ai','cliptalk bangla','product link diye reels banano','ai diye product video banano','ai diye video baniye taka income','ai tools bangla','product video ai','ai reels maker','free ai tools bangla','online income bangla','mobile diye income','ai diye reels banano','bangla voice ai video','student online income bangladesh','freelancing bangla','ghore bose income','প্রোডাক্ট ভিডিও বানানো','এআই দিয়ে ভিডিও','এআই দিয়ে ইনকাম','ফ্রি এআই টুল','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম'],
+  },
+  {
     slug: 'certificate-design-service-income-bangla',
     title: 'পুরস্কার বিতরণীতে সার্টিফিকেট নিয়ে টেনশন?! মোবাইলে ফ্রিতে Canva প্রশংসাপত্র ডিজাইন সার্ভিস দিয়ে ইনকাম',
     description: 'Certificate design Bangla গাইড — certificate design bangla, proshongsha potro design, canva certificate design, school certificate banano, coaching certificate, prize giving certificate ও mobile diye income শিখে মোবাইলে ফ্রিতে স্কুল, কোচিং, মাদরাসা ও ট্রেনিং সেন্টারের সার্টিফিকেট ও প্রশংসাপত্র ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সাইজ, ছাপা, নামের তালিকা, নমুনা, প্যাকেজ, জাল সনদ সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
