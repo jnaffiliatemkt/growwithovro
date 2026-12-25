@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'mess-meal-hisab-google-sheets-setup-service-income-bangla',
+    title: 'মিল হিসাব নিয়ে মাস শেষে ঝগড়া?! মোবাইলে ফ্রিতে Google Sheets অটো মিল হিসাব সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description: 'Mess meal hisab Bangla গাইড — mess meal hisab, mil rate hisab, google sheets bangla tutorial, mess management bangladesh, bachelor mess hisab, hostel meal hisab, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে মেসের মিল চার্ট, মিল রেট, জমা আর বাকি/ফেরত অটো হিসাবের Google Sheets সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। ফর্মুলা, গেস্ট ও আধা মিলের নিয়ম, view-only লিংক, নমুনা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-25',
+    dateBn: '২৫ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/mess-meal-hisab-service-card.jpg',
+    alt: 'মিল হিসাব নিয়ে মাস শেষে ঝগড়া — মোবাইলে ফ্রিতে Google Sheets অটো মিল হিসাব সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','mess meal hisab','meal rate','hostel','small business'],
+    keywords: ['mess meal hisab','mil rate hisab','google sheets bangla tutorial','mess management bangladesh','bachelor mess hisab','hostel meal hisab','meal rate google sheets','mess hisab sheet','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','মেসের মিল হিসাব','মিল রেট হিসাব','মিল চার্ট বানানো','গুগল শিটস বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ছাত্রদের ইনকাম'],
+  },
+  {
     slug: 'cliptalk-product-link-reels-ai-bangla-guide',
     title: 'প্রোডাক্টের লিংক দিলেই পুরো Reels তৈরি?! ClipTalk AI দিয়ে স্ক্রিপ্ট, ভয়েস, ক্যাপশনসহ প্রোডাক্ট ভিডিও — পূর্ণ বাংলা গাইড',
     description: 'ClipTalk AI বাংলা গাইড — cliptalk, cliptalk ai, ai diye video baniye taka income, ai tools bangla, product video ai, ai reels maker, free ai tools bangla, online income bangla ও mobile diye income শিখে প্রোডাক্টের লিংক বা বর্ণনা থেকে স্ক্রিপ্ট, ভয়েস, ক্যাপশন ও মিউজিকসহ Reels/Shorts বানানোর পূর্ণ পথ। ফ্রি ক্রেডিট, $39 প্ল্যান, ওয়াটারমার্ক যাচাই, সেলার সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
