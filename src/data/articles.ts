@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'library-book-issue-return-google-sheets-setup-service-income-bangla',
+    title: 'বই কে নিল, ফেরত কবে?! মোবাইলে ফ্রিতে Google Sheets লাইব্রেরি বই ইস্যু-ফেরত হিসাব সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description: 'Library book hisab Bangla গাইড — library management bangla, boi issue register, library book issue return, google sheets bangla tutorial, school library hisab, madrasa library, boi ferot reminder, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে স্কুল, মাদরাসা, কোচিং ও পাঠাগারের বই তালিকা, ইস্যু-ফেরত হিসাব আর বকেয়া বইয়ের তালিকা সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। কলাম, সূত্র, জরিমানা নিয়ম, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-26',
+    dateBn: '২৬ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/library-book-issue-service-card.jpg',
+    alt: 'বই কে নিল, ফেরত কবে — মোবাইলে ফ্রিতে Google Sheets লাইব্রেরি বই ইস্যু-ফেরত হিসাব সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','library management','school','madrasa','small business'],
+    keywords: ['library management bangla','boi issue register','library book issue return','school library hisab','madrasa library','boi ferot reminder','google sheets bangla tutorial','library hisab sheet','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','লাইব্রেরি হিসাব','বই ইস্যু রেজিস্টার','বই ফেরত হিসাব','গুগল শিটস বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'dokan-stock-inventory-google-sheets-setup-service-income-bangla',
     title: 'পণ্য শেষ, অথচ জানলেনই না?! মোবাইলে ফ্রিতে Google Sheets দোকানের স্টক হিসাব ও কম স্টক অ্যালার্ট সেটআপ সার্ভিস দিয়ে ইনকাম',
     description: 'Dokan stock hisab Bangla গাইড — dokan stock hisab, stock inventory bangla, google sheets bangla tutorial, dokaner stock hisab, inventory management bangladesh, low stock alert, mobile diye dokaner stock hisab rakha, google sheets diye inventory banano ও mobile diye income শিখে মোবাইলে ফ্রিতে দোকানের স্টক হিসাব শিট, কম স্টক সতর্কতা ও অর্ডারের তালিকা সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। কলাম, সূত্র, conditional formatting, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
