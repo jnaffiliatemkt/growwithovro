@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'canva-flex-banner-design-service-income-bangla',
+    title: 'ব্যানার ছাপাতে গিয়ে লেখা কাটা?! মোবাইলে ফ্রিতে Canva দোকানের ফ্লেক্স ব্যানার ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    description: 'Banner design Bangla গাইড — banner design bangla, flex banner design, dokaner banner design, canva banner design, shop banner design, flex print design, banner banano bangla, canva bangla tutorial, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, কোচিং ও ছোট ব্যবসার ফ্লেক্স ব্যানার ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সাইজ, নিরাপদ মার্জিন, বড় লেখা, ছাপার ফাইল, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-26',
+    dateBn: '২৬ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/canva-flex-banner-design-service-card.jpg',
+    alt: 'ব্যানার ছাপাতে গিয়ে লেখা কাটা — মোবাইলে ফ্রিতে Canva দোকানের ফ্লেক্স ব্যানার ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','canva design','banner design','flex banner','small business','dokan'],
+    keywords: ['banner design bangla','flex banner design','dokaner banner design','canva banner design','shop banner design','flex print design','banner banano bangla','canva bangla tutorial','dokaner signboard design','offer banner design bangla','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','ব্যানার ডিজাইন','ফ্লেক্স ব্যানার','দোকানের ব্যানার','ক্যানভা বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'ideogram-layerize-poster-edit-ai-bangla-guide',
     title: 'JPG পোস্টার ভেঙে লেয়ার?! Ideogram Layerize দিয়ে AI পোস্টার এডিট — পুরনো অফার বদলে নতুন দাম, পূর্ণ বাংলা গাইড',
     description: 'Ideogram Layerize বাংলা গাইড — ideogram layerize, ai diye poster edit, jpg poster layer edit, poster design bangla, canva bangla tutorial, ai tools bangla, ai diye income ও mobile diye income শিখে সোর্স ফাইল ছাড়া JPG পোস্টার লেয়ারে ভেঙে এডিটেবল হেডলাইন, ব্যাকগ্রাউন্ড পূরণ আর পুরনো অফার বদলে নতুন দাম বসানোর পূর্ণ পথ। খরচের সত্যি ($10 থেকে, API ছবিপ্রতি $0.04 + লেয়ারপ্রতি $0.03), বাংলা লেখা পরীক্ষা, সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
