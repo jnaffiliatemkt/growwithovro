@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'capcut-product-reels-editing-service-income-bangla',
+    title: 'পণ্যের ভিডিও আছে, বিক্রি নেই?! মোবাইলে ফ্রিতে CapCut প্রোডাক্ট Reels এডিটিং সার্ভিস দিয়ে ইনকাম',
+    description: 'CapCut product video editing Bangla গাইড — capcut editing bangla, capcut tutorial bangla, product reels banano, facebook reels product video, capcut diye video edit, mobile video editing bangla, online income bangla ও mobile diye income শিখে মোবাইলে ফ্রিতে দোকান ও অনলাইন সেলারদের জন্য ৩০ সেকেন্ডের প্রোডাক্ট Reels এডিটিং সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। হুক, স্ক্রিপ্ট, ক্যাপশন, সাউন্ড, কভার ফ্রেম, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-26',
+    dateBn: '২৬ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/capcut-product-reels-editing-service-card.jpg',
+    alt: 'পণ্যের ভিডিও আছে, বিক্রি নেই — মোবাইলে ফ্রিতে CapCut প্রোডাক্ট Reels এডিটিং সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','capcut editing','product reels','video editing','facebook reels','small business'],
+    keywords: ['capcut editing bangla','capcut tutorial bangla','product reels banano','facebook reels product video','capcut diye video edit','mobile video editing bangla','product video editing service','capcut bangla tutorial','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','প্রোডাক্ট ভিডিও বানানো','ক্যাপকাট বাংলা','ভিডিও এডিটিং বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা','ছাত্রদের ইনকাম'],
+  },
+  {
     slug: 'library-book-issue-return-google-sheets-setup-service-income-bangla',
     title: 'বই কে নিল, ফেরত কবে?! মোবাইলে ফ্রিতে Google Sheets লাইব্রেরি বই ইস্যু-ফেরত হিসাব সেটআপ সার্ভিস দিয়ে ইনকাম',
     description: 'Library book hisab Bangla গাইড — library management bangla, boi issue register, library book issue return, google sheets bangla tutorial, school library hisab, madrasa library, boi ferot reminder, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে স্কুল, মাদরাসা, কোচিং ও পাঠাগারের বই তালিকা, ইস্যু-ফেরত হিসাব আর বকেয়া বইয়ের তালিকা সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। কলাম, সূত্র, জরিমানা নিয়ম, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
