@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'ideogram-layerize-poster-edit-ai-bangla-guide',
+    title: 'JPG পোস্টার ভেঙে লেয়ার?! Ideogram Layerize দিয়ে AI পোস্টার এডিট — পুরনো অফার বদলে নতুন দাম, পূর্ণ বাংলা গাইড',
+    description: 'Ideogram Layerize বাংলা গাইড — ideogram layerize, ai diye poster edit, jpg poster layer edit, poster design bangla, canva bangla tutorial, ai tools bangla, ai diye income ও mobile diye income শিখে সোর্স ফাইল ছাড়া JPG পোস্টার লেয়ারে ভেঙে এডিটেবল হেডলাইন, ব্যাকগ্রাউন্ড পূরণ আর পুরনো অফার বদলে নতুন দাম বসানোর পূর্ণ পথ। খরচের সত্যি ($10 থেকে, API ছবিপ্রতি $0.04 + লেয়ারপ্রতি $0.03), বাংলা লেখা পরীক্ষা, সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-26',
+    dateBn: '২৬ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/ideogram-layerize-poster-card.jpg',
+    alt: 'JPG পোস্টার ভেঙে লেয়ার বানায় — Ideogram Layerize পুরা নিয়ম ৫ ধাপে',
+    tags: ['ai tools','ideogram','ideogram layerize','ai design','poster design','online income','mobile income','student income','freelancing','small business'],
+    keywords: ['ideogram layerize','ideogram layerize bangla','ai diye poster edit','jpg poster layer edit','purono poster notun offer','poster text change ai','thumbnail update service','poster design bangla','canva bangla tutorial','ai tools bangla','ai diye income','ai design bangla','menu price update','online income bangla','mobile diye income','freelancing bangla','student online income bangladesh','ghore bose income','এআই দিয়ে ইনকাম','পোস্টার ডিজাইন','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'capcut-product-reels-editing-service-income-bangla',
     title: 'পণ্যের ভিডিও আছে, বিক্রি নেই?! মোবাইলে ফ্রিতে CapCut প্রোডাক্ট Reels এডিটিং সার্ভিস দিয়ে ইনকাম',
     description: 'CapCut product video editing Bangla গাইড — capcut editing bangla, capcut tutorial bangla, product reels banano, facebook reels product video, capcut diye video edit, mobile video editing bangla, online income bangla ও mobile diye income শিখে মোবাইলে ফ্রিতে দোকান ও অনলাইন সেলারদের জন্য ৩০ সেকেন্ডের প্রোডাক্ট Reels এডিটিং সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। হুক, স্ক্রিপ্ট, ক্যাপশন, সাউন্ড, কভার ফ্রেম, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
