@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'canva-new-year-2027-greeting-post-design-service-income-bangla',
+    title: 'নতুন বছর এলো, শুভেচ্ছা পোস্ট নেই?! মোবাইলে ফ্রিতে Canva নতুন বছর ২০২৭ শুভেচ্ছা পোস্ট ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    description: 'New year greeting post Bangla গাইড — new year greeting post bangla, notun bochor shubhechha post, happy new year 2027 design, canva new year design, facebook greeting post design, dokaner new year offer post, coaching new year post, canva bangla tutorial, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, কোচিং ও ফেসবুক পেজের নতুন বছর ২০২৭ শুভেচ্ছা পোস্ট ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সাইজ, বাংলা ফন্ট, অফার ও ভর্তি পোস্টের সিরিজ, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-27',
+    dateBn: '২৭ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/canva-new-year-2027-greeting-post-service-card.jpg',
+    alt: 'নতুন বছর এলো, শুভেচ্ছা পোস্ট নেই — মোবাইলে ফ্রিতে Canva নতুন বছর ২০২৭ শুভেচ্ছা পোস্ট ডিজাইন সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','canva design','new year greeting','greeting post design','facebook page','small business'],
+    keywords: ['new year greeting post bangla','notun bochor shubhechha post','happy new year 2027 design','canva new year design','facebook greeting post design','dokaner new year offer post','coaching new year post','shubho noboborsho 2027 post','canva bangla tutorial','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','নতুন বছরের শুভেচ্ছা পোস্ট','শুভ নববর্ষ ২০২৭','শুভেচ্ছা পোস্ট ডিজাইন','ক্যানভা বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'canva-flex-banner-design-service-income-bangla',
     title: 'ব্যানার ছাপাতে গিয়ে লেখা কাটা?! মোবাইলে ফ্রিতে Canva দোকানের ফ্লেক্স ব্যানার ডিজাইন সার্ভিস দিয়ে ইনকাম',
     description: 'Banner design Bangla গাইড — banner design bangla, flex banner design, dokaner banner design, canva banner design, shop banner design, flex print design, banner banano bangla, canva bangla tutorial, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, কোচিং ও ছোট ব্যবসার ফ্লেক্স ব্যানার ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সাইজ, নিরাপদ মার্জিন, বড় লেখা, ছাপার ফাইল, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
