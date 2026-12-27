@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'canva-video-editing-coaching-admission-video-service-income-bangla',
+    title: 'Canva দিয়ে ভিডিও এডিটিং বাংলা: কোচিং ভর্তি ভিডিও মোবাইলে ফ্রিতে বানিয়ে সার্ভিস দিয়ে ইনকাম',
+    description: 'Canva video editing Bangla গাইড — canva video editing bangla, canva diye video editing, canva bangla tutorial, canva mobile tutorial bangla, canva video banano, video editing bangla, coaching admission video, vorti video banano, coaching vorti biggapon, mobile diye video editing, capcut editing bangla, online income bangla ও mobile diye income শিখে জানুয়ারি ভর্তি মৌসুমে মোবাইলে ফ্রিতে কোচিংয়ের ভর্তি বিজ্ঞাপন ভিডিও বানিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। 9:16 সাইজ, প্রথম ২ সেকেন্ডের হুক, বড় বাংলা লেখা, Pro এলিমেন্ট এড়ালে ওয়াটারমার্ক ছাড়া MP4, নমুনা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-27',
+    dateBn: '২৭ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/canva-coaching-admission-video-service-card.jpg',
+    alt: 'Canva দিয়ে ভিডিও এডিটিং বাংলা: কোচিং ভর্তি ভিডিও মোবাইলে ফ্রিতে বানিয়ে সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','canva design','canva video editing','coaching','admission video','video editing'],
+    keywords: ['canva video editing bangla','canva diye video editing','canva bangla tutorial','canva mobile tutorial bangla','canva video banano','video editing bangla','coaching admission video','vorti video banano','coaching vorti biggapon','mobile diye video editing','capcut editing bangla','online income bangla','mobile diye income','freelancing bangla','student online income bangladesh','ghore bose income','ক্যানভা বাংলা','মোবাইল ভিডিও এডিটিং','ভর্তি ভিডিও বানানো','কোচিং ভর্তি বিজ্ঞাপন','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'opusclip-long-video-to-shorts-ai-bangla-guide',
     title: 'লম্বা ভিডিও থেকে Shorts অটো কাটে AI?! OpusClip, Vizard, quso.ai ফ্রিতে — পূর্ণ বাংলা গাইড',
     description: 'OpusClip বাংলা গাইড — opusclip, ai diye shorts banano, long video to shorts, vizard, quso.ai, ai video clip maker, youtube shorts banano bangla, lomba video theke shorts banano, ai diye video kata, free ai shorts maker bangla ও bangla caption ai শিখে একটা লম্বা ভিডিও থেকে AI দিয়ে অনেকগুলো Shorts/Reels অটো কাটার পূর্ণ পথ। ফ্রি সীমার সত্যি (OpusClip মাসে ৬০ ক্রেডিট, Vizard মাসে ৬০ ক্রেডিট 720p, quso.ai মাসে ৭৫ ক্রেডিট 720p), বাংলা ক্যাপশন পরীক্ষা, ওয়াটারমার্ক, সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
