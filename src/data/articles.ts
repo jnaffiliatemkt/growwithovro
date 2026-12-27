@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'employee-salary-sheet-google-sheets-setup-service-income-bangla',
+    title: 'মাস শেষে বেতন হিসাবেই ঝগড়া?! মোবাইলে ফ্রিতে Google Sheets কর্মচারীর বেতন হিসাব সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description: 'Salary sheet Bangla গাইড — salary sheet bangla, beton hisab, kormochari beton hisab, employee salary sheet, google sheets salary sheet, beton sheet banano, payslip bangla, overtime hisab, advance beton hisab, google sheets bangla tutorial, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, কোচিং ও ছোট প্রতিষ্ঠানের কর্মচারীর বেতন, ওভারটাইম, অগ্রিম কাটা আর নিট পাওনা হিসাবের Google Sheets সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। কলাম, সূত্র, পে-স্লিপ, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-27',
+    dateBn: '২৭ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/employee-salary-sheet-service-card.jpg',
+    alt: 'মাস শেষে বেতন হিসাবেই ঝগড়া?! মোবাইলে ফ্রিতে Google Sheets কর্মচারীর বেতন হিসাব সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','salary sheet','beton hisab','employee salary','small business'],
+    keywords: ['salary sheet bangla','beton hisab','kormochari beton hisab','employee salary sheet','google sheets salary sheet','beton sheet banano','salary hisab bangla','payslip bangla','overtime hisab','advance beton hisab','dokaner kormochari beton','google sheets bangla tutorial','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','বেতন হিসাব','কর্মচারীর বেতন','বেতন শিট','গুগল শিটস বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'canva-new-year-2027-greeting-post-design-service-income-bangla',
     title: 'নতুন বছর এলো, শুভেচ্ছা পোস্ট নেই?! মোবাইলে ফ্রিতে Canva নতুন বছর ২০২৭ শুভেচ্ছা পোস্ট ডিজাইন সার্ভিস দিয়ে ইনকাম',
     description: 'New year greeting post Bangla গাইড — new year greeting post bangla, notun bochor shubhechha post, happy new year 2027 design, canva new year design, facebook greeting post design, dokaner new year offer post, coaching new year post, canva bangla tutorial, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, কোচিং ও ফেসবুক পেজের নতুন বছর ২০২৭ শুভেচ্ছা পোস্ট ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। সাইজ, বাংলা ফন্ট, অফার ও ভর্তি পোস্টের সিরিজ, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
