@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'telegram-channel-coaching-notice-setup-service-income-bangla',
+    title: 'নোটিশ পৌঁছায় না?! মোবাইলে ফ্রিতে Telegram চ্যানেল সেটআপ সার্ভিস দিয়ে কোচিং-দোকানের নোটিশ পৌঁছে ইনকাম',
+    description: 'Telegram channel Bangla গাইড — telegram channel bangla, telegram channel khola, coaching notice telegram, telegram channel setup, telegram group vs channel, notice pathano bangla, coaching vorti notice, dokaner offer notice, telegram qr code, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে কোচিং, টিউশন ও দোকানের জন্য Telegram নোটিশ চ্যানেল সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। চ্যানেলের নাম, ইউজারনেম, পিন করা স্বাগত পোস্ট, হ্যাশট্যাগে নোটিশ সাজানো, QR পোস্টার, অ্যাডমিন ও গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-27',
+    dateBn: '২৭ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/telegram-channel-notice-service-card.jpg',
+    alt: 'নোটিশ পৌঁছায় না?! মোবাইলে ফ্রিতে Telegram চ্যানেল সেটআপ সার্ভিস দিয়ে কোচিং-দোকানের নোটিশ পৌঁছে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','telegram channel','coaching notice','small business','notice setup','qr code'],
+    keywords: ['telegram channel bangla','telegram channel khola','coaching notice telegram','telegram channel setup','telegram group vs channel','notice pathano bangla','coaching vorti notice','dokaner offer notice','telegram qr code','telegram channel banano','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','টেলিগ্রাম চ্যানেল','কোচিং নোটিশ','ভর্তি নোটিশ','নোটিশ পাঠানো','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'canva-video-editing-coaching-admission-video-service-income-bangla',
     title: 'Canva দিয়ে ভিডিও এডিটিং বাংলা: কোচিং ভর্তি ভিডিও মোবাইলে ফ্রিতে বানিয়ে সার্ভিস দিয়ে ইনকাম',
     description: 'Canva video editing Bangla গাইড — canva video editing bangla, canva diye video editing, canva bangla tutorial, canva mobile tutorial bangla, canva video banano, video editing bangla, coaching admission video, vorti video banano, coaching vorti biggapon, mobile diye video editing, capcut editing bangla, online income bangla ও mobile diye income শিখে জানুয়ারি ভর্তি মৌসুমে মোবাইলে ফ্রিতে কোচিংয়ের ভর্তি বিজ্ঞাপন ভিডিও বানিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। 9:16 সাইজ, প্রথম ২ সেকেন্ডের হুক, বড় বাংলা লেখা, Pro এলিমেন্ট এড়ালে ওয়াটারমার্ক ছাড়া MP4, নমুনা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
