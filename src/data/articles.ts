@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'opusclip-long-video-to-shorts-ai-bangla-guide',
+    title: 'লম্বা ভিডিও থেকে Shorts অটো কাটে AI?! OpusClip, Vizard, quso.ai ফ্রিতে — পূর্ণ বাংলা গাইড',
+    description: 'OpusClip বাংলা গাইড — opusclip, ai diye shorts banano, long video to shorts, vizard, quso.ai, ai video clip maker, youtube shorts banano bangla, lomba video theke shorts banano, ai diye video kata, free ai shorts maker bangla ও bangla caption ai শিখে একটা লম্বা ভিডিও থেকে AI দিয়ে অনেকগুলো Shorts/Reels অটো কাটার পূর্ণ পথ। ফ্রি সীমার সত্যি (OpusClip মাসে ৬০ ক্রেডিট, Vizard মাসে ৬০ ক্রেডিট 720p, quso.ai মাসে ৭৫ ক্রেডিট 720p), বাংলা ক্যাপশন পরীক্ষা, ওয়াটারমার্ক, সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-27',
+    dateBn: '২৭ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/opusclip-long-video-to-shorts-card.jpg',
+    alt: 'লম্বা ভিডিও থেকে অনেক Shorts অটো কাটে AI — OpusClip, Vizard, quso.ai ফ্রিতে পুরা নিয়ম ৫ ধাপে',
+    tags: ['ai tools','opusclip','vizard','quso.ai','ai video clip maker','youtube shorts','facebook reels','online income','mobile income','student income'],
+    keywords: ['opusclip','opusclip bangla','ai diye shorts banano','long video to shorts','vizard','quso.ai','ai video clip maker','youtube shorts banano bangla','lomba video theke shorts banano','ai diye video kata','free ai shorts maker bangla','bangla caption ai','ai tools bangla','ai diye income','online income bangla','mobile diye income','freelancing bangla','student online income bangladesh','ghore bose income','এআই দিয়ে শর্টস বানানো','লম্বা ভিডিও থেকে শর্টস','ফ্রি এআই টুল','এআই দিয়ে ইনকাম','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'employee-salary-sheet-google-sheets-setup-service-income-bangla',
     title: 'মাস শেষে বেতন হিসাবেই ঝগড়া?! মোবাইলে ফ্রিতে Google Sheets কর্মচারীর বেতন হিসাব সেটআপ সার্ভিস দিয়ে ইনকাম',
     description: 'Salary sheet Bangla গাইড — salary sheet bangla, beton hisab, kormochari beton hisab, employee salary sheet, google sheets salary sheet, beton sheet banano, payslip bangla, overtime hisab, advance beton hisab, google sheets bangla tutorial, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, কোচিং ও ছোট প্রতিষ্ঠানের কর্মচারীর বেতন, ওভারটাইম, অগ্রিম কাটা আর নিট পাওনা হিসাবের Google Sheets সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। কলাম, সূত্র, পে-স্লিপ, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
