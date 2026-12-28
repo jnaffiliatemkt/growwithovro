@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'earscribe-free-ai-subtitle-bangla-guide',
+    title: 'অ্যাকাউন্ট ছাড়াই আনলিমিটেড ফ্রি AI সাবটাইটেল?! EarScribe দিয়ে বাংলা সাবটাইটেল বানানো — পূর্ণ গাইড',
+    description: 'EarScribe বাংলা গাইড — earscribe, free ai subtitle, ai subtitle bangla, free subtitle ai, bangla subtitle banano, account chara free subtitle, browser e ai subtitle, srt file banano bangla ও video te bangla subtitle bosano শিখে অ্যাকাউন্ট ছাড়াই আনলিমিটেড ফ্রি AI সাবটাইটেল বানানোর পূর্ণ পথ। Whisper AI ব্রাউজারেই চলে বলে অডিও-ভিডিও সার্ভারে আপলোড হয় না, ৯৯ ভাষা অটো-ডিটেক্ট বাংলাসহ, SRT/VTT/TXT/JSON এক্সপোর্ট ফ্রি, মডেল ডাউনলোড ও দুর্বল ফোনের সীমা, বাংলা লেখা যাচাই, সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-28',
+    dateBn: '২৮ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/earscribe-free-ai-subtitle-card.jpg',
+    alt: 'অ্যাকাউন্ট ছাড়াই আনলিমিটেড ফ্রি AI সাবটাইটেল — EarScribe দিয়ে বাংলা সাবটাইটেল বানানোর পুরা নিয়ম ৫ ধাপে',
+    tags: ['ai tools','earscribe','free ai subtitle','ai subtitle','bangla subtitle','srt file','whisper ai','online income','mobile income','student income'],
+    keywords: ['earscribe','earscribe bangla','free ai subtitle','ai subtitle bangla','free subtitle ai','bangla subtitle banano','account chara free subtitle','browser e ai subtitle','srt file banano bangla','video te bangla subtitle bosano','whisper ai subtitle','bangla caption ai','ai tools bangla','ai diye income','online income bangla','mobile diye income','freelancing bangla','student online income bangladesh','ghore bose income','বাংলা সাবটাইটেল বানানো','ফ্রি এআই সাবটাইটেল','এআই দিয়ে ইনকাম','ফ্রি এআই টুল','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'online-shop-cod-order-tracking-google-sheets-service-income-bangla',
     title: 'অর্ডার গেল, টাকা কই?! মোবাইলে ফ্রিতে Google Sheets COD অর্ডার ট্র্যাকিং সেটআপ সার্ভিস দিয়ে ইনকাম',
     description: 'Google Sheets order tracking Bangla গাইড — google sheets order tracking bangla, cod order tracking, online shop hisab, order tracking sheet banano, cod hisab bangla, courier hisab sheet, online business hisab, google sheets bangla tutorial, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে অনলাইন শপের জন্য COD অর্ডার ট্র্যাকিং, ডেলিভারি-রিটার্ন আর কুরিয়ার পেমেন্ট হিসাব সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। কলাম সাজানো, স্ট্যাটাস ড্রপডাউন, অটো যোগফল, রিটার্ন লস, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
