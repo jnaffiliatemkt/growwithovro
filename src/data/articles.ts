@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'canva-new-year-greeting-video-service-income-bangla',
+    title: 'Canva video editing bangla: নতুন বছরের শুভেচ্ছা ভিডিও ফ্রিতে বানিয়ে দোকান থেকে ইনকাম',
+    description: 'Canva video editing bangla গাইড — canva bangla tutorial, canva diye video banano, happy new year video, new year greeting video bangla, notun bochor shubhechha video, dokaner new year video, coaching new year video, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, কোচিং ও সেলুনের নাম-লোগোসহ 9:16 নতুন বছরের শুভেচ্ছা ভিডিও বানিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। ফ্রি টেমপ্লেট, বড় বাংলা শুভেচ্ছা, Animate ও আতশবাজি, Pro এলিমেন্ট এড়ালে ওয়াটারমার্ক ছাড়া MP4, নমুনা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-28',
+    dateBn: '২৮ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/canva-new-year-greeting-video-service-card.jpg',
+    alt: 'নতুন বছরের শুভেচ্ছা ভিডিও ফ্রিতে — Canva দিয়ে দোকানের নাম-লোগোসহ শুভেচ্ছা ভিডিও বানিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','canva design','canva video editing','new year greeting','greeting video','small business'],
+    keywords: ['canva video editing bangla','canva bangla tutorial','canva diye video banano','happy new year video','new year greeting video bangla','notun bochor shubhechha video','dokaner new year video','coaching new year video','salon new year video','canva mobile tutorial bangla','happy new year video banano','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','নতুন বছরের শুভেচ্ছা ভিডিও','শুভ নববর্ষ ভিডিও','ক্যানভা বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'earscribe-free-ai-subtitle-bangla-guide',
     title: 'অ্যাকাউন্ট ছাড়াই আনলিমিটেড ফ্রি AI সাবটাইটেল?! EarScribe দিয়ে বাংলা সাবটাইটেল বানানো — পূর্ণ গাইড',
     description: 'EarScribe বাংলা গাইড — earscribe, free ai subtitle, ai subtitle bangla, free subtitle ai, bangla subtitle banano, account chara free subtitle, browser e ai subtitle, srt file banano bangla ও video te bangla subtitle bosano শিখে অ্যাকাউন্ট ছাড়াই আনলিমিটেড ফ্রি AI সাবটাইটেল বানানোর পূর্ণ পথ। Whisper AI ব্রাউজারেই চলে বলে অডিও-ভিডিও সার্ভারে আপলোড হয় না, ৯৯ ভাষা অটো-ডিটেক্ট বাংলাসহ, SRT/VTT/TXT/JSON এক্সপোর্ট ফ্রি, মডেল ডাউনলোড ও দুর্বল ফোনের সীমা, বাংলা লেখা যাচাই, সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
