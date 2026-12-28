@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'online-shop-cod-order-tracking-google-sheets-service-income-bangla',
+    title: 'অর্ডার গেল, টাকা কই?! মোবাইলে ফ্রিতে Google Sheets COD অর্ডার ট্র্যাকিং সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description: 'Google Sheets order tracking Bangla গাইড — google sheets order tracking bangla, cod order tracking, online shop hisab, order tracking sheet banano, cod hisab bangla, courier hisab sheet, online business hisab, google sheets bangla tutorial, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে অনলাইন শপের জন্য COD অর্ডার ট্র্যাকিং, ডেলিভারি-রিটার্ন আর কুরিয়ার পেমেন্ট হিসাব সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। কলাম সাজানো, স্ট্যাটাস ড্রপডাউন, অটো যোগফল, রিটার্ন লস, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-28',
+    dateBn: '২৮ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/online-shop-cod-order-tracking-service-card.jpg',
+    alt: 'অর্ডার গেল, টাকা কই — মোবাইলে ফ্রিতে Google Sheets COD অর্ডার ট্র্যাকিং সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','cod order tracking','online shop','order tracking','small business'],
+    keywords: ['google sheets order tracking bangla','cod order tracking','online shop hisab','order tracking sheet banano','cod hisab bangla','courier hisab sheet','online business hisab','google sheets bangla tutorial','cash on delivery hisab','return loss hisab','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','অর্ডার ট্র্যাকিং','ক্যাশ অন ডেলিভারি হিসাব','অনলাইন শপ হিসাব','গুগল শিটস বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'google-forms-mcq-exam-quiz-setup-service-income-bangla',
     title: 'MCQ খাতা দেখতেই রাত শেষ?! মোবাইলে ফ্রিতে Google Forms MCQ পরীক্ষা সেটআপ সার্ভিস দিয়ে ইনকাম',
     description: 'Google Forms quiz Bangla গাইড — google forms quiz bangla, mcq exam banano, online exam banano bangla, google forms mcq, quiz banano bangla, model test online bangla, coaching online exam, google forms tutorial bangla, auto marking exam, result sheet google sheets, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে কোচিং, টিউশন ও স্কুলের জন্য অটো নম্বরসহ MCQ পরীক্ষা সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। প্রশ্ন সাজানো, উত্তরপত্র, নম্বর, ফল প্রকাশ, নকল ঠেকানোর সীমা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
