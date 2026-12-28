@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'google-forms-mcq-exam-quiz-setup-service-income-bangla',
+    title: 'MCQ খাতা দেখতেই রাত শেষ?! মোবাইলে ফ্রিতে Google Forms MCQ পরীক্ষা সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description: 'Google Forms quiz Bangla গাইড — google forms quiz bangla, mcq exam banano, online exam banano bangla, google forms mcq, quiz banano bangla, model test online bangla, coaching online exam, google forms tutorial bangla, auto marking exam, result sheet google sheets, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে কোচিং, টিউশন ও স্কুলের জন্য অটো নম্বরসহ MCQ পরীক্ষা সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। প্রশ্ন সাজানো, উত্তরপত্র, নম্বর, ফল প্রকাশ, নকল ঠেকানোর সীমা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-28',
+    dateBn: '২৮ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/google-forms-mcq-exam-service-card.jpg',
+    alt: 'MCQ খাতা দেখতেই রাত শেষ — মোবাইলে ফ্রিতে Google Forms অটো নম্বরসহ MCQ পরীক্ষা সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google forms','mcq exam','online exam','coaching','model test'],
+    keywords: ['google forms quiz bangla','mcq exam banano','online exam banano bangla','google forms mcq','quiz banano bangla','model test online bangla','coaching online exam','google forms tutorial bangla','auto marking exam','result sheet google sheets','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','অনলাইন পরীক্ষা বানানো','এমসিকিউ পরীক্ষা','মডেল টেস্ট','গুগল ফর্মস বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'telegram-channel-coaching-notice-setup-service-income-bangla',
     title: 'নোটিশ পৌঁছায় না?! মোবাইলে ফ্রিতে Telegram চ্যানেল সেটআপ সার্ভিস দিয়ে কোচিং-দোকানের নোটিশ পৌঁছে ইনকাম',
     description: 'Telegram channel Bangla গাইড — telegram channel bangla, telegram channel khola, coaching notice telegram, telegram channel setup, telegram group vs channel, notice pathano bangla, coaching vorti notice, dokaner offer notice, telegram qr code, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে কোচিং, টিউশন ও দোকানের জন্য Telegram নোটিশ চ্যানেল সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। চ্যানেলের নাম, ইউজারনেম, পিন করা স্বাগত পোস্ট, হ্যাশট্যাগে নোটিশ সাজানো, QR পোস্টার, অ্যাডমিন ও গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
