@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'facebook-page-auto-reply-faq-setup-service-income-bangla',
+    title: 'মেসেজের উত্তর দিতেই দিন শেষ?! মোবাইলে ফ্রিতে Facebook Page অটো-রিপ্লাই + FAQ সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description: 'Facebook page auto reply bangla গাইড — facebook page auto reply bangla, messenger auto reply setup, facebook page faq setup, meta business suite automations, instant reply facebook page, away message facebook, facebook page setup bangla, coaching page auto reply, dokaner page auto reply, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, কোচিং ও অনলাইন শপের Facebook Page-এ Instant reply, Away message আর FAQ সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। মেসেজের ছাঁচ, প্রশ্ন বাছাই, টেস্ট, মালিকানা ও নিরাপত্তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-28',
+    dateBn: '২৮ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/facebook-page-auto-reply-faq-service-card.jpg',
+    alt: 'মেসেজের উত্তর দিতেই দিন শেষ — মোবাইলে ফ্রিতে Facebook Page অটো-রিপ্লাই ও FAQ সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','facebook page','auto reply','meta business suite','faq setup','small business'],
+    keywords: ['facebook page auto reply bangla','messenger auto reply setup','facebook page faq setup','meta business suite automations','instant reply facebook page','away message facebook','facebook page setup bangla','coaching page auto reply','dokaner page auto reply','facebook auto reply bangla','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','ফেসবুক পেজ অটো রিপ্লাই','মেসেঞ্জার অটো রিপ্লাই','ফেসবুক পেজ সেটআপ','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'canva-new-year-greeting-video-service-income-bangla',
     title: 'Canva video editing bangla: নতুন বছরের শুভেচ্ছা ভিডিও ফ্রিতে বানিয়ে দোকান থেকে ইনকাম',
     description: 'Canva video editing bangla গাইড — canva bangla tutorial, canva diye video banano, happy new year video, new year greeting video bangla, notun bochor shubhechha video, dokaner new year video, coaching new year video, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, কোচিং ও সেলুনের নাম-লোগোসহ 9:16 নতুন বছরের শুভেচ্ছা ভিডিও বানিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। ফ্রি টেমপ্লেট, বড় বাংলা শুভেচ্ছা, Animate ও আতশবাজি, Pro এলিমেন্ট এড়ালে ওয়াটারমার্ক ছাড়া MP4, নমুনা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
