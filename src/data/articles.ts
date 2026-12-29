@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'house-rent-tracker-google-sheets-setup-service-income-bangla',
+    title: 'ভাড়া কে দিল, কে বাকি — খাতায় গোলমাল?! মোবাইলে ফ্রিতে Google Sheets বাসা ভাড়া ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
+    description: 'House rent tracker Bangla গাইড — house rent tracker bangla, basa bhara hisab, bari bhara hisab rakhar niyom, rent collection sheet, google sheets rent tracker, bhara bokeya hisab, flat bhara hisab, utility bill hisab, advance jamanot hisab, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে বাড়িওয়ালা, মেস মালিক ও ছোট ফ্ল্যাট ম্যানেজারের জন্য Google Sheets বাসা ভাড়া ট্র্যাকার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। ফ্ল্যাট অনুযায়ী মাসিক লাইন, ভাড়া-বিল-অগ্রিম আলাদা খাত, আংশিক পেমেন্ট, বকেয়া অটো হিসাব, রসিদ নম্বর, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-29',
+    dateBn: '২৯ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/house-rent-tracker-service-card.jpg',
+    alt: 'ভাড়া কে দিল, কে বাকি — মোবাইলে ফ্রিতে Google Sheets বাসা ভাড়া ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','house rent tracker','basa bhara hisab','rent collection','small business'],
+    keywords: ['house rent tracker bangla','basa bhara hisab','bari bhara hisab rakhar niyom','rent collection sheet','google sheets rent tracker','bhara bokeya hisab','flat bhara hisab','utility bill hisab','advance jamanot hisab','mess bhara hisab','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','বাসা ভাড়া হিসাব','বাড়ি ভাড়া হিসাব','ভাড়া বকেয়া হিসাব','মেস ভাড়া হিসাব','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'capcut-long-video-to-shorts-service-income-bangla',
     title: 'লম্বা ভিডিও থেকে ৩টা Shorts ফ্রিতে?! CapCut দিয়ে কেটে ক্রিয়েটর সার্ভিসে ইনকাম — পূর্ণ বাংলা গাইড',
     description: 'CapCut video editing bangla গাইড — capcut editing bangla tutorial, long video to shorts bangla, lomba video theke shorts banano, capcut bangla, youtube shorts banano bangla, mobile diye income, online income bangla ও freelancing bangla শিখে একটা লম্বা ভিডিও থেকে CapCut দিয়ে ফ্রিতে ৩টা Shorts কেটে ক্রিয়েটরদের সার্ভিস দেওয়ার পূর্ণ পথ। প্রথম ২ সেকেন্ডে হুক, 9:16 ক্রপ, বড় বাংলা ক্যাপশন, জুম পাঞ্চ, 1080x1920 এক্সপোর্ট, কপিরাইট সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
