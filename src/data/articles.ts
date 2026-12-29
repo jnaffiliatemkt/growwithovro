@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'capcut-long-video-to-shorts-service-income-bangla',
+    title: 'লম্বা ভিডিও থেকে ৩টা Shorts ফ্রিতে?! CapCut দিয়ে কেটে ক্রিয়েটর সার্ভিসে ইনকাম — পূর্ণ বাংলা গাইড',
+    description: 'CapCut video editing bangla গাইড — capcut editing bangla tutorial, long video to shorts bangla, lomba video theke shorts banano, capcut bangla, youtube shorts banano bangla, mobile diye income, online income bangla ও freelancing bangla শিখে একটা লম্বা ভিডিও থেকে CapCut দিয়ে ফ্রিতে ৩টা Shorts কেটে ক্রিয়েটরদের সার্ভিস দেওয়ার পূর্ণ পথ। প্রথম ২ সেকেন্ডে হুক, 9:16 ক্রপ, বড় বাংলা ক্যাপশন, জুম পাঞ্চ, 1080x1920 এক্সপোর্ট, কপিরাইট সতর্কতা, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-29',
+    dateBn: '২৯ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/capcut-long-video-to-shorts-card.jpg',
+    alt: 'লম্বা ভিডিও থেকে ৩টা Shorts ফ্রিতে — CapCut দিয়ে হুক আগে, 9:16 ক্রপ আর বড় বাংলা ক্যাপশন পুরা নিয়ম ৫ ধাপে',
+    tags: ['capcut','video editing','youtube shorts','facebook reels','online income','mobile income','freelancing','student income','free income','content creator'],
+    keywords: ['capcut video editing bangla','capcut editing bangla tutorial','capcut bangla','long video to shorts bangla','lomba video theke shorts banano','youtube shorts banano bangla','mobile diye income','online income bangla','facebook reels income bangla','youtube shorts income bangladesh','freelancing bangla','student online income bangladesh','ghore bose income','ক্যাপকাট ভিডিও এডিটিং','লম্বা ভিডিও থেকে শর্টস','শর্টস ভিডিও বানানো','ভিডিও এডিটিং বাংলা','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'bulkpictools-product-photo-edit-ai-bangla-guide',
     title: 'একসঙ্গে ২০০+ প্রোডাক্ট ছবি ফ্রিতে?! BulkPicTools দিয়ে ব্যাকগ্রাউন্ড রিমুভ, রিসাইজ, কমপ্রেস — অ্যাকাউন্ট ছাড়াই পূর্ণ গাইড',
     description: 'BulkPicTools বাংলা গাইড — bulkpictools, product photo edit bangla, background remove free, bulk background remover, image resize compress free, account chara background remove, ekshathe onek chobi edit, product chobi background remove, browser e chobi edit ও ai tools bangla শিখে একসঙ্গে ২০০+ প্রোডাক্ট ছবি ফ্রিতে ব্যাকগ্রাউন্ড রিমুভ, রিসাইজ ও কমপ্রেস করার পূর্ণ পথ। অ্যাকাউন্ট লাগে না, ওয়াটারমার্ক নেই, ছবি সার্ভারে আপলোড হয় না — ব্রাউজারেই চলে। AI মডেল ডাউনলোড ও দুর্বল ফোনের সীমা, কিনারার মান যাচাই, সেলারদের সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
