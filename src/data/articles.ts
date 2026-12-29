@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'whatsapp-broadcast-list-setup-service-income-bangla',
+    title: 'এক মেসেজে ২৫৬ জনকে নোটিশ?! মোবাইলে ফ্রিতে WhatsApp Broadcast লিস্ট সেটআপ সার্ভিস দিয়ে ইনকাম',
+    description: 'WhatsApp broadcast Bangla গাইড — whatsapp broadcast bangla, whatsapp broadcast list banano, whatsapp broadcast list setup, coaching notice whatsapp, dokaner offer whatsapp, whatsapp business bangla tutorial, broadcast message pathano, number save na korle broadcast jay na, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে কোচিং, দোকান ও সেলুনের জন্য WhatsApp Broadcast লিস্ট সাজিয়ে, নম্বর সেভ করানোর কৌশলসহ নোটিশ পাঠানোর সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। লিস্ট ভাগ, মেসেজের ছাঁচ, স্প্যাম ও ব্লকের ঝুঁকি, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-29',
+    dateBn: '২৯ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/whatsapp-broadcast-list-service-card.jpg',
+    alt: 'এক মেসেজে ২৫৬ জনকে নোটিশ — মোবাইলে ফ্রিতে WhatsApp Broadcast লিস্ট সেটআপ সার্ভিস দিয়ে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','whatsapp broadcast','whatsapp business','coaching notice','small business','notice setup'],
+    keywords: ['whatsapp broadcast bangla','whatsapp broadcast list banano','whatsapp broadcast list setup','coaching notice whatsapp','dokaner offer whatsapp','whatsapp business bangla tutorial','broadcast message pathano','whatsapp broadcast limit 256','number save na korle broadcast','whatsapp group vs broadcast','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','হোয়াটসঅ্যাপ ব্রডকাস্ট','কোচিং নোটিশ','দোকানের অফার','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'year-end-profit-loss-google-sheets-setup-service-income-bangla',
     title: 'বছর শেষ, হিসাব মিললো তো?! মোবাইলে ফ্রিতে Google Sheets বার্ষিক লাভ-ক্ষতি হিসাব সেটআপ সার্ভিসে ইনকাম',
     description: 'Profit loss sheet Bangla গাইড — profit loss sheet bangla, dokan hisab, barshik hisab, year end hisab bangla, labh khoti hisab, google sheets hisab bangla, dokaner hisab nikash, opening balance hisab, baki bokeya hisab, stock hisab bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান ও ছোট ব্যবসার বার্ষিক বিক্রি, খরচ, লাভ-ক্ষতি, বাকি-বকেয়া আর নতুন বছরের ওপেনিং হিসাব Google Sheets-এ সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। হিসাব মেলানো, ভুল ধরা, মাসিক সারাংশ, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
