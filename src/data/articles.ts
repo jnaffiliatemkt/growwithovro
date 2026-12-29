@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'bulkpictools-product-photo-edit-ai-bangla-guide',
+    title: 'একসঙ্গে ২০০+ প্রোডাক্ট ছবি ফ্রিতে?! BulkPicTools দিয়ে ব্যাকগ্রাউন্ড রিমুভ, রিসাইজ, কমপ্রেস — অ্যাকাউন্ট ছাড়াই পূর্ণ গাইড',
+    description: 'BulkPicTools বাংলা গাইড — bulkpictools, product photo edit bangla, background remove free, bulk background remover, image resize compress free, account chara background remove, ekshathe onek chobi edit, product chobi background remove, browser e chobi edit ও ai tools bangla শিখে একসঙ্গে ২০০+ প্রোডাক্ট ছবি ফ্রিতে ব্যাকগ্রাউন্ড রিমুভ, রিসাইজ ও কমপ্রেস করার পূর্ণ পথ। অ্যাকাউন্ট লাগে না, ওয়াটারমার্ক নেই, ছবি সার্ভারে আপলোড হয় না — ব্রাউজারেই চলে। AI মডেল ডাউনলোড ও দুর্বল ফোনের সীমা, কিনারার মান যাচাই, সেলারদের সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-29',
+    dateBn: '২৯ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/bulkpictools-product-photo-card.jpg',
+    alt: 'একসঙ্গে ২০০+ প্রোডাক্ট ছবি ফ্রিতে — BulkPicTools দিয়ে অ্যাকাউন্ট ছাড়াই ব্যাকগ্রাউন্ড রিমুভ, রিসাইজ ও কমপ্রেস পুরা নিয়ম ৫ ধাপে',
+    tags: ['ai tools','bulkpictools','background remove','product photo','image resize','image compress','online income','mobile income','student income','freelancing'],
+    keywords: ['bulkpictools','bulkpictools bangla','product photo edit bangla','background remove free','bulk background remover','image resize compress free','account chara background remove','ekshathe onek chobi edit','product chobi background remove','browser e chobi edit','ai tools bangla','ai diye income','online income bangla','mobile diye income','freelancing bangla','student online income bangladesh','ghore bose income','প্রোডাক্ট ছবি এডিট','ব্যাকগ্রাউন্ড রিমুভ ফ্রি','ফ্রি এআই টুল','এআই দিয়ে ইনকাম','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'whatsapp-broadcast-list-setup-service-income-bangla',
     title: 'এক মেসেজে ২৫৬ জনকে নোটিশ?! মোবাইলে ফ্রিতে WhatsApp Broadcast লিস্ট সেটআপ সার্ভিস দিয়ে ইনকাম',
     description: 'WhatsApp broadcast Bangla গাইড — whatsapp broadcast bangla, whatsapp broadcast list banano, whatsapp broadcast list setup, coaching notice whatsapp, dokaner offer whatsapp, whatsapp business bangla tutorial, broadcast message pathano, number save na korle broadcast jay na, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে কোচিং, দোকান ও সেলুনের জন্য WhatsApp Broadcast লিস্ট সাজিয়ে, নম্বর সেভ করানোর কৌশলসহ নোটিশ পাঠানোর সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। লিস্ট ভাগ, মেসেজের ছাঁচ, স্প্যাম ও ব্লকের ঝুঁকি, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
