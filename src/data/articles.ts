@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'year-end-profit-loss-google-sheets-setup-service-income-bangla',
+    title: 'বছর শেষ, হিসাব মিললো তো?! মোবাইলে ফ্রিতে Google Sheets বার্ষিক লাভ-ক্ষতি হিসাব সেটআপ সার্ভিসে ইনকাম',
+    description: 'Profit loss sheet Bangla গাইড — profit loss sheet bangla, dokan hisab, barshik hisab, year end hisab bangla, labh khoti hisab, google sheets hisab bangla, dokaner hisab nikash, opening balance hisab, baki bokeya hisab, stock hisab bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান ও ছোট ব্যবসার বার্ষিক বিক্রি, খরচ, লাভ-ক্ষতি, বাকি-বকেয়া আর নতুন বছরের ওপেনিং হিসাব Google Sheets-এ সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। হিসাব মেলানো, ভুল ধরা, মাসিক সারাংশ, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-29',
+    dateBn: '২৯ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/year-end-profit-loss-service-card.jpg',
+    alt: 'বছর শেষ, হিসাব মিললো তো — মোবাইলে ফ্রিতে Google Sheets বার্ষিক লাভ-ক্ষতি হিসাব সেটআপ সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','dokan hisab','profit loss','year end hisab','small business'],
+    keywords: ['profit loss sheet bangla','dokan hisab','barshik hisab','year end hisab bangla','labh khoti hisab','google sheets hisab bangla','dokaner hisab nikash','opening balance hisab','baki bokeya hisab','stock hisab bangla','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','বার্ষিক হিসাব','লাভ ক্ষতি হিসাব','দোকানের হিসাব','বকেয়া হিসাব','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'facebook-page-auto-reply-faq-setup-service-income-bangla',
     title: 'মেসেজের উত্তর দিতেই দিন শেষ?! মোবাইলে ফ্রিতে Facebook Page অটো-রিপ্লাই + FAQ সেটআপ সার্ভিস দিয়ে ইনকাম',
     description: 'Facebook page auto reply bangla গাইড — facebook page auto reply bangla, messenger auto reply setup, facebook page faq setup, meta business suite automations, instant reply facebook page, away message facebook, facebook page setup bangla, coaching page auto reply, dokaner page auto reply, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, কোচিং ও অনলাইন শপের Facebook Page-এ Instant reply, Away message আর FAQ সেটআপ সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। মেসেজের ছাঁচ, প্রশ্ন বাছাই, টেস্ট, মালিকানা ও নিরাপত্তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
