@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'capcut-voice-noise-remove-reduce-noise-bangla-guide',
+    title: 'ভয়েসের ফ্যানের শব্দে কথা ঢাকা?! CapCut Reduce Noise + Voice Enhancer দিয়ে ফ্রিতে পরিষ্কার — পূর্ণ বাংলা গাইড',
+    description: 'CapCut video editing bangla গাইড — capcut reduce noise, capcut voice enhancer, voice noise remove bangla, video voice clear capcut, fan noise remove video, background noise remove, capcut audio editing, voice clear korar upay, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে ভিডিওর ভয়েসের ফ্যানের শব্দ আর ব্যাকগ্রাউন্ড নয়েজ পরিষ্কার করার পূর্ণ পথ। ক্লিপ সিলেক্ট, Reduce Noise, Voice Enhancer মাঝামাঝি শক্তি, হেডফোন যাচাই, 1080p এক্সপোর্ট, শিক্ষক-ক্রিয়েটর সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-30',
+    dateBn: '৩০ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/capcut-voice-noise-remove-card.jpg',
+    alt: 'ভয়েসের ফ্যানের শব্দে কথা ঢাকা — CapCut Reduce Noise আর Voice Enhancer দিয়ে ফ্রিতে ভয়েস পরিষ্কার করার পুরা নিয়ম ৫ ধাপে',
+    tags: ['capcut','video editing','reduce noise','voice enhancer','audio editing','online income','mobile income','freelancing','student income','content creator'],
+    keywords: ['capcut video editing','capcut bangla','capcut editing bangla tutorial','capcut reduce noise','capcut voice enhancer','voice noise remove bangla','video voice clear capcut','capcut audio editing','fan noise remove video','background noise remove','voice clear korar upay','mobile diye video editing','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','ভয়েস নয়েজ রিমুভ','ফ্যানের শব্দ কমানো','ভিডিওর ভয়েস পরিষ্কার','ক্যাপকাট ভিডিও এডিটিং','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'google-pomelli-ai-dokaner-prochar-video-bangla-guide',
     title: 'ছবি দিলেই প্রচার ভিডিও! Google Pomelli AI দিয়ে দোকানের প্রচার ভিডিও ফ্রিতে — বাংলাদেশেও চলছে, পূর্ণ বাংলা গাইড',
     description: 'Google Pomelli বাংলা গাইড — google pomelli, pomelli ai, ai diye income, dokaner prochar video, promo video banano, chobi diye video banano, product video banano, free ai video generator, mobile diye income ও online income bangla শিখে দোকানের কয়েকটা ছবি দিয়েই মিউজিকসহ প্রচার ভিডিও সম্পূর্ণ ফ্রিতে বানানোর পূর্ণ পথ, বাংলাদেশেও চলছে। ছবি দিয়ে ভিডিও বানানো, দোকানের প্রচার ভিডিও, মোবাইল দিয়ে ইনকাম ও এআই দিয়ে ইনকামের বাস্তব সীমা, CapCut-এ বাংলা অফার লেখা, দোকানদারদের সার্ভিস অফার, ৩০ দিনের কর্মপরিকল্পনা ও FAQসহ।',
