@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'bkash-nagad-payment-qr-stand-design-service-income-bangla',
+    title: 'কাউন্টারে পেমেন্ট QR স্ট্যান্ড নেই?! মোবাইলে ফ্রিতে বিকাশ-নগদ QR স্ট্যান্ড ডিজাইন সার্ভিসে ইনকাম',
+    description: 'Payment QR stand design Bangla গাইড — bkash qr code stand, nagad qr stand design, payment qr design bangla, dokaner bkash qr, qr code stand banano, canva qr design, counter qr stand, mobile payment qr bangladesh, dokan payment system, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, সেলুন, ফার্মেসি ও খাবারের দোকানের কাউন্টারের জন্য বিকাশ-নগদ পেমেন্ট QR স্ট্যান্ড ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। মালিকের আসল QR ব্যবহার, স্ক্যান টেস্ট, ছাপার সাইজ, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-30',
+    dateBn: '৩০ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/payment-qr-stand-service-card.jpg',
+    alt: 'কাউন্টারে পেমেন্ট QR স্ট্যান্ড নেই — মোবাইলে ফ্রিতে বিকাশ-নগদ QR স্ট্যান্ড ডিজাইন সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','canva design','payment qr','qr stand','bkash nagad','small business'],
+    keywords: ['bkash qr code stand','nagad qr stand design','payment qr design bangla','dokaner bkash qr','qr code stand banano','canva qr design','counter qr stand','mobile payment qr bangladesh','dokan payment system','qr stand design service','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','বিকাশ কিউআর স্ট্যান্ড','নগদ কিউআর','পেমেন্ট কিউআর ডিজাইন','দোকানের কিউআর','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'kisti-emi-tracker-google-sheets-setup-service-income-bangla',
     title: 'কিস্তি কে দিল, কে বাকি?! মোবাইলে ফ্রিতে Google Sheets কিস্তি হিসাব ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
     description: 'Kisti hisab Bangla গাইড — kisti hisab bangla, emi tracker bangla, installment hisab, dokan kisti hisab, mobile kisti hisab, google sheets kisti tracker, kisti due date reminder, customer kisti list, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে মোবাইল, ইলেকট্রনিক্স ও ফার্নিচার দোকানের কিস্তির হিসাব, বাকি কিস্তি আর নির্ধারিত তারিখ Google Sheets-এ সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
