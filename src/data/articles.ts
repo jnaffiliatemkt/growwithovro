@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'monthly-budget-planner-google-sheets-setup-service-income-bangla',
+    title: 'নতুন বছরে টাকা কোথায় যায়?! মোবাইলে ফ্রিতে Google Sheets মাসিক বাজেট প্ল্যানার সেটআপ সার্ভিসে ইনকাম',
+    description: 'Monthly budget planner Bangla গাইড — monthly budget planner bangla, masik budget hisab, budget plan korar niyom, family budget planner, google sheets budget template, khoroch hisab rakhar niyom, taka jomanor upay, savings plan bangla, new year budget 2027, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে পরিবার, ছাত্র ও চাকরিজীবীদের জন্য Google Sheets মাসিক বাজেট প্ল্যানার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। আয়-খরচের খাত, সঞ্চয়ের লক্ষ্য, বাকি টাকা অটো হিসাব, সাপ্তাহিক যাচাই, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-30',
+    dateBn: '৩০ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/monthly-budget-planner-service-card.jpg',
+    alt: 'নতুন বছরে টাকা কোথায় যায় — মোবাইলে ফ্রিতে Google Sheets মাসিক বাজেট প্ল্যানার সেটআপ সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','budget planner','monthly budget','family budget','savings plan'],
+    keywords: ['monthly budget planner bangla','masik budget hisab','budget plan korar niyom','family budget planner','google sheets budget template','khoroch hisab rakhar niyom','taka jomanor upay','savings plan bangla','new year budget 2027','budget planner setup service','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','মাসিক বাজেট','বাজেট প্ল্যানার','খরচের হিসাব','টাকা জমানোর উপায়','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'capcut-voice-noise-remove-reduce-noise-bangla-guide',
     title: 'ভয়েসের ফ্যানের শব্দে কথা ঢাকা?! CapCut Reduce Noise + Voice Enhancer দিয়ে ফ্রিতে পরিষ্কার — পূর্ণ বাংলা গাইড',
     description: 'CapCut video editing bangla গাইড — capcut reduce noise, capcut voice enhancer, voice noise remove bangla, video voice clear capcut, fan noise remove video, background noise remove, capcut audio editing, voice clear korar upay, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে ভিডিওর ভয়েসের ফ্যানের শব্দ আর ব্যাকগ্রাউন্ড নয়েজ পরিষ্কার করার পূর্ণ পথ। ক্লিপ সিলেক্ট, Reduce Noise, Voice Enhancer মাঝামাঝি শক্তি, হেডফোন যাচাই, 1080p এক্সপোর্ট, শিক্ষক-ক্রিয়েটর সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
