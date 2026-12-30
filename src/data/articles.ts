@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'kisti-emi-tracker-google-sheets-setup-service-income-bangla',
+    title: 'কিস্তি কে দিল, কে বাকি?! মোবাইলে ফ্রিতে Google Sheets কিস্তি হিসাব ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
+    description: 'Kisti hisab Bangla গাইড — kisti hisab bangla, emi tracker bangla, installment hisab, dokan kisti hisab, mobile kisti hisab, google sheets kisti tracker, kisti due date reminder, customer kisti list, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে মোবাইল, ইলেকট্রনিক্স ও ফার্নিচার দোকানের কিস্তির হিসাব, বাকি কিস্তি আর নির্ধারিত তারিখ Google Sheets-এ সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-30',
+    dateBn: '৩০ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/kisti-emi-tracker-service-card.jpg',
+    alt: 'কিস্তি কে দিল, কে বাকি — মোবাইলে ফ্রিতে Google Sheets কিস্তি হিসাব ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','kisti hisab','emi tracker','installment','small business'],
+    keywords: ['kisti hisab bangla','emi tracker bangla','installment hisab','dokan kisti hisab','mobile kisti hisab','google sheets kisti tracker','kisti due date reminder','customer kisti list','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','কিস্তির হিসাব','কিস্তি ট্র্যাকার','দোকানের কিস্তি','বকেয়া হিসাব','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'house-rent-tracker-google-sheets-setup-service-income-bangla',
     title: 'ভাড়া কে দিল, কে বাকি — খাতায় গোলমাল?! মোবাইলে ফ্রিতে Google Sheets বাসা ভাড়া ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
     description: 'House rent tracker Bangla গাইড — house rent tracker bangla, basa bhara hisab, bari bhara hisab rakhar niyom, rent collection sheet, google sheets rent tracker, bhara bokeya hisab, flat bhara hisab, utility bill hisab, advance jamanot hisab, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে বাড়িওয়ালা, মেস মালিক ও ছোট ফ্ল্যাট ম্যানেজারের জন্য Google Sheets বাসা ভাড়া ট্র্যাকার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। ফ্ল্যাট অনুযায়ী মাসিক লাইন, ভাড়া-বিল-অগ্রিম আলাদা খাত, আংশিক পেমেন্ট, বকেয়া অটো হিসাব, রসিদ নম্বর, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
