@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'google-pomelli-ai-dokaner-prochar-video-bangla-guide',
+    title: 'ছবি দিলেই প্রচার ভিডিও! Google Pomelli AI দিয়ে দোকানের প্রচার ভিডিও ফ্রিতে — বাংলাদেশেও চলছে, পূর্ণ বাংলা গাইড',
+    description: 'Google Pomelli বাংলা গাইড — google pomelli, pomelli ai, ai diye income, dokaner prochar video, promo video banano, chobi diye video banano, product video banano, free ai video generator, mobile diye income ও online income bangla শিখে দোকানের কয়েকটা ছবি দিয়েই মিউজিকসহ প্রচার ভিডিও সম্পূর্ণ ফ্রিতে বানানোর পূর্ণ পথ, বাংলাদেশেও চলছে। ছবি দিয়ে ভিডিও বানানো, দোকানের প্রচার ভিডিও, মোবাইল দিয়ে ইনকাম ও এআই দিয়ে ইনকামের বাস্তব সীমা, CapCut-এ বাংলা অফার লেখা, দোকানদারদের সার্ভিস অফার, ৩০ দিনের কর্মপরিকল্পনা ও FAQসহ।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-30',
+    dateBn: '৩০ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/google-pomelli-ai-card.jpg',
+    alt: 'ছবি দিলেই প্রচার ভিডিও — Google Pomelli AI দিয়ে দোকানের ছবি থেকে মিউজিকসহ প্রচার ভিডিও ফ্রিতে, বাংলাদেশেও চলছে',
+    tags: ['ai tools','google pomelli','ai video','promo video','small business','online income','mobile income','student income','freelancing','capcut'],
+    keywords: ['google pomelli','pomelli ai','google pomelli bangla tutorial','ai diye income','dokaner prochar video','promo video banano','chobi diye video banano','product video banano','free ai video generator','ai video bangla','dokan marketing','small business marketing bangla','capcut bangla','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','ছবি দিয়ে ভিডিও বানানো','দোকানের প্রচার ভিডিও','এআই দিয়ে ইনকাম','ফ্রি এআই টুল','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'bkash-nagad-payment-qr-stand-design-service-income-bangla',
     title: 'কাউন্টারে পেমেন্ট QR স্ট্যান্ড নেই?! মোবাইলে ফ্রিতে বিকাশ-নগদ QR স্ট্যান্ড ডিজাইন সার্ভিসে ইনকাম',
     description: 'Payment QR stand design Bangla গাইড — bkash qr code stand, nagad qr stand design, payment qr design bangla, dokaner bkash qr, qr code stand banano, canva qr design, counter qr stand, mobile payment qr bangladesh, dokan payment system, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, সেলুন, ফার্মেসি ও খাবারের দোকানের কাউন্টারের জন্য বিকাশ-নগদ পেমেন্ট QR স্ট্যান্ড ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। মালিকের আসল QR ব্যবহার, স্ক্যান টেস্ট, ছাপার সাইজ, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
