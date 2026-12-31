@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'new-year-sale-discount-price-tag-design-service-income-bangla',
+    title: 'নতুন বছরের সেল, দামের ট্যাগ নেই?! মোবাইলে ফ্রিতে Canva ডিসকাউন্ট প্রাইস ট্যাগ ডিজাইন সার্ভিসে ইনকাম',
+    description: 'New year sale poster Bangla গাইড — new year sale poster bangla, discount price tag design, price tag banano, canva price tag design, sale tag design bangla, dokaner offer tag, discount tag banano, new year offer poster, price sticker design, canva design bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে পোশাক, কসমেটিকস, ইলেকট্রনিকস ও মুদি দোকানের নতুন বছরের সেলের জন্য ডিসকাউন্ট প্রাইস ট্যাগ, শেলফ ট্যাগ ও অফার স্টিকার ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। পুরনো দাম, নতুন দাম, শতাংশের হিসাব, ছাপার সাইজ, সততার নিয়ম, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-31',
+    dateBn: '৩১ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/new-year-sale-price-tag-service-card.jpg',
+    alt: 'নতুন বছরের সেল, দামের ট্যাগ নেই — মোবাইলে ফ্রিতে Canva ডিসকাউন্ট প্রাইস ট্যাগ ডিজাইন সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','canva design','price tag','discount tag','new year sale','small business'],
+    keywords: ['new year sale poster bangla','discount price tag design','price tag banano','canva price tag design','sale tag design bangla','dokaner offer tag','discount tag banano','new year offer poster','price sticker design','canva design bangla','shelf tag design','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','প্রাইস ট্যাগ ডিজাইন','ডিসকাউন্ট ট্যাগ','নতুন বছরের সেল','দোকানের অফার','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'monthly-budget-planner-google-sheets-setup-service-income-bangla',
     title: 'নতুন বছরে টাকা কোথায় যায়?! মোবাইলে ফ্রিতে Google Sheets মাসিক বাজেট প্ল্যানার সেটআপ সার্ভিসে ইনকাম',
     description: 'Monthly budget planner Bangla গাইড — monthly budget planner bangla, masik budget hisab, budget plan korar niyom, family budget planner, google sheets budget template, khoroch hisab rakhar niyom, taka jomanor upay, savings plan bangla, new year budget 2027, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে পরিবার, ছাত্র ও চাকরিজীবীদের জন্য Google Sheets মাসিক বাজেট প্ল্যানার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। আয়-খরচের খাত, সঞ্চয়ের লক্ষ্য, বাকি টাকা অটো হিসাব, সাপ্তাহিক যাচাই, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
