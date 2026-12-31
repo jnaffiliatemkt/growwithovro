@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'habit-tracker-google-sheets-setup-service-income-bangla',
+    title: '২০২৭-এর লক্ষ্য ৭ দিনেই ভুলে যাবেন?! মোবাইলে ফ্রিতে Google Sheets হ্যাবিট ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
+    description: 'Habit tracker Bangla গাইড — habit tracker bangla, habit tracker banano, google sheets habit tracker, daily habit tracker, new year resolution 2027, lokkho puroner upay, study routine tracker, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে ছাত্র, চাকরিজীবী ও কনটেন্ট ক্রিয়েটরদের জন্য Google Sheets হ্যাবিট ট্র্যাকার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। অভ্যাস বাছাই, টিক দেওয়ার ঘর, সাপ্তাহিক শতাংশ, স্ট্রিক, রিমাইন্ডার, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-31',
+    dateBn: '৩১ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/habit-tracker-service-card.jpg',
+    alt: '২০২৭-এর লক্ষ্য ৭ দিনেই ভুলে যাবেন — মোবাইলে ফ্রিতে Google Sheets হ্যাবিট ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','habit tracker','new year resolution','study routine','goal planner'],
+    keywords: ['habit tracker bangla','habit tracker banano','google sheets habit tracker','daily habit tracker','new year resolution 2027','lokkho puroner upay','study routine tracker','habit tracker setup service','goal tracker bangla','routine tracker bangla','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','হ্যাবিট ট্র্যাকার','অভ্যাস ট্র্যাকার','নতুন বছরের লক্ষ্য','পড়ার রুটিন','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'new-year-sale-discount-price-tag-design-service-income-bangla',
     title: 'নতুন বছরের সেল, দামের ট্যাগ নেই?! মোবাইলে ফ্রিতে Canva ডিসকাউন্ট প্রাইস ট্যাগ ডিজাইন সার্ভিসে ইনকাম',
     description: 'New year sale poster Bangla গাইড — new year sale poster bangla, discount price tag design, price tag banano, canva price tag design, sale tag design bangla, dokaner offer tag, discount tag banano, new year offer poster, price sticker design, canva design bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে পোশাক, কসমেটিকস, ইলেকট্রনিকস ও মুদি দোকানের নতুন বছরের সেলের জন্য ডিসকাউন্ট প্রাইস ট্যাগ, শেলফ ট্যাগ ও অফার স্টিকার ডিজাইন সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। পুরনো দাম, নতুন দাম, শতাংশের হিসাব, ছাপার সাইজ, সততার নিয়ম, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
