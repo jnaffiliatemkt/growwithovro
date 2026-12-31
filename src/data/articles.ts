@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'duty-roster-google-sheets-setup-service-income-bangla',
+    title: 'কে কোন শিফটে আসবে, প্রতিদিন ঝামেলা?! মোবাইলে ফ্রিতে Google Sheets ডিউটি রোস্টার সেটআপ সার্ভিসে ইনকাম',
+    description: 'Duty roster Bangla গাইড — duty roster bangla, duty roster banano, google sheets duty roster, staff duty schedule, shift duty roster, dokaner kormochari duty, weekly roster banano, duty chart bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, রেস্টুরেন্ট, ফার্মেসি ও কোচিংয়ের জন্য Google Sheets ডিউটি রোস্টার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। শিফট ভাগ, সাপ্তাহিক ছুটি, অদলবদলের নিয়ম, ওভারটাইমের হিসাব, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-31',
+    dateBn: '৩১ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/duty-roster-service-card.jpg',
+    alt: 'কে কোন শিফটে আসবে, প্রতিদিন ঝামেলা — মোবাইলে ফ্রিতে Google Sheets ডিউটি রোস্টার সেটআপ সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','duty roster','staff schedule','shift duty','small business'],
+    keywords: ['duty roster bangla','duty roster banano','google sheets duty roster','staff duty schedule','shift duty roster','dokaner kormochari duty','weekly roster banano','duty chart bangla','duty roster setup service','employee schedule bangla','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','ডিউটি রোস্টার','কর্মচারীর ডিউটি','শিফট ডিউটি','দোকানের কর্মচারী','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'canva-diye-calendar-design-2027-bangla-guide',
     title: 'নতুন বছর কাল! Canva দিয়ে ২০২৭ দোকানের ক্যালেন্ডার ফ্রিতে — নাম, লোগো, নম্বরসহ পূর্ণ বাংলা গাইড',
     description: 'Canva calendar design bangla গাইড — canva diye calendar banano, canva calendar 2027, calendar design canva free, dokaner calendar banano, 2027 calendar design bangla, canva bangla tutorial, canva design bangla, canva mobile tutorial bangla, calendar design service, online income bangla, mobile diye income, canva diye income, design service bangla ও freelancing bangla শিখে নতুন বছরে Canva দিয়ে ২০২৭ সালের দোকানের ক্যালেন্ডার ফ্রিতে বানানোর পূর্ণ পথ। ফ্রি টেমপ্লেট, সাল-তারিখ মেলানো, নাম-লোগো-নম্বর, PDF Print ডাউনলোড, সার্ভিসে ইনকাম, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
