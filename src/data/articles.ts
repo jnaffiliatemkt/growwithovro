@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'explai-dokaner-hisab-excel-ai-bangla-guide',
+    title: 'AI দিয়ে দোকানের হিসাব: Excel দিলেই চার্টে উত্তর ফ্রিতে! explai — পূর্ণ বাংলা গাইড',
+    description: 'explai বাংলা গাইড — explai, ai diye income, dokaner hisab, excel diye hisab, ai data analyst, sales report banano, dokan hisab nikash, free ai tools, mobile diye income ও online income bangla শিখে বিক্রির Excel/CSV ফাইল আপলোড করে সাধারণ ভাষায় প্রশ্ন করলেই চার্ট-টেবিলে উত্তর পাওয়ার পূর্ণ পথ, ফ্রিতে শুরু। দোকানের হিসাব, বিক্রির রিপোর্ট বানানো, প্রতিটা সংখ্যা ধাপে ধাপে যাচাই, সংবেদনশীল তথ্যের সতর্কতা, দোকানদারদের মাসিক রিপোর্ট সার্ভিসের আইডিয়া, ৩০ দিনের কর্মপরিকল্পনা ও FAQসহ — ইনকামের কোনো গ্যারান্টি ছাড়াই।',
+    category: 'AI টুলস',
+    dateISO: '2026-12-31',
+    dateBn: '৩১ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/explai-dokaner-hisab-card.jpg',
+    alt: 'AI দিয়ে দোকানের হিসাব — Excel ফাইল দিলেই explai চার্টে উত্তর দেয়, ফ্রিতে শুরু করার পুরা নিয়ম',
+    tags: ['ai tools','explai','ai data analyst','excel','sales report','small business','online income','mobile income','student income','freelancing'],
+    keywords: ['explai','explai bangla tutorial','ai diye income','dokaner hisab','excel diye hisab','ai data analyst','sales report banano','dokan hisab nikash','free ai tools','ai tools bangla','excel bangla tutorial','data analysis ai','small business bangla','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','দোকানের হিসাব','বিক্রির রিপোর্ট','এআই দিয়ে ইনকাম','ফ্রি এআই টুল','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'habit-tracker-google-sheets-setup-service-income-bangla',
     title: '২০২৭-এর লক্ষ্য ৭ দিনেই ভুলে যাবেন?! মোবাইলে ফ্রিতে Google Sheets হ্যাবিট ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
     description: 'Habit tracker Bangla গাইড — habit tracker bangla, habit tracker banano, google sheets habit tracker, daily habit tracker, new year resolution 2027, lokkho puroner upay, study routine tracker, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে ছাত্র, চাকরিজীবী ও কনটেন্ট ক্রিয়েটরদের জন্য Google Sheets হ্যাবিট ট্র্যাকার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। অভ্যাস বাছাই, টিক দেওয়ার ঘর, সাপ্তাহিক শতাংশ, স্ট্রিক, রিমাইন্ডার, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
