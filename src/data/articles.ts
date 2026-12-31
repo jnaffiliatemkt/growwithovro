@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'canva-diye-calendar-design-2027-bangla-guide',
+    title: 'নতুন বছর কাল! Canva দিয়ে ২০২৭ দোকানের ক্যালেন্ডার ফ্রিতে — নাম, লোগো, নম্বরসহ পূর্ণ বাংলা গাইড',
+    description: 'Canva calendar design bangla গাইড — canva diye calendar banano, canva calendar 2027, calendar design canva free, dokaner calendar banano, 2027 calendar design bangla, canva bangla tutorial, canva design bangla, canva mobile tutorial bangla, calendar design service, online income bangla, mobile diye income, canva diye income, design service bangla ও freelancing bangla শিখে নতুন বছরে Canva দিয়ে ২০২৭ সালের দোকানের ক্যালেন্ডার ফ্রিতে বানানোর পূর্ণ পথ। ফ্রি টেমপ্লেট, সাল-তারিখ মেলানো, নাম-লোগো-নম্বর, PDF Print ডাউনলোড, সার্ভিসে ইনকাম, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2026-12-31',
+    dateBn: '৩১ ডিসেম্বর ২০২৬',
+    image: 'https://growwithovro.vercel.app/images/canva-calendar-design-2027-card.jpg',
+    alt: 'নতুন বছর কাল — Canva দিয়ে ২০২৭ দোকানের ক্যালেন্ডার ফ্রিতে, নাম লোগো মোবাইল নম্বরসহ পুরা নিয়ম ৫ ধাপে',
+    tags: ['canva','calendar design','canva bangla','online income','mobile income','freelancing','student income','free income','design service','new year 2027'],
+    keywords: ['canva calendar design','canva diye calendar banano','canva calendar 2027','calendar design canva free','dokaner calendar banano','2027 calendar design bangla','canva bangla tutorial','canva design bangla','canva mobile tutorial bangla','calendar design service','online income bangla','mobile diye income','canva diye income','design service bangla','freelancing bangla','ক্যানভা বাংলা','ক্যালেন্ডার ডিজাইন','দোকানের ক্যালেন্ডার','নতুন বছরের ক্যালেন্ডার','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'explai-dokaner-hisab-excel-ai-bangla-guide',
     title: 'AI দিয়ে দোকানের হিসাব: Excel দিলেই চার্টে উত্তর ফ্রিতে! explai — পূর্ণ বাংলা গাইড',
     description: 'explai বাংলা গাইড — explai, ai diye income, dokaner hisab, excel diye hisab, ai data analyst, sales report banano, dokan hisab nikash, free ai tools, mobile diye income ও online income bangla শিখে বিক্রির Excel/CSV ফাইল আপলোড করে সাধারণ ভাষায় প্রশ্ন করলেই চার্ট-টেবিলে উত্তর পাওয়ার পূর্ণ পথ, ফ্রিতে শুরু। দোকানের হিসাব, বিক্রির রিপোর্ট বানানো, প্রতিটা সংখ্যা ধাপে ধাপে যাচাই, সংবেদনশীল তথ্যের সতর্কতা, দোকানদারদের মাসিক রিপোর্ট সার্ভিসের আইডিয়া, ৩০ দিনের কর্মপরিকল্পনা ও FAQসহ — ইনকামের কোনো গ্যারান্টি ছাড়াই।',
