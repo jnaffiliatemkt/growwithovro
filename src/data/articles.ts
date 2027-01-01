@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'capcut-stabilize-kapa-video-smooth-bangla-guide',
+    title: 'কাঁপা ভিডিওতে দর্শক পালায়?! CapCut Stabilize দিয়ে এক ট্যাপে স্মুথ ফ্রিতে — পূর্ণ বাংলা গাইড',
+    description: 'CapCut video editing বাংলা গাইড — capcut stabilize, capcut bangla tutorial, shaky video fix, kapa video thik kora, mobile video editing bangla, reels editing, online income bangla, mobile diye income, ক্যাপকাট বাংলা, কাঁপা ভিডিও, ভিডিও এডিটিং ও মোবাইল দিয়ে ইনকাম শিখে মোবাইলে ফ্রিতে কাঁপা ভিডিও স্মুথ করার পূর্ণ পথ। New project, Edit থেকে Stabilize, Recommended বা Most stable, Minimal cropping, Export, দোকানদারদের রিলস ঠিকের সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2027-01-01',
+    dateBn: '১ জানুয়ারি ২০২৭',
+    image: 'https://growwithovro.vercel.app/images/capcut-stabilize-card.jpg',
+    alt: 'কাঁপা ভিডিওতে দর্শক পালায় — CapCut Stabilize দিয়ে এক ট্যাপে ভিডিও স্মুথ করার পুরা নিয়ম ৫ ধাপে',
+    tags: ['capcut','capcut stabilize','video editing','reels editing','shaky video fix','online income','mobile income','freelancing','student income','free income'],
+    keywords: ['capcut video editing','capcut stabilize','capcut bangla tutorial','shaky video fix','kapa video thik kora','mobile video editing bangla','reels editing','capcut stabilize bangla','video smooth korar upay','dokaner reels editing','online income bangla','mobile diye income','freelancing bangla','student online income bangladesh','ghore bose income','ক্যাপকাট বাংলা','কাঁপা ভিডিও','ভিডিও এডিটিং','কাঁপা ভিডিও ঠিক করা','রিলস এডিটিং','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'qwen-image-3-5-transparent-png-product-poster-bangla-guide',
     title: 'AI দিয়ে প্রোডাক্টের ছবি: ব্যাকগ্রাউন্ড ছাড়াই পোস্টারে ফ্রিতে! Qwen-Image-3.5 | AI দিয়ে ইনকাম',
     description: 'Qwen-Image-3.5 বাংলা গাইড — qwen image 3.5, transparent png free, product photo background remove, background chara product chobi, transparent background png banano, product poster design bangla, online seller poster, ai diye product photo edit, free ai image editor, ai diye income, mobile diye income ও online income bangla শিখে Alibaba-র Qwen-Image-3.5 দিয়ে প্রোডাক্টের স্বচ্ছ PNG বানিয়ে নতুন রঙের পোস্টারে বসানোর পূর্ণ পথ। ফ্রিতে মোট ১০টা ছবি, ইনপুট ও আউটপুট দুটোই গোনা হয়, তারপর pay-as-you-go — আনলিমিটেড ফ্রি নয়। QwenCloud playground-এ মডেলের নাম মিলিয়ে দেখা, আগে-পরে তুলনা, অনলাইন সেলারদের পোস্টার সার্ভিসের আইডিয়া, ৩০ দিনের কর্মপরিকল্পনা ও FAQসহ — ইনকামের কোনো গ্যারান্টি ছাড়াই।',
