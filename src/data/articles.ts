@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'qwen-image-3-5-transparent-png-product-poster-bangla-guide',
+    title: 'AI দিয়ে প্রোডাক্টের ছবি: ব্যাকগ্রাউন্ড ছাড়াই পোস্টারে ফ্রিতে! Qwen-Image-3.5 | AI দিয়ে ইনকাম',
+    description: 'Qwen-Image-3.5 বাংলা গাইড — qwen image 3.5, transparent png free, product photo background remove, background chara product chobi, transparent background png banano, product poster design bangla, online seller poster, ai diye product photo edit, free ai image editor, ai diye income, mobile diye income ও online income bangla শিখে Alibaba-র Qwen-Image-3.5 দিয়ে প্রোডাক্টের স্বচ্ছ PNG বানিয়ে নতুন রঙের পোস্টারে বসানোর পূর্ণ পথ। ফ্রিতে মোট ১০টা ছবি, ইনপুট ও আউটপুট দুটোই গোনা হয়, তারপর pay-as-you-go — আনলিমিটেড ফ্রি নয়। QwenCloud playground-এ মডেলের নাম মিলিয়ে দেখা, আগে-পরে তুলনা, অনলাইন সেলারদের পোস্টার সার্ভিসের আইডিয়া, ৩০ দিনের কর্মপরিকল্পনা ও FAQসহ — ইনকামের কোনো গ্যারান্টি ছাড়াই।',
+    category: 'AI টুলস',
+    dateISO: '2027-01-01',
+    dateBn: '১ জানুয়ারি ২০২৭',
+    image: 'https://growwithovro.vercel.app/images/qwen-image-transparent-png-card.jpg',
+    alt: 'ব্যাকগ্রাউন্ড ছাড়াই প্রোডাক্টের ছবি — Qwen-Image-3.5 দিয়ে স্বচ্ছ PNG বানিয়ে পোস্টারে বসানোর পুরা নিয়ম',
+    tags: ['ai tools','qwen-image-3.5','transparent png','background remove','product photo','product poster','online seller','online income','mobile income','freelancing'],
+    keywords: ['qwen image 3.5','qwen-image-3.5 bangla tutorial','transparent png free','product photo background remove','background chara product chobi','transparent background png banano','product poster design bangla','online seller poster','ai diye product photo edit','free ai image editor','qwencloud playground','alibaba qwen image','ai tools bangla','ai diye income','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','স্বচ্ছ পিএনজি','প্রোডাক্টের ছবি','ব্যাকগ্রাউন্ড ছাড়া ছবি','প্রোডাক্ট পোস্টার','এআই দিয়ে ইনকাম','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'savings-goal-tracker-google-sheets-setup-service-income-bangla',
     title: 'নতুন বছরে টাকা জমাবেন বললেন, হিসাব কই?! মোবাইলে ফ্রিতে Google Sheets সেভিংস গোল ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
     description: 'Savings goal tracker Bangla গাইড — savings goal tracker bangla, taka jomano, savings tracker banano, google sheets savings tracker, mashe koto taka jomabo, lokkho puron, taka jomanor upay, savings plan bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে ব্যক্তি ও পরিবারের জন্য Google Sheets সেভিংস গোল ট্র্যাকার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। লক্ষ্যের অঙ্ক, জমানো টাকা, শতাংশ অটো হিসাব, বাকি টাকা, মাসে কত জমাতে হবে, একাধিক লক্ষ্য, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
