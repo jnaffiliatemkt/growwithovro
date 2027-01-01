@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'google-review-qr-stand-design-service-income-bangla',
+    title: 'দোকানে কাস্টমার খুশি, Google-এ রিভিউ কই?! মোবাইলে ফ্রিতে Google Review QR স্ট্যান্ড ডিজাইন সার্ভিসে ইনকাম',
+    description: 'Google review QR stand Bangla গাইড — google review qr stand, dokaner google review barano, review qr code banano, google business profile review link, customer review bangla, qr stand design, canva qr design bangla, dokan prochar, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, রেস্টুরেন্ট, সেলুন ও সার্ভিস ব্যবসার জন্য Google Review QR স্ট্যান্ড ডিজাইন করে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। রিভিউ লিংক, QR যাচাই, স্ট্যান্ড ডিজাইন, প্রিন্ট, ভুয়া রিভিউয়ের সতর্কতা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2027-01-01',
+    dateBn: '১ জানুয়ারি ২০২৭',
+    image: 'https://growwithovro.vercel.app/images/google-review-qr-stand-service-card.jpg',
+    alt: 'দোকানে কাস্টমার খুশি, Google-এ রিভিউ কই — মোবাইলে ফ্রিতে Google Review QR স্ট্যান্ড ডিজাইন সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google review','qr stand','small business','dokan prochar','design service'],
+    keywords: ['google review qr stand','dokaner google review barano','review qr code banano','google business profile review link','customer review bangla','qr stand design','canva qr design bangla','dokan prochar','google review baranor upay','review stand design service','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','গুগল রিভিউ','দোকানের রিভিউ','কাস্টমার রিভিউ','কিউআর স্ট্যান্ড','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'capcut-stabilize-kapa-video-smooth-bangla-guide',
     title: 'কাঁপা ভিডিওতে দর্শক পালায়?! CapCut Stabilize দিয়ে এক ট্যাপে স্মুথ ফ্রিতে — পূর্ণ বাংলা গাইড',
     description: 'CapCut video editing বাংলা গাইড — capcut stabilize, capcut bangla tutorial, shaky video fix, kapa video thik kora, mobile video editing bangla, reels editing, online income bangla, mobile diye income, ক্যাপকাট বাংলা, কাঁপা ভিডিও, ভিডিও এডিটিং ও মোবাইল দিয়ে ইনকাম শিখে মোবাইলে ফ্রিতে কাঁপা ভিডিও স্মুথ করার পূর্ণ পথ। New project, Edit থেকে Stabilize, Recommended বা Most stable, Minimal cropping, Export, দোকানদারদের রিলস ঠিকের সার্ভিস, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
