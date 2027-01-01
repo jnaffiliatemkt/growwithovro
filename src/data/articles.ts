@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'sales-target-tracker-google-sheets-setup-service-income-bangla',
+    title: 'নতুন বছরে বিক্রির লক্ষ্য কতদূর?! মোবাইলে ফ্রিতে Google Sheets সেলস টার্গেট ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
+    description: 'Sales target tracker Bangla গাইড — sales target tracker bangla, bikrir lokkho, sales target banano, google sheets sales tracker, dokaner bikri hisab, monthly sales target, target puron holo kina, sales report bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, অনলাইন শপ ও ছোট ব্যবসার জন্য Google Sheets সেলস টার্গেট ট্র্যাকার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। মাসিক লক্ষ্য, প্রতিদিনের বিক্রি, শতাংশ অটো হিসাব, বাকি লক্ষ্য, সাপ্তাহিক যাচাই, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2027-01-01',
+    dateBn: '১ জানুয়ারি ২০২৭',
+    image: 'https://growwithovro.vercel.app/images/sales-target-tracker-service-card.jpg',
+    alt: 'নতুন বছরে বিক্রির লক্ষ্য কতদূর — মোবাইলে ফ্রিতে Google Sheets সেলস টার্গেট ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','sales target','small business','new year 2027','sales report'],
+    keywords: ['sales target tracker bangla','bikrir lokkho','sales target banano','google sheets sales tracker','dokaner bikri hisab','monthly sales target','target puron holo kina','sales report bangla','sales tracker setup service','dokan bikri barano','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','বিক্রির লক্ষ্য','সেলস টার্গেট','দোকানের বিক্রি','বিক্রির হিসাব','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'duty-roster-google-sheets-setup-service-income-bangla',
     title: 'কে কোন শিফটে আসবে, প্রতিদিন ঝামেলা?! মোবাইলে ফ্রিতে Google Sheets ডিউটি রোস্টার সেটআপ সার্ভিসে ইনকাম',
     description: 'Duty roster Bangla গাইড — duty roster bangla, duty roster banano, google sheets duty roster, staff duty schedule, shift duty roster, dokaner kormochari duty, weekly roster banano, duty chart bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, রেস্টুরেন্ট, ফার্মেসি ও কোচিংয়ের জন্য Google Sheets ডিউটি রোস্টার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। শিফট ভাগ, সাপ্তাহিক ছুটি, অদলবদলের নিয়ম, ওভারটাইমের হিসাব, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
