@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'savings-goal-tracker-google-sheets-setup-service-income-bangla',
+    title: 'নতুন বছরে টাকা জমাবেন বললেন, হিসাব কই?! মোবাইলে ফ্রিতে Google Sheets সেভিংস গোল ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
+    description: 'Savings goal tracker Bangla গাইড — savings goal tracker bangla, taka jomano, savings tracker banano, google sheets savings tracker, mashe koto taka jomabo, lokkho puron, taka jomanor upay, savings plan bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে ব্যক্তি ও পরিবারের জন্য Google Sheets সেভিংস গোল ট্র্যাকার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। লক্ষ্যের অঙ্ক, জমানো টাকা, শতাংশ অটো হিসাব, বাকি টাকা, মাসে কত জমাতে হবে, একাধিক লক্ষ্য, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2027-01-01',
+    dateBn: '১ জানুয়ারি ২০২৭',
+    image: 'https://growwithovro.vercel.app/images/savings-goal-tracker-service-card.jpg',
+    alt: 'নতুন বছরে টাকা জমাবেন বললেন, হিসাব কই — মোবাইলে ফ্রিতে Google Sheets সেভিংস গোল ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','savings goal','taka jomano','new year 2027','personal finance'],
+    keywords: ['savings goal tracker bangla','taka jomano','savings tracker banano','google sheets savings tracker','mashe koto taka jomabo','lokkho puron','taka jomanor upay','savings plan bangla','savings tracker setup service','joruri tohobil','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','টাকা জমানো','সঞ্চয়ের লক্ষ্য','টাকা জমানোর উপায়','জরুরি তহবিল','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'sales-target-tracker-google-sheets-setup-service-income-bangla',
     title: 'নতুন বছরে বিক্রির লক্ষ্য কতদূর?! মোবাইলে ফ্রিতে Google Sheets সেলস টার্গেট ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
     description: 'Sales target tracker Bangla গাইড — sales target tracker bangla, bikrir lokkho, sales target banano, google sheets sales tracker, dokaner bikri hisab, monthly sales target, target puron holo kina, sales report bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, অনলাইন শপ ও ছোট ব্যবসার জন্য Google Sheets সেলস টার্গেট ট্র্যাকার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। মাসিক লক্ষ্য, প্রতিদিনের বিক্রি, শতাংশ অটো হিসাব, বাকি লক্ষ্য, সাপ্তাহিক যাচাই, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
