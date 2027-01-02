@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'canva-youtube-thumbnail-bangla-guide',
+    title: 'ভিডিও ভালো, তবু ক্লিক নেই?! Canva দিয়ে ফ্রিতে YouTube থাম্বনেইল বানান মোবাইলে — 1280×720 পুরা গাইড',
+    description: 'Canva YouTube thumbnail বাংলা গাইড — canva youtube thumbnail, canva diye thumbnail banano, youtube thumbnail bangla, canva thumbnail bangla, thumbnail design bangla, canva bangla tutorial, mobile diye thumbnail banano, free youtube thumbnail maker bangla ও thumbnail design service শিখে মোবাইলে ফ্রিতে 1280×720 থাম্বনেইল বানানোর পুরা পথ। মুকুট ছাড়া ফ্রি টেমপ্লেট, বড় ছবি, ৩-৫ শব্দের বিশাল লেখা, PNG ডাউনলোড, BG Remover যে Pro ফিচার সেই সতর্কতা, সার্ভিসে ইনকামের আইডিয়া, ৩০ দিনের পরিকল্পনা ও FAQসহ — ক্লিক বা ইনকামের কোনো গ্যারান্টি ছাড়াই।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2027-01-02',
+    dateBn: '২ জানুয়ারি ২০২৭',
+    image: 'https://growwithovro.vercel.app/images/canva-youtube-thumbnail-card.jpg',
+    alt: 'Canva দিয়ে মোবাইলে ফ্রিতে YouTube থাম্বনেইল বানানোর নিয়ম — 1280×720 পুরা বাংলা গাইড',
+    tags: ['canva','youtube thumbnail','thumbnail design','canva bangla','mobile income','online income','freelancing','design service','free income','student income'],
+    keywords: ['canva youtube thumbnail','canva diye thumbnail banano','youtube thumbnail bangla','canva thumbnail bangla','thumbnail design bangla','canva bangla tutorial','canva diye video editing','mobile diye thumbnail banano','free youtube thumbnail maker bangla','thumbnail design service','canva diye income','canva diye thumbnail kivabe banabo','youtube thumbnail size koto','mobile diye income','online income bangla','ক্যানভা বাংলা','থাম্বনেইল ডিজাইন','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম'],
+  },
+  {
     slug: 'pollo-templates-product-video-ai-bangla-guide',
     title: 'AI দিয়ে ভিডিও: প্রম্পট ছাড়াই ২৩,০০০ টেমপ্লেটে প্রোডাক্ট বসান! Pollo Templates | AI দিয়ে ইনকাম',
     description: 'Pollo Templates বাংলা গাইড — pollo ai, pollo templates, ai diye video banano, prompt chara ai video, product video banano, ai video generator bangla, ai tools bangla, free ai tools 2027, online seller bangladesh, dokaner video, ai diye income, mobile diye income ও online income bangla শিখে প্রম্পট ছাড়াই ২৩,০০০ তৈরি টেমপ্লেটে নিজের প্রোডাক্ট বসিয়ে রিমিক্স করার পূর্ণ পথ। লাইব্রেরি ঘেঁটে দেখা ফ্রি, কিন্তু রিমিক্স বা জেনারেশনের খরচ লঞ্চে প্রকাশ হয়নি — নিজের অ্যাকাউন্টে যাচাই করে শুরু করুন। সেলারদের প্রোডাক্ট ভিডিও সার্ভিসের আইডিয়া, ৩০ দিনের কর্মপরিকল্পনা ও FAQসহ — ইনকামের কোনো গ্যারান্টি ছাড়াই।',
