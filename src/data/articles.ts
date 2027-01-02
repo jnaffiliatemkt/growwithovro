@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'loyalty-stamp-card-design-service-income-bangla',
+    title: 'কাস্টমার একবার এসে আর ফেরে না?! মোবাইলে ফ্রিতে লয়্যালটি স্ট্যাম্প কার্ড ডিজাইন সার্ভিসে ইনকাম',
+    description: 'Loyalty stamp card Bangla গাইড — loyalty stamp card design, dokaner customer barano, stamp card banano, customer feranor upay, buy 9 get 1 free card, cafe loyalty card, salon stamp card, canva card design bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে চায়ের দোকান, ক্যাফে, সেলুন ও রেস্টুরেন্টের জন্য লয়্যালটি স্ট্যাম্প কার্ড ডিজাইন করে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। অফারের নিয়ম, স্ট্যাম্পের ঘর, মেয়াদ, জাল স্ট্যাম্প ঠেকানো, প্রিন্ট, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2027-01-02',
+    dateBn: '২ জানুয়ারি ২০২৭',
+    image: 'https://growwithovro.vercel.app/images/loyalty-stamp-card-service-card.jpg',
+    alt: 'কাস্টমার একবার এসে আর ফেরে না — মোবাইলে ফ্রিতে লয়্যালটি স্ট্যাম্প কার্ড ডিজাইন সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','loyalty card','stamp card','small business','canva design','design service'],
+    keywords: ['loyalty stamp card design','dokaner customer barano','stamp card banano','customer feranor upay','buy 9 get 1 free card','cafe loyalty card','salon stamp card','canva card design bangla','loyalty card design service','dokaner customer dhore rakha','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','লয়্যালটি কার্ড','স্ট্যাম্প কার্ড','দোকানের কাস্টমার','কাস্টমার ফেরানো','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'study-planner-tracker-google-sheets-setup-service-income-bangla',
     title: 'নতুন ক্লাসে পড়ার রুটিন এলোমেলো?! মোবাইলে ফ্রিতে Google Sheets স্টাডি প্ল্যানার ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
     description: 'Study planner tracker Bangla গাইড — study planner bangla, porar routine banano, study routine tracker, google sheets study planner, porar hisab rakha, exam preparation plan bangla, subject wise pora, revision tracker, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে শিক্ষার্থী, অভিভাবক ও কোচিংয়ের জন্য Google Sheets স্টাডি প্ল্যানার ট্র্যাকার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। বিষয়ভিত্তিক লক্ষ্য, প্রতিদিনের পড়া, অগ্রগতির শতাংশ, রিভিশনের তারিখ, সাপ্তাহিক যাচাই, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
