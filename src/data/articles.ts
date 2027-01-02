@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'study-planner-tracker-google-sheets-setup-service-income-bangla',
+    title: 'নতুন ক্লাসে পড়ার রুটিন এলোমেলো?! মোবাইলে ফ্রিতে Google Sheets স্টাডি প্ল্যানার ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
+    description: 'Study planner tracker Bangla গাইড — study planner bangla, porar routine banano, study routine tracker, google sheets study planner, porar hisab rakha, exam preparation plan bangla, subject wise pora, revision tracker, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে শিক্ষার্থী, অভিভাবক ও কোচিংয়ের জন্য Google Sheets স্টাডি প্ল্যানার ট্র্যাকার সাজিয়ে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। বিষয়ভিত্তিক লক্ষ্য, প্রতিদিনের পড়া, অগ্রগতির শতাংশ, রিভিশনের তারিখ, সাপ্তাহিক যাচাই, গোপনীয়তা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2027-01-02',
+    dateBn: '২ জানুয়ারি ২০২৭',
+    image: 'https://growwithovro.vercel.app/images/study-planner-tracker-service-card.jpg',
+    alt: 'নতুন ক্লাসে পড়ার রুটিন এলোমেলো — মোবাইলে ফ্রিতে Google Sheets স্টাডি প্ল্যানার ট্র্যাকার সেটআপ সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','google sheets','study planner','porar routine','new year 2027','exam preparation'],
+    keywords: ['study planner bangla','porar routine banano','study routine tracker','google sheets study planner','porar hisab rakha','exam preparation plan bangla','subject wise pora','revision tracker','study planner setup service','porar routine bangla','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','পড়ার রুটিন','স্টাডি প্ল্যানার','পরীক্ষার প্রস্তুতি','রিভিশন','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'google-review-qr-stand-design-service-income-bangla',
     title: 'দোকানে কাস্টমার খুশি, Google-এ রিভিউ কই?! মোবাইলে ফ্রিতে Google Review QR স্ট্যান্ড ডিজাইন সার্ভিসে ইনকাম',
     description: 'Google review QR stand Bangla গাইড — google review qr stand, dokaner google review barano, review qr code banano, google business profile review link, customer review bangla, qr stand design, canva qr design bangla, dokan prochar, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে দোকান, রেস্টুরেন্ট, সেলুন ও সার্ভিস ব্যবসার জন্য Google Review QR স্ট্যান্ড ডিজাইন করে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। রিভিউ লিংক, QR যাচাই, স্ট্যান্ড ডিজাইন, প্রিন্ট, ভুয়া রিভিউয়ের সতর্কতা, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
