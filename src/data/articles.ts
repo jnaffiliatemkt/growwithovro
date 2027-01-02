@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'wifi-qr-card-design-service-income-bangla',
+    title: 'কাস্টমার বারবার Wi-Fi পাসওয়ার্ড চায়?! মোবাইলে ফ্রিতে Wi-Fi QR কার্ড ডিজাইন সার্ভিসে ইনকাম',
+    description: 'Wi-Fi QR card Bangla গাইড — wifi qr code banano, dokaner wifi qr card, wifi password qr, customer wifi qr stand, cafe wifi qr design, wifi qr code generator bangla, canva qr design bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে ক্যাফে, রেস্টুরেন্ট, সেলুন ও দোকানের জন্য স্ক্যান করলেই Wi-Fi যুক্ত হওয়ার QR কার্ড ডিজাইন করে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। গেস্ট Wi-Fi, পাসওয়ার্ড বদল, স্ক্যান যাচাই, প্রিন্ট, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
+    category: 'ফ্রি ইনকাম',
+    dateISO: '2027-01-02',
+    dateBn: '২ জানুয়ারি ২০২৭',
+    image: 'https://growwithovro.vercel.app/images/wifi-qr-card-service-card.jpg',
+    alt: 'কাস্টমার বারবার Wi-Fi পাসওয়ার্ড চায় — মোবাইলে ফ্রিতে Wi-Fi QR কার্ড ডিজাইন সার্ভিসে ইনকাম',
+    tags: ['mobile income','freelancing','online income','free income','student income','wifi qr','qr code','small business','canva design','design service'],
+    keywords: ['wifi qr code banano','dokaner wifi qr card','wifi password qr','customer wifi qr stand','cafe wifi qr design','wifi qr code generator bangla','canva qr design bangla','wifi qr card design service','guest wifi qr','restaurant wifi qr','mobile diye income','online income bangla','freelancing bangla','student online income bangladesh','ghore bose income','ওয়াইফাই কিউআর','দোকানের ওয়াইফাই','কাস্টমার ওয়াইফাই','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'canva-youtube-thumbnail-bangla-guide',
     title: 'ভিডিও ভালো, তবু ক্লিক নেই?! Canva দিয়ে ফ্রিতে YouTube থাম্বনেইল বানান মোবাইলে — 1280×720 পুরা গাইড',
     description: 'Canva YouTube thumbnail বাংলা গাইড — canva youtube thumbnail, canva diye thumbnail banano, youtube thumbnail bangla, canva thumbnail bangla, thumbnail design bangla, canva bangla tutorial, mobile diye thumbnail banano, free youtube thumbnail maker bangla ও thumbnail design service শিখে মোবাইলে ফ্রিতে 1280×720 থাম্বনেইল বানানোর পুরা পথ। মুকুট ছাড়া ফ্রি টেমপ্লেট, বড় ছবি, ৩-৫ শব্দের বিশাল লেখা, PNG ডাউনলোড, BG Remover যে Pro ফিচার সেই সতর্কতা, সার্ভিসে ইনকামের আইডিয়া, ৩০ দিনের পরিকল্পনা ও FAQসহ — ক্লিক বা ইনকামের কোনো গ্যারান্টি ছাড়াই।',
