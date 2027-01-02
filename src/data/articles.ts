@@ -20,6 +20,18 @@ export interface Article {
 // নতুন আর্টিকেল তালিকার উপরে যোগ করো (নতুন আগে)।
 export const articles: Article[] = [
   {
+    slug: 'pollo-templates-product-video-ai-bangla-guide',
+    title: 'AI দিয়ে ভিডিও: প্রম্পট ছাড়াই ২৩,০০০ টেমপ্লেটে প্রোডাক্ট বসান! Pollo Templates | AI দিয়ে ইনকাম',
+    description: 'Pollo Templates বাংলা গাইড — pollo ai, pollo templates, ai diye video banano, prompt chara ai video, product video banano, ai video generator bangla, ai tools bangla, free ai tools 2027, online seller bangladesh, dokaner video, ai diye income, mobile diye income ও online income bangla শিখে প্রম্পট ছাড়াই ২৩,০০০ তৈরি টেমপ্লেটে নিজের প্রোডাক্ট বসিয়ে রিমিক্স করার পূর্ণ পথ। লাইব্রেরি ঘেঁটে দেখা ফ্রি, কিন্তু রিমিক্স বা জেনারেশনের খরচ লঞ্চে প্রকাশ হয়নি — নিজের অ্যাকাউন্টে যাচাই করে শুরু করুন। সেলারদের প্রোডাক্ট ভিডিও সার্ভিসের আইডিয়া, ৩০ দিনের কর্মপরিকল্পনা ও FAQসহ — ইনকামের কোনো গ্যারান্টি ছাড়াই।',
+    category: 'AI টুলস',
+    dateISO: '2027-01-02',
+    dateBn: '২ জানুয়ারি ২০২৭',
+    image: 'https://growwithovro.vercel.app/images/pollo-templates-product-video-card.jpg',
+    alt: 'প্রম্পট ছাড়াই ২৩,০০০ টেমপ্লেটে নিজের প্রোডাক্ট বসিয়ে ভিডিও বানানোর নিয়ম — Pollo Templates বাংলা গাইড',
+    tags: ['ai tools','ai video','pollo ai','product video','online seller','mobile income','online income','free ai tools','bangla tutorial','small business'],
+    keywords: ['pollo ai','pollo templates','ai diye video banano','prompt chara ai video','product video banano','ai video generator bangla','ai tools bangla','free ai tools 2027','online seller bangladesh','dokaner video','ai diye income','mobile diye income','online income bangla','freelancing bangla','ai template video','প্রম্পট ছাড়া ভিডিও','প্রোডাক্ট ভিডিও','AI দিয়ে ভিডিও','মোবাইল দিয়ে ইনকাম','অনলাইনে ইনকাম','ফ্রিল্যান্সিং বাংলা'],
+  },
+  {
     slug: 'loyalty-stamp-card-design-service-income-bangla',
     title: 'কাস্টমার একবার এসে আর ফেরে না?! মোবাইলে ফ্রিতে লয়্যালটি স্ট্যাম্প কার্ড ডিজাইন সার্ভিসে ইনকাম',
     description: 'Loyalty stamp card Bangla গাইড — loyalty stamp card design, dokaner customer barano, stamp card banano, customer feranor upay, buy 9 get 1 free card, cafe loyalty card, salon stamp card, canva card design bangla, mobile diye income ও online income bangla শিখে মোবাইলে ফ্রিতে চায়ের দোকান, ক্যাফে, সেলুন ও রেস্টুরেন্টের জন্য লয়্যালটি স্ট্যাম্প কার্ড ডিজাইন করে সার্ভিস দিয়ে ইনকামের পূর্ণ পথ। অফারের নিয়ম, স্ট্যাম্পের ঘর, মেয়াদ, জাল স্ট্যাম্প ঠেকানো, প্রিন্ট, প্যাকেজ, ৩০ দিনের পরিকল্পনা ও FAQসহ।',
